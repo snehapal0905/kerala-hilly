@@ -18,3 +18,7 @@ Villages: Chempu, Ezhikkara, Karumathra, Malapattam, Veliyankode (training group
 
 # 06 v4 experiments
 All model experiments after Test 3: rolling 5 ('hill', mislabelled as hilly; really rolling 3-8 deg), new5, best5 and fresh5 unseen tests, time-series features (ts/), Dec-Mar features (decmar/), CNN and benchmark tries, out-of-fold training table (p70/oof2.csv), checker pages and reports.
+
+# 07 final_model_geo (9 Dec 2026)
+score = sqrt(RF5 x TS), flag if >= 0.39. RF5 = 5 random forests on d_bright, feb, base, old_in, d_vv (Test 1 labels); TS = ExtraTrees on 12 monthly features (1,519 labels).
+Hilly-5 (corrected labels): TP 117, FP 29, FN 75, TN 618 (P 80%, R 61%); threshold was tuned there.

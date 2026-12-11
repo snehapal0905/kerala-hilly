@@ -1,0 +1,37 @@
+{
+  "name": "RF5 x TS geometric mean",
+  "date": "2026-12-09",
+  "formula": "score = sqrt(rf5 * ts)",
+  "threshold": 0.39,
+  "rf5_features": [
+    "d_bright",
+    "feb",
+    "base",
+    "old_in",
+    "d_vv"
+  ],
+  "rf5_missing": "0",
+  "ts_features": [
+    "ts_ndvi_drop",
+    "ts_ndvi_drop2",
+    "ts_bsi_jump",
+    "ts_bright_jump",
+    "ts_n_bare",
+    "ts_end_drop",
+    "ts_recover",
+    "ts_vv_jump",
+    "ts_vh_jump",
+    "ts_vv_end",
+    "ts_vh_end",
+    "ts_n_clear"
+  ],
+  "rf5_training": "Test 1, 234 labels",
+  "ts_training": "1519 labels: Tests 1-3 (680) + hilly 5 corrected (839)",
+  "period": {
+    "before": "Oct 2024 - Mar 2025 (TS baseline); RF5 blocks Nov 2024-Mar 2025 vs Nov 2025-Mar 2026",
+    "after": "Apr 2025 - May 2026",
+    "end": "Nov 2025 - May 2026"
+  },
+  "hilly5_result": "TP 117, FP 29, FN 75, TN 618 (precision 80%, recall 61%) with corrected labels; TS part was out-of-village there",
+  "note": "Threshold 0.39 was chosen on the hilly 5 villages. New villages are the real test."
+}
