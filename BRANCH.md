@@ -9,3 +9,6 @@ See dw_model/upload/README_RESULTS.txt for the pilot numbers. Label photo chips 
 # 03 Test 1 (v3 folder): first labelled 5-village sample
 Villages: Kiralur, Kizhakkoth, Kuttiadi, Manjapra, Mookkannoor (training group T1, 234 patches, 51 real).
 extract.py -> candidates.py -> chips.py -> models.py / final.py (rule and model experiments) -> report.py.
+
+# 04 Test 2 (v3b folder)
+Villages: Parudur, Pattannur, Perumpadappa, Thalayazham, Vellanad (training group T2, 237 patches, 76 real).

@@ -1,0 +1,10 @@
+method,sample,flagged,TP,FP,FN,TN,prec,rec
+Rule 3,all checked,11,5,6,71,155,0.45,0.07
+RF5>=0.5,all checked,70,36,34,40,127,0.51,0.47
+RF5>=0.6,all checked,29,19,10,57,151,0.66,0.25
+RF5>=0.7,all checked,11,8,3,68,158,0.73,0.11
+RF5>=0.4,all checked,83,42,41,34,120,0.51,0.55
+RF5 top10,all checked,10,7,3,69,158,0.7,0.09
+Rule 3,random only,5,1,4,46,129,0.2,0.02
+RF5>=0.5,random only,18,10,8,37,125,0.56,0.21
+RF5>=0.7,random only,4,3,1,44,132,0.75,0.06
