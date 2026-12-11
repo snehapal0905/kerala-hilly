@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thrissur: 5 neighbouring hilly villages – change check (2025 to 2026)</title>
+<style>
+:root{--blue:#12357a;--line:#d5dcec;--bg:#f5f7fb;--new:#1a9850;--clr:#2e7d32;--no:#d6262f;--un:#7a7a7a}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:#1d2433;font-size:14px}
+header{background:var(--blue);color:#fff;padding:12px 20px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:18px}
+header .sub{font-size:12px;opacity:.85;margin-top:2px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+nav button{border:0;border-radius:6px;padding:6px 12px;background:#2b4c95;color:#fff;cursor:pointer;font-size:13px}
+nav button.on{background:#fff;color:var(--blue);font-weight:600}
+nav .sp{flex:1}
+.bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:10px 20px;background:#fff;border-bottom:1px solid var(--line);font-size:13px}
+.bar select,.bar button,.bar label{font-size:13px}
+.bar button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer}
+main{padding:16px 20px 60px;max-width:1400px;margin:auto}
+.help{background:#eef3fb;border:1px solid #c6d4ef;border-radius:8px;padding:10px 14px;margin-bottom:14px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(620px,1fr));gap:14px}
+.card{background:#fff;border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.card.m-NEW,.card.m-CLEARED{border-color:var(--new)}
+.card.m-NO{border-color:var(--no)}
+.card.m-UNSURE{border-color:var(--un)}
+.card.m-OUTSIDE{border-color:#7b3fbf}
+.card.hot{box-shadow:0 0 0 3px #f5c542}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;background:#f0f3fa;font-size:13px}
+.ch b{font-size:14px}
+.tag{border-radius:4px;padding:1px 6px;font-size:11px;font-weight:600;color:#fff;margin-left:6px}
+.t-flag{background:#1a7f37}.t-none{background:#9aa3b5}.chips span{border-radius:4px;padding:1px 6px;font-size:11px;margin-left:4px;background:#eef1f7}.chips span.on{background:#1f5fbf;color:#fff}
+.legend span{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle;margin-right:6px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px}
+.pics figure{margin:0;position:relative}
+.pics img{width:100%;display:block;cursor:zoom-in;border-radius:4px}
+.pics figcaption{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:2px 6px;border-radius:4px}
+.meta{padding:2px 10px 6px;font-size:12px;color:#4a5570;display:flex;flex-wrap:wrap;gap:12px}
+.meta a{color:var(--blue)}
+.btns{display:flex;gap:6px;padding:6px 10px 10px}
+.btns button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:6px;padding:7px 4px;cursor:pointer;font-size:13px;font-weight:600}
+.btns button[data-l=NEW].sel{background:var(--new);color:#fff;border-color:var(--new)}
+.btns button[data-l=CLEARED].sel{background:var(--clr);color:#fff;border-color:var(--clr)}
+.btns button[data-l=OUTSIDE].sel{background:#7b3fbf;color:#fff;border-color:#7b3fbf}
+.btns button[data-l=NO].sel{background:var(--no);color:#fff;border-color:var(--no)}
+.btns button[data-l=UNSURE].sel{background:var(--un);color:#fff;border-color:var(--un)}
+.claude{font-size:11px;color:#8a5a00;padding:0 10px 8px}
+table{border-collapse:collapse;background:#fff;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+th{background:#dfe8f7}
+tr.r21 td{background:#fff1d6}
+tr.tot td{font-weight:700;border-top:2px solid #8fa3cf}
+h2{color:var(--blue);font-size:18px;margin:18px 0 8px}
+.note{font-size:12px;color:#5a6478;margin:6px 0 16px;line-height:1.5}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;z-index:20;align-items:center;justify-content:center;flex-direction:column;gap:8px}
+#lb .two{display:flex;gap:10px}
+#lb img{max-height:82vh;max-width:48vw}
+#lb .cap{color:#fff;font-size:14px}
+.prog{font-size:11px;opacity:.85;margin-left:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Thrissur district: 5 neighbouring hilly villages that touch each other (before 3 Feb 2025 vs after 5 May 2026)</h1>
+  <div class="sub">Arangottukara, Pallur, Thalassery, Pilakkad, Varavoor – one connected block of about 24 km². All 178 candidate patches. Main model = Simple-5 (5 features, flag at 0.7), compared with RF-21 and RF5.</div>
+  <nav id="tabs"></nav>
+</header>
+<div class="bar" id="bar">
+  <label>Show <select id="fModel"><option value="all">all candidates</option><option value="s5">flagged by Simple-5 (0.7)</option><option value="rf21">flagged by RF-21 (0.5)</option><option value="rf5">flagged by RF5 (0.5)</option><option value="none">not flagged by any model</option></select></label>
+  <label><input type="checkbox" id="fUnmarked"> only not marked yet</label>
+  <label><input type="checkbox" id="fClaude"> show Claude's earlier label</label>
+  <span style="flex:1"></span>
+  <button id="bExport">Export my marks (CSV)</button>
+  <button id="bImport">Import marks</button><input type="file" id="fileIn" accept=".csv" hidden>
+  <button id="bReset">Clear all marks</button>
+</div>
+<main id="main"></main>
+<div id="lb"><div class="two"><img id="lbB"><img id="lbA"></div><div class="cap" id="lbC"></div></div>
+<script>
+/*DATA*/
+const MS=[['Simple-5','s5'],['RF-21','rf21'],['RF5','rf5']];
+const KEY='thrissur5_change_marks_v1';
+let marks=JSON.parse(localStorage.getItem(KEY)||'{}'), tab='results', hot=null;
+let outReal=localStorage.getItem(KEY+'_outreal')==='1';
+const REAL=l=>l==='NEW'||l==='CLEARED'||(outReal&&l==='OUTSIDE');
+const LAB={NEW:'NEW',CLEARED:'CLEARED',NO:'NO CHANGE',UNSURE:'UNSURE',OUTSIDE:'OUTSIDE BOX'};
+const save=()=>localStorage.setItem(KEY,JSON.stringify(marks));
+const FL={s5:.7,rf21:.5,rf5:.5};
+const by=p=>p.s5>=.7?'flag':'none';
+const byTxt={flag:'Simple-5 flagged',none:'Simple-5 not flagged'};
+const anyF=p=>MS.some(([n,c])=>p[c]>=FL[c]);
+const chips=p=>`<span class="chips">${MS.map(([n,c])=>`<span class="${p[c]>=FL[c]?'on':''}">${n} <b>${p[c].toFixed(2)}</b></span>`).join('')}</span>`;
+const wb=(rid,p)=>`https://livingatlas.arcgis.com/wayback/#mapCenter=${p.lon}%2C${p.lat}%2C18&mode=explore&active=${rid}`;
+const pct=(a,b)=>b?Math.round(100*a/b)+'%':'-';
+function tabs(){
+  const t=document.getElementById('tabs');
+  t.innerHTML=`<button data-t="results">Results table</button><button data-t="claude">Claude check (all 178)</button><button data-t="map">Map / KML</button><button data-t="features">Models &amp; features</button>`+VIL.map(v=>{
+    const ps=PTS.filter(p=>p.v===v.name), m=ps.filter(p=>marks[p.id]).length;
+    return `<button data-t="${v.name}">${v.name}<span class="prog">${m}/${ps.length}</span></button>`}).join('')+
+    `<span class="sp"></span><button data-t="help">How to use</button>`;
+  t.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.t===tab);b.onclick=()=>{tab=b.dataset.t;render();window.scrollTo(0,0)}});
+  document.getElementById('bar').style.display=VIL.some(v=>v.name===tab)?'flex':'none';
+}
+function card(p){
+  const v=VIL.find(x=>x.name===p.v), m=marks[p.id]||'', b=by(p);
+  return `<div class="card ${m?'m-'+m:''}" data-id="${p.id}">
+  <div class="ch"><span><b>${p.id}</b><span class="tag t-${b}">${byTxt[b]}</span></span>
+  ${chips(p)}</div>
+  <div class="pics"><figure><img loading="lazy" src="images/${p.id}_b.jpg"><figcaption>BEFORE ${v.bdate}</figcaption></figure>
+  <figure><img loading="lazy" src="images/${p.id}_a.jpg"><figcaption>AFTER ${v.adate}</figcaption></figure></div>
+  <div class="meta"><span>size ${p.px} px (${(p.px/100).toFixed(2)} ha)</span><span>${p.lat}, ${p.lon}</span>
+  <a target="_blank" href="${wb(v.brid,p)}">Wayback before</a><a target="_blank" href="${wb(v.arid,p)}">Wayback after</a>
+  <a target="_blank" href="https://www.google.com/maps/@${p.lat},${p.lon},120m/data=!3m1!1e3">Google satellite</a></div>
+  <div class="btns">${['NEW','CLEARED','NO','UNSURE','OUTSIDE'].map((l,i)=>`<button data-l="${l}" class="${m===l?'sel':''}" title="${l==='OUTSIDE'?'Built-up / change is next to the patch, outside the yellow line':''}">${i+1}. ${LAB[l]}</button>`).join('')}</div>
+  ${document.getElementById('fClaude').checked?`<div class="claude">Claude's earlier label: ${p.claude}</div>`:''}</div>`;
+}
+function village(name){
+  const v=VIL.find(x=>x.name===name), fm=document.getElementById('fModel').value, fu=document.getElementById('fUnmarked').checked;
+  const ps=PTS.filter(p=>p.v===name&&(fm==='all'||(fm==='none'?!anyF(p):p[fm]>=FL[fm]))&&(!fu||!marks[p.id]));
+  return `<h2>${name} (${v.district}): ${v.cands} candidate patches (${PTS.filter(p=>p.v===name&&p.s5>=.7).length} flagged by Simple-5 at 0.7)</h2>
+  <div class="note">Yellow outline = the patch. Click a photo to enlarge. Hover a card and press 1 (NEW), 2 (CLEARED), 3 (NO CHANGE), 4 (UNSURE), 5 (OUTSIDE BOX = change only outside the yellow line), 0 to clear. Sorted by Simple-5 score, highest first. A blue score = that model flags it (Simple-5 at 0.7, RF-21 and RF5 at 0.5). Showing ${ps.length}.</div>
+  <div class="grid">${ps.map(card).join('')||'<p>Nothing to show.</p>'}</div>`;
+}
+function stats(ps){const k=ps.filter(p=>marks[p.id]&&marks[p.id]!=='UNSURE'), r=k.filter(p=>REAL(marks[p.id])).length;
+  return {n:ps.length,marked:ps.filter(p=>marks[p.id]).length,real:r,not:k.length-r,uns:ps.filter(p=>marks[p.id]==='UNSURE').length,prec:pct(r,k.length)}}
+function results(){
+  const done=PTS.filter(p=>marks[p.id]).length;
+  let rows='', T={};
+  const M=MS;
+  VIL.forEach(v=>M.forEach(([n,c],j)=>{
+    const ps=PTS.filter(p=>p.v===v.name), a=stats(ps.filter(p=>p[c]>=.5)), b=stats(ps.filter(p=>p[c]>=.7));
+    rows+=`<tr class="${j?'':'r21'}"><td>${j?'':v.name}</td><td>${j?'':v.cands}</td><td>${n}</td><td>${a.n}</td><td>${a.real}</td><td>${a.prec}</td><td>${b.n}</td><td>${b.real}</td><td>${b.prec}</td><td>${a.marked}/${a.n}</td></tr>`}));
+  M.forEach(([n,c],j)=>{const a=stats(PTS.filter(p=>p[c]>=.5)), b=stats(PTS.filter(p=>p[c]>=.7));
+    rows+=`<tr class="tot ${j?'':'r21'}"><td>${j?'':'All 5 villages'}</td><td>${j?'':VIL.reduce((s,v)=>s+v.cands,0)}</td><td>${n}</td><td>${a.n}</td><td>${a.real}</td><td>${a.prec}</td><td>${b.n}</td><td>${b.real}</td><td>${b.prec}</td><td>${a.marked}/${a.n}</td></tr>`});
+  let det='';
+  M.forEach(([n,c])=>[.5,.7].forEach(t=>{const ps=PTS.filter(p=>p[c]>=t), s=stats(ps), cnt=l=>ps.filter(p=>marks[p.id]===l).length;
+    det+=`<tr><td>${n}</td><td>${t}</td><td>${s.n}</td><td>${cnt('NEW')}</td><td>${cnt('CLEARED')}</td><td>${cnt('NO')}</td><td>${cnt('OUTSIDE')}</td><td>${s.uns}</td><td>${s.n-s.marked}</td><td><b>${s.prec}</b></td></tr>`}));
+  let rc='';
+  [...VIL.map(v=>v.name),'All'].forEach(n=>{const ps=PTS.filter(p=>n==='All'||p.v===n), real=ps.filter(p=>REAL(marks[p.id]||'')), m=ps.filter(p=>marks[p.id]).length;
+    const f=(c,t)=>real.filter(p=>p[c]>=t).length;
+    rc+=`<tr class="${n==='All'?'tot':''}"><td>${n==='All'?'All 5 villages':n}</td><td>${m}/${ps.length}</td><td>${real.length}</td>`+MS.flatMap(([mn,c])=>[.5,.7].map(t=>`<td>${f(c,t)} (${pct(f(c,t),real.length)})</td>`)).join('')+`</tr>`});
+  let cm='';
+  ['All',...VIL.map(v=>v.name)].forEach((n,vi)=>MS.forEach(([mn,c],mi)=>[.5,.7].forEach((th,ti)=>{
+    const ps=PTS.filter(p=>(n==='All'||p.v===n)&&marks[p.id]&&marks[p.id]!=='UNSURE');
+    let tp=0,fp=0,fn=0,tn=0; ps.forEach(p=>{const r=REAL(marks[p.id]),f=p[c]>=th; if(f&&r)tp++;else if(f)fp++;else if(r)fn++;else tn++});
+    const first=mi===0&&ti===0;
+    cm+=`<tr class="${vi===0?'r21':''} ${first&&vi>0?'tot':''}"><td>${first?(n==='All'?'<b>All 5 villages</b>':n):''}</td><td>${ti===0?mn:''}</td><td>${th}</td><td>${ps.length}</td><td><b>${tp}</b></td><td><b>${fp}</b></td><td><b>${fn}</b></td><td><b>${tn}</b></td><td>${pct(tp,tp+fp)}</td><td>${pct(tp,tp+fn)}</td><td>${pct(tp+tn,ps.length)}</td></tr>`})));
+  const nOut=PTS.filter(p=>marks[p.id]==='OUTSIDE').length;
+  return `<div class="help"><label><input type="checkbox" id="outReal" ${outReal?'checked':''}> Count <b>OUTSIDE BOX</b> marks as real change</label> &nbsp; (you marked ${nOut}). Off = the patch itself did not change, so it counts as NO CHANGE (FP if flagged). On = counts as real (TP if flagged).</div>
+  <h2>Results village by village (from your marks)</h2>
+  <div class="note">You have marked <b>${done} of ${PTS.length}</b> candidate patches. Real = NEW or CLEARED. Precision = real / (real + no change); UNSURE and not-marked patches are left out of precision. Flags 0.7 is the stricter list (score 0.7 or more). <b>Simple-5 is meant to be used at 0.7</b>; RF-21 and RF5 at 0.5.</div>
+  <table><tr><th>Village</th><th>Candidates</th><th>Model</th><th>Flags 0.5</th><th>Real</th><th>Precision</th><th>Flags 0.7</th><th>Real</th><th>Precision</th><th>Marked (0.5)</th></tr>${rows}</table>
+  <h2>How many real changes each model found (recall)</h2>
+  <div class="note">Counted over ALL candidates you marked. Real changes = patches you marked NEW or CLEARED. Found = the model flagged it. Percent = recall.</div>
+  <table><tr><th>Village</th><th>Marked</th><th>Real changes</th><th>Simple-5 0.5</th><th>Simple-5 0.7</th><th>RF-21 0.5</th><th>RF-21 0.7</th><th>RF5 0.5</th><th>RF5 0.7</th></tr>${rc}</table>
+  <h2>Breakdown by your label</h2>
+  <table><tr><th>Model</th><th>Threshold</th><th>Flagged</th><th>NEW</th><th>CLEARED</th><th>NO CHANGE</th><th>OUTSIDE BOX</th><th>UNSURE</th><th>Not marked</th><th>Precision</th></tr>${det}</table>
+  <h2>TP, FP, FN, TN for each model and threshold (from your marks)</h2>
+  <div class="note">Counted over every candidate you marked (UNSURE and not-marked left out). TP = flagged and real (NEW/CLEARED). FP = flagged but NO CHANGE. FN = real but not flagged. TN = NO CHANGE and not flagged. Precision = TP/(TP+FP). Recall = TP/(TP+FN). Accuracy = (TP+TN)/all counted.</div>
+  <table><tr><th>Village</th><th>Model</th><th>Threshold</th><th>Counted</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th><th>Accuracy</th></tr>${cm}</table>
+  <div class="note">Marks are saved automatically in this browser. Use "Export my marks" on a village page to keep a CSV copy, and "Import marks" to load it back on another computer or browser.</div>`;
+}
+
+function features(){return `<h2>Simple-5: the main model on this page</h2>
+  <div class="help">A single formula, no random forest. It can run inside Google Earth Engine for every village in Kerala.<br><code>/*FORMULA*/</code></div>
+  <table><tr><th>Feature</th><th>Source</th><th>What it measures</th><th>Effect</th></tr>
+  <tr><td><b>d_bright</b></td><td>Sentinel-2</td><td>Change in visible brightness (after − before)</td><td>Brighter = more likely change (new roof, bare soil)</td></tr>
+  <tr><td><b>bsi1</b></td><td>Sentinel-2</td><td>Bare-soil index AFTER</td><td>More bare soil = more likely</td></tr>
+  <tr><td><b>ndvi1</b></td><td>Sentinel-2</td><td>Greenness (NDVI) AFTER</td><td>Still very green = less likely</td></tr>
+  <tr><td><b>drise</b></td><td>Dynamic World</td><td>Rise in built-up probability, minus the village-wide drift</td><td>Bigger rise = more likely</td></tr>
+  <tr><td><b>base</b></td><td>Dynamic World</td><td>Built-up probability BEFORE</td><td>Already built-up = less likely to be new</td></tr></table>
+  <div class="note">Trained on 680 labels from 15 other villages (Tests 1–3). Not trained on any of these 5 villages. Flag at 0.7 (strict) or 0.5 (catch more, more false alarms).</div>
+  <h2>Older models for comparison: RF5 (5) and RF-21 (21)</h2>
+  <div class="note">All features are averaged over the 10 m pixels of each candidate patch. BEFORE = Nov 2024 – Mar 2025, AFTER = Nov 2025 – Mar 2026 (dry season, fewer clouds). Only months with a clear scene (cloud under 35%) are used; Sentinel-2 pixels are also cleaned with Cloud Score+ (cs_cdf ≥ 0.6). Esri Wayback photos are NOT used by any model, only for checking.</div>
+  <h2>RF5 (current model): 5 features</h2>
+  <table><tr><th>Feature</th><th>Source</th><th>What it measures</th></tr>
+  <tr><td><b>d_bright</b></td><td>Sentinel-2</td><td>Change in visible brightness</td></tr>
+  <tr><td><b>feb</b></td><td>Dynamic World</td><td>Built-up rise in February</td></tr>
+  <tr><td><b>base</b></td><td>Dynamic World</td><td>Built-up probability before</td></tr>
+  <tr><td><b>old_in</b></td><td>Open Buildings</td><td>Patch already has a known building</td></tr>
+  <tr><td><b>d_vv</b></td><td>Sentinel-1</td><td>Change in radar VV</td></tr></table>
+  <div class="note">RF5: Random Forest, 500 trees × 5 seeds, trained on Test 1's 234 labels; missing values filled with 0. It has no greenery level (NDVI), no bare-soil, no slope, no tree-loss and only one month of built-up change, which is why it struggles in hilly, tree-covered villages.</div>
+  <h2>RF-21 (new model): 21 features</h2>
+  <table><tr><th>#</th><th>Feature</th><th>Group</th><th>Data source</th><th>What it measures</th><th>Why it helps</th><th>In RF5</th><th>In RF-21</th></tr><tr class="r21"><td>1</td><td><b>base</b></td><td>Built-up (Dynamic World)</td><td>Dynamic World</td><td>Built-up probability BEFORE (median of Nov 2024–Mar 2025)</td><td>Low = pehle khali/hara tha. Pehle se built-up jagah naya change nahi.</td><td>Yes</td><td>Yes</td></tr><tr class=""><td>2</td><td><b>now</b></td><td>Built-up (Dynamic World)</td><td>Dynamic World</td><td>Built-up probability AFTER (median of Nov 2025–Mar 2026)</td><td>High = ab built-up dikh raha hai.</td><td></td><td>Yes</td></tr><tr class=""><td>3</td><td><b>drise</b></td><td>Built-up (Dynamic World)</td><td>Dynamic World</td><td>Median monthly rise in built-up (after − before), minus the village-wide drift</td><td>Asli badhat. Drift hatane se poore gaon ka season/haze ka farak cancel hota hai.</td><td></td><td>Yes</td></tr><tr class=""><td>4</td><td><b>nrise</b></td><td>Built-up (Dynamic World)</td><td>Dynamic World</td><td>How many of the 5 months (Nov–Mar) show a rise of 0.15 or more</td><td>Lagatar kai mahine change = pakka. Ek mahine ka spike = noise.</td><td></td><td>Yes</td></tr><tr class=""><td>5</td><td><b>jfm_n</b></td><td>Built-up (Dynamic World)</td><td>Dynamic World</td><td>How many of Jan, Feb, Mar show a rise of 0.15 or more</td><td>Sabse saaf (kam badal wale) mahino mein change dikha ya nahi.</td><td></td><td>Yes</td></tr><tr class="r21"><td>6</td><td><b>feb</b></td><td>Built-up (Dynamic World)</td><td>Dynamic World</td><td>Built-up rise in February only (minus drift)</td><td>February sabse clear mahina hai, uska signal sabse reliable.</td><td>Yes</td><td>Yes</td></tr><tr class=""><td>7</td><td><b>dtrees</b></td><td>Trees (Dynamic World)</td><td>Dynamic World</td><td>Change in tree probability (after − before)</td><td>Ped kam hue = jagah saaf hui. Sirf ped kate aur kuch nahi bana, woh bhi alag pehchana jaata hai.</td><td></td><td>Yes</td></tr><tr class=""><td>8</td><td><b>d_ndvi</b></td><td>Optical (Sentinel-2)</td><td>Sentinel-2 + Cloud Score+</td><td>Change in NDVI (greenery)</td><td>Greenery kam hui = construction/clearing.</td><td></td><td>Yes</td></tr><tr class=""><td>9</td><td><b>d_ndbi</b></td><td>Optical (Sentinel-2)</td><td>Sentinel-2 + Cloud Score+</td><td>Change in NDBI (built-up index, SWIR vs NIR)</td><td>Concrete/chhat ka signal badha.</td><td></td><td>Yes</td></tr><tr class=""><td>10</td><td><b>d_bsi</b></td><td>Optical (Sentinel-2)</td><td>Sentinel-2 + Cloud Score+</td><td>Change in BSI (bare soil index)</td><td>Khuli mitti badhi = zameen saaf / foundation.</td><td></td><td>Yes</td></tr><tr class="r21"><td>11</td><td><b>d_bright</b></td><td>Optical (Sentinel-2)</td><td>Sentinel-2 + Cloud Score+</td><td>Change in visible brightness (mean of blue, green, red)</td><td>Nayi chhat (white/tin) aur saaf mitti chamakti hai.</td><td>Yes</td><td>Yes</td></tr><tr class=""><td>12</td><td><b>ndvi1</b></td><td>Optical (Sentinel-2)</td><td>Sentinel-2 + Cloud Score+</td><td>NDVI AFTER (level, not change)</td><td>Ab bhi bahut hara hai to change ka chance kam. Pakde gaye real changes mein ~0.48, miss hue mein ~0.60.</td><td></td><td>Yes</td></tr><tr class=""><td>13</td><td><b>bsi1</b></td><td>Optical (Sentinel-2)</td><td>Sentinel-2 + Cloud Score+</td><td>Bare soil index AFTER</td><td>Ab khuli mitti kitni hai.</td><td></td><td>Yes</td></tr><tr class="r21"><td>14</td><td><b>d_vv</b></td><td>Radar (Sentinel-1)</td><td>Sentinel-1 GRD</td><td>Change in VV backscatter (dB)</td><td>Deewar/chhat radar ko zyada lautati hai. Badal mein bhi kaam karta hai.</td><td>Yes</td><td>Yes</td></tr><tr class=""><td>15</td><td><b>d_vh</b></td><td>Radar (Sentinel-1)</td><td>Sentinel-1 GRD</td><td>Change in VH backscatter (dB)</td><td>VH ped/vegetation pe zyada react karta hai; ped kam hone pe girta hai.</td><td></td><td>Yes</td></tr><tr class=""><td>16</td><td><b>vv1</b></td><td>Radar (Sentinel-1)</td><td>Sentinel-1 GRD</td><td>VV backscatter AFTER (dB)</td><td>Ab kitna "hard surface" hai.</td><td></td><td>Yes</td></tr><tr class=""><td>17</td><td><b>d_ratio</b></td><td>Radar (Sentinel-1)</td><td>Sentinel-1 GRD</td><td>d_vh − d_vv</td><td>Building vs vegetation ka farak alag karta hai.</td><td></td><td>Yes</td></tr><tr class="r21"><td>18</td><td><b>old_in</b></td><td>Old buildings</td><td>Google Open Buildings v3 (conf ≥ 0.65) + Temporal 2023</td><td>Share of the patch already covered by a known building</td><td>Purana ghar naya na gina jaaye (false alarm kam).</td><td>Yes</td><td>Yes</td></tr><tr class=""><td>19</td><td><b>old_near</b></td><td>Old buildings</td><td>Google Open Buildings v3 + Temporal 2023</td><td>Old-building density in an ~110 m window around each pixel</td><td>Basti ke paas naye ghar zyada bante hain; jungle ke beech kam.</td><td></td><td>Yes</td></tr><tr class=""><td>20</td><td><b>slope</b></td><td>Terrain</td><td>Copernicus GLO-30 DEM</td><td>Mean slope of the patch (degrees)</td><td>Hilly area mein dhalaan pe shadow aur galat signal aate hain; model ko pata rehta hai.</td><td></td><td>Yes</td></tr><tr class=""><td>21</td><td><b>lpx</b></td><td>Size</td><td>Candidate patch</td><td>log(number of 10 m pixels in the patch)</td><td>Bahut chhote patch zyada noisy, bahut bade mein ek ghar ka signal dab jaata hai.</td><td></td><td>Yes</td></tr></table>
+  <div class="note">RF-21: Random Forest, 500 trees, min 3 samples per leaf, sqrt features per split, balanced class weight, 5 seeds averaged; missing values filled with the median. Trained on 680 labels from 15 villages (none of these 5 villages). Highlighted rows = the 5 features RF5 also uses.</div>
+  <h2>Feature groups at a glance</h2>
+  <table><tr><th>Group</th><th>Count</th><th>Question it answers</th></tr>
+  <tr><td>Built-up, Dynamic World</td><td>6</td><td>Did built-up go up, by how much, and did it stay up for several months?</td></tr>
+  <tr><td>Trees, Dynamic World</td><td>1</td><td>Were trees removed?</td></tr>
+  <tr><td>Optical, Sentinel-2</td><td>6</td><td>Did greenery drop, bare soil or roofs appear, and how green is it now?</td></tr>
+  <tr><td>Radar, Sentinel-1</td><td>4</td><td>Did a hard surface (walls, roofs) appear? Works through clouds.</td></tr>
+  <tr><td>Old buildings</td><td>2</td><td>Was a building already there, or is it near a settlement?</td></tr>
+  <tr><td>Terrain + size</td><td>2</td><td>Is it steep, and how big is the patch?</td></tr></table>
+  <div class="note"><b>Limit:</b> all inputs are 10 m pixels. A new house that sits between trees fills only part of one pixel, so greenery stays high and these features barely move. That is why most missed changes look like "no change" to every model.</div>`}
+function help(){return `<h2>How to use</h2><div class="help">
+  1. Open a village tab. Each card is one candidate patch (all 178, flagged or not). The green tag = Simple-5 flags it at 0.7; blue score chips = which models flag it. Left photo = before (Esri Wayback, 3 Feb 2025), right photo = after (5 May 2026). The yellow outline is the patch.<br>
+  2. Decide and click: <b>NEW</b> = new building or construction; <b>CLEARED</b> = land cleared, levelled or earth-filled; <b>NO CHANGE</b> = nothing real changed (also crops, quarry, only trees cut); <b>UNSURE</b> = cannot tell (haze, cloud); <b>OUTSIDE BOX</b> = there is new built-up or clearing, but only next to the patch, outside the yellow line.<br>
+  3. If the small photo is not clear, click it to enlarge, or open "Wayback before / after" to see the same place in the Esri Wayback viewer.<br>
+  4. Keyboard: hover a card and press 1, 2, 3, 4, 5 (0 clears).<br>
+  5. Open <b>Results table</b>. It is the same table as the report, but counted only from your marks.<br>
+  6. Marks are saved in this browser (local storage). Export a CSV to keep them safe.</div>
+  <div class="note">Scores: Simple-5 = the new simple model (logistic formula on 5 satellite features, flag at 0.7). RF-21 = random forest on 21 features (flag at 0.5). RF5 = earlier model (flag at 0.5). None of these 5 villages was used to train any model.</div>`}
+
+// ---- Claude's own check: separate page, never uses your marks ----
+const CK=l=>l==='NEW'||l==='CLEARED'?'REAL':l==='UNSURE'||l==='not checked'?'UNSURE':'NO';
+function ccard(p){const v=VIL.find(x=>x.name===p.v),b=by(p);
+  return `<div class="card m-NEW" data-id="${p.id}"><div class="ch"><span><b>${p.id}</b><span class="tag t-${b}">${byTxt[b]}</span></span>
+  ${chips(p)}</div>
+  <div class="pics"><figure><img loading="lazy" src="images/${p.id}_b.jpg"><figcaption>BEFORE ${v.bdate}</figcaption></figure>
+  <figure><img loading="lazy" src="images/${p.id}_a.jpg"><figcaption>AFTER ${v.adate}</figcaption></figure></div>
+  <div class="meta"><span>Claude: <b>${p.claude}</b></span><span>size ${p.px} px</span>
+  <a target="_blank" href="${wb(v.brid,p)}">Wayback before</a><a target="_blank" href="${wb(v.arid,p)}">Wayback after</a></div>
+  <div class="btns">${['NEW','CLEARED','NO','UNSURE','OUTSIDE'].map((l,i)=>`<button data-l="${l}" class="${marks[p.id]===l?'sel':''}">${i+1}. ${LAB[l]}</button>`).join('')}</div></div>`}
+function claudePage(){
+  const NF=PTS.filter(p=>p.s5<.7), names=[...VIL.map(v=>v.name),'All'];
+  let nf='';
+  names.forEach(n=>{const ps=NF.filter(p=>n==='All'||p.v===n), c=l=>ps.filter(p=>p.claude===l).length,
+    real=c('NEW')+c('CLEARED'), no=ps.filter(p=>CK(p.claude)==='NO').length, un=ps.filter(p=>CK(p.claude)==='UNSURE').length;
+    nf+=`<tr class="${n==='All'?'tot':''}"><td>${n==='All'?'All 5 villages':n}</td><td>${PTS.filter(p=>n==='All'||p.v===n).length}</td><td>${ps.length}</td><td>${c('NEW')}</td><td>${c('CLEARED')}</td><td><b>${real}</b></td><td>${no}</td><td>${un}</td><td><b>${pct(real,real+no)}</b></td></tr>`});
+  let rc='';
+  names.forEach(n=>{const ps=PTS.filter(p=>(n==='All'||p.v===n)&&CK(p.claude)==='REAL'), f=(c,t)=>ps.filter(p=>p[c]>=t).length;
+    rc+=`<tr class="${n==='All'?'tot':''}"><td>${n==='All'?'All 5 villages':n}</td><td><b>${ps.length}</b></td>`+[['s5',.5],['s5',.7],['rf21',.5],['rf21',.7],['rf5',.5],['rf5',.7]].map(([c,t])=>`<td>${f(c,t)} (${pct(f(c,t),ps.length)})</td><td>${ps.length-f(c,t)}</td>`).join('')+`</tr>`});
+  let cm='';
+  ['All',...VIL.map(v=>v.name)].forEach((n,vi)=>MS.forEach(([mn,c],mi)=>[.5,.7].forEach((th,ti)=>{
+    const ps=PTS.filter(p=>(n==='All'||p.v===n)&&CK(p.claude)!=='UNSURE');
+    let tp=0,fp=0,fn=0,tn=0; ps.forEach(p=>{const r=CK(p.claude)==='REAL',f=p[c]>=th; if(f&&r)tp++;else if(f)fp++;else if(r)fn++;else tn++});
+    const first=mi===0&&ti===0;
+    cm+=`<tr class="${vi===0?'r21':''} ${first&&vi>0?'tot':''}"><td>${first?(n==='All'?'<b>All 5 villages</b>':n):''}</td><td>${ti===0?mn:''}</td><td>${th}</td><td>${ps.length}</td><td><b>${tp}</b></td><td><b>${fp}</b></td><td><b>${fn}</b></td><td><b>${tn}</b></td><td>${pct(tp,tp+fp)}</td><td>${pct(tp,tp+fn)}</td><td>${pct(tp+tn,ps.length)}</td></tr>`})));
+  const vf=document.getElementById('cv')?.value||'All', miss=NF.filter(p=>CK(p.claude)==='REAL'&&(vf==='All'||p.v===vf)).sort((a,b)=>b.s5-a.s5);
+  return `<h2>Claude check: every one of the 178 patches</h2>
+  <div class="note">This page is separate from your Results table and does not use your marks. Claude looked at the Wayback before/after photo of <b>all ${PTS.length} candidate patches</b> (flagged or not). The first table counts the ${NF.length} patches Simple-5 did NOT flag at 0.7. Real = NEW or CLEARED. NO includes crops, quarry and tree cutting. Photos are small and some are hazy, so treat this as a strong first pass, not final truth.</div>
+  <table><tr><th>Village</th><th>All candidates</th><th>Not flagged by Simple-5 (0.7)</th><th>NEW</th><th>CLEARED</th><th>Real missed</th><th>No change</th><th>Unsure</th><th>% real (missed rate)</th></tr>${nf}</table>
+  <h2>Real changes found and missed by each model (Claude labels, all 178)</h2>
+  <div class="note">Real changes = all patches Claude labelled NEW or CLEARED, flagged or not. Found = model score at or above the threshold. Missed = real but below the threshold (FN).</div>
+  <table><tr><th rowspan=2>Village</th><th rowspan=2>Real changes</th><th colspan=2>Simple-5 0.5</th><th colspan=2>Simple-5 0.7</th><th colspan=2>RF-21 0.5</th><th colspan=2>RF-21 0.7</th><th colspan=2>RF5 0.5</th><th colspan=2>RF5 0.7</th></tr>
+  <tr><th>Found</th><th>Missed</th><th>Found</th><th>Missed</th><th>Found</th><th>Missed</th><th>Found</th><th>Missed</th><th>Found</th><th>Missed</th><th>Found</th><th>Missed</th></tr>${rc}</table>
+  <h2>TP, FP, FN, TN for each model and threshold (Claude labels, all 178)</h2>
+  <div class="note">Counted over all 178 candidates minus Claude's UNSURE ones. TP = flagged and real. FP = flagged but no change. FN = real but not flagged. TN = no change and not flagged. Precision = TP/(TP+FP). Recall = TP/(TP+FN). Accuracy = (TP+TN)/counted.</div>
+  <table><tr><th>Village</th><th>Model</th><th>Threshold</th><th>Counted</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th><th>Accuracy</th></tr>${cm}</table>
+  <h2>Real changes Simple-5 missed at 0.7 – the FN (${miss.length})</h2>
+  <div class="note">Your own mark on each card below goes into YOUR Results table only (Claude's tables above stay as they are). Show village: <select id="cv">${['All',...VIL.map(v=>v.name)].map(n=>`<option ${n===vf?'selected':''}>${n}</option>`).join('')}</select> &nbsp; Click a photo to enlarge.</div>
+  <div class="grid">${miss.map(ccard).join('')||'<p>None.</p>'}</div>`}
+
+function mapPage(){
+  const L=[['TP','#00c800','flagged and real change (correct catch)'],['FP','#ff0000','flagged but no real change (false alarm)'],['FN','#ffa500','real change the model missed'],['TN','#b4b4b4','no change and not flagged (correct)'],['UNSURE','#ff00ff','photo not clear enough to decide']];
+  return `<h2>Map: results in Google Earth (KML)</h2>
+  <div class="help">Open a KML file in <b>Google Earth Pro</b> (File → Open) or drag it into <b>earth.google.com</b>. Each patch is coloured by its result, using Claude's check of the before/after photos. White lines = the 5 village boundaries. Click a patch to see its scores and links to the Wayback photos.</div>
+  <div class="legend" style="line-height:2">${L.map(([k,c,t])=>`<div><span style="background:${c}"></span><b>${k}</b> = ${t}</div>`).join('')}</div>
+  <h2>KML files</h2><table><tr><th>File</th><th>Model and threshold</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Unsure</th></tr>
+  ${KML.map(k=>`<tr class="${k.main?'r21':''}"><td><a href="kml/${k.file}" download>${k.file}</a>${k.main?' <b>(main)</b>':''}</td><td>${k.name} ≥ ${k.thr}</td><td>${k.TP}</td><td>${k.FP}</td><td>${k.FN}</td><td>${k.TN}</td><td>${k.UNSURE}</td></tr>`).join('')}</table>
+  <div class="note">The same KML files are in the <b>kml</b> folder next to this page.</div>`}
+function render(){
+  tabs(); const m=document.getElementById('main');
+  m.innerHTML=tab==='results'?results():tab==='claude'?claudePage():tab==='map'?mapPage():tab==='features'?features():tab==='help'?help():village(tab);
+  m.querySelectorAll('.card').forEach(c=>{
+    c.onmouseenter=()=>{hot=c.dataset.id;c.classList.add('hot')}; c.onmouseleave=()=>{c.classList.remove('hot');if(hot===c.dataset.id)hot=null};
+    c.querySelectorAll('.btns button').forEach(b=>b.onclick=()=>setMark(c.dataset.id,b.dataset.l));
+    c.querySelectorAll('img').forEach(i=>i.onclick=()=>zoom(c.dataset.id));});
+  const cv=document.getElementById('cv'); if(cv)cv.onchange=render;
+  const orl=document.getElementById('outReal'); if(orl)orl.onchange=()=>{outReal=orl.checked;localStorage.setItem(KEY+'_outreal',outReal?'1':'0');render()};
+}
+function setMark(id,l){if(marks[id]===l||!l)delete marks[id];else marks[id]=l;save();
+  const c=document.querySelector(`.card[data-id="${id}"]`);
+  if(c&&tab!=='claude'&&!document.getElementById('fUnmarked').checked){const n=document.createElement('div');n.innerHTML=card(PTS.find(p=>p.id===id));const nc=n.firstElementChild;c.replaceWith(nc);
+    nc.onmouseenter=()=>{hot=id;nc.classList.add('hot')};nc.onmouseleave=()=>{nc.classList.remove('hot');if(hot===id)hot=null};
+    nc.querySelectorAll('.btns button').forEach(b=>b.onclick=()=>setMark(id,b.dataset.l));nc.querySelectorAll('img').forEach(i=>i.onclick=()=>zoom(id));
+    if(nc.matches(':hover'))nc.classList.add('hot');tabs();}
+  else render();}
+function zoom(id){const p=PTS.find(x=>x.id===id),v=VIL.find(x=>x.name===p.v);
+  document.getElementById('lbB').src=`images/${id}_b.jpg`;document.getElementById('lbA').src=`images/${id}_a.jpg`;
+  document.getElementById('lbC').textContent=`${id}   before ${v.bdate}  |  after ${v.adate}   (click anywhere to close)`;document.getElementById('lb').style.display='flex'}
+document.getElementById('lb').onclick=()=>document.getElementById('lb').style.display='none';
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lb').style.display='none';
+  if(!hot)return;const l={'1':'NEW','2':'CLEARED','3':'NO','4':'UNSURE','5':'OUTSIDE','0':''}[e.key];if(l!==undefined){delete marks[hot];setMark(hot,l)}});
+['fModel','fUnmarked','fClaude'].forEach(i=>document.getElementById(i).onchange=render);
+document.getElementById('bExport').onclick=()=>{const rows=['id,village,lat,lon,px,simple5_score,rf21_score,rf5_score,simple5_flag_07,my_label,real'].concat(PTS.map(p=>[p.id,p.v,p.lat,p.lon,p.px,p.s5,p.rf21,p.rf5,p.s5>=.7?1:0,marks[p.id]||'',marks[p.id]?(REAL(marks[p.id])?1:marks[p.id]==='UNSURE'?'':0):''].join(',')));
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.join('\n')],{type:'text/csv'}));a.download='my_marks_thrissur5.csv';a.click()};
+document.getElementById('bImport').onclick=()=>document.getElementById('fileIn').click();
+document.getElementById('fileIn').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const L=t.trim().split(/\r?\n/),h=L[0].split(','),ii=h.indexOf('id'),il=h.indexOf('my_label');let n=0;
+  L.slice(1).forEach(r=>{const c=r.split(',');if(c[ii]&&['NEW','CLEARED','NO','UNSURE','OUTSIDE'].includes(c[il])){marks[c[ii]]=c[il];n++}});save();render();document.getElementById('main').insertAdjacentHTML('afterbegin',`<div class="help">Imported ${n} marks.</div>`)})};
+document.getElementById('bReset').onclick=()=>{if(Object.keys(marks).length&&window.confirm('Clear all your marks?')){marks={};save();render()}};
+render();
+</script>
+</body>
+</html>
