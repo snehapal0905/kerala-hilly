@@ -22,3 +22,6 @@ All model experiments after Test 3: rolling 5 ('hill', mislabelled as hilly; rea
 # 07 final_model_geo (9 Dec 2026)
 score = sqrt(RF5 x TS), flag if >= 0.39. RF5 = 5 random forests on d_bright, feb, base, old_in, d_vv (Test 1 labels); TS = ExtraTrees on 12 monthly features (1,519 labels).
 Hilly-5 (corrected labels): TP 117, FP 29, FN 75, TN 618 (P 80%, R 61%); threshold was tuned there.
+
+# 08 Ensemble v2 (10 Dec 2026)
+score = ( sqrt(RF5 x TS) + ET33 ) / 2, threshold 0.41, 1,905 labels (465 real). Adds ET33 (33 features) to the geo model.
