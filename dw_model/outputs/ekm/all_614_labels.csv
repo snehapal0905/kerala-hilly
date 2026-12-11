@@ -1,0 +1,615 @@
+id,village,lon,lat,area_m2,base_built,now_built,rise,feb_rise,trees_base,trees_now,confidence,on_old_building_frac,our_0_3_rule_flags,our_jan_rule_flags,corr,claude_label,round
+SBY-001,Sulthanbathery,76.222302,11.684053,500,0.09,0.27,0.17,0.18,0.5,0.37,Low,0.0,False,False,0.985095967078605,Cannot verify (same Wayback photo),
+SBY-002,Sulthanbathery,76.222709,11.680266,1400,0.24,0.53,0.26,0.26,0.48,0.2,High,0.14,True,True,0.9835936214726037,Cannot verify (same Wayback photo),
+SBY-003,Sulthanbathery,76.22261,11.679056,3600,0.17,0.4,0.21,0.23,0.55,0.32,Medium,0.06,True,True,0.9811051281545248,Cannot verify (same Wayback photo),
+SBY-004,Sulthanbathery,76.215224,11.677641,400,0.11,0.37,0.24,0.46,0.63,0.26,Medium,0.0,False,False,0.982866744060989,Cannot verify (same Wayback photo),
+SBY-005,Sulthanbathery,76.216691,11.677476,400,0.26,0.43,0.16,0.35,0.43,0.24,Low,0.0,True,True,0.9826079374828096,Cannot verify (same Wayback photo),
+SBY-006,Sulthanbathery,76.2163,11.677071,400,0.2,0.38,0.18,0.37,0.5,0.29,Medium,0.0,True,True,0.9792113872620376,Cannot verify (same Wayback photo),sample1
+SBY-007,Sulthanbathery,76.217616,11.676493,4700,0.16,0.35,0.19,0.31,0.56,0.33,Medium,0.06,True,True,0.9807289637640488,Cannot verify (same Wayback photo),sample1
+SBY-008,Sulthanbathery,76.228947,11.676454,5100,0.2,0.43,0.23,0.25,0.2,0.07,Medium,0.0,True,True,0.98356046386042,Cannot verify (same Wayback photo),
+SBY-009,Sulthanbathery,76.229519,11.675809,600,0.27,0.44,0.17,0.23,0.15,0.12,Low,0.0,False,False,0.980586990278236,Cannot verify (same Wayback photo),
+SBY-010,Sulthanbathery,76.226485,11.673287,5500,0.07,0.38,0.3,0.43,0.68,0.25,High,0.05,True,True,0.9857273648951282,Cannot verify (same Wayback photo),
+SBY-011,Sulthanbathery,76.242651,11.671988,1500,0.23,0.44,0.21,0.22,0.42,0.21,Medium,0.07,True,False,0.9812824072508086,Cannot verify (same Wayback photo),
+SBY-012,Sulthanbathery,76.234302,11.671769,700,0.14,0.33,0.19,0.24,0.56,0.31,Medium,0.29,False,False,0.9844817921696748,Cannot verify (same Wayback photo),
+SBY-013,Sulthanbathery,76.241582,11.67095,500,0.27,0.47,0.2,0.29,0.44,0.18,Medium,0.2,True,False,0.9817365241324786,Cannot verify (same Wayback photo),sample1
+SBY-014,Sulthanbathery,76.228754,11.668669,1200,0.27,0.53,0.26,0.37,0.44,0.15,High,0.17,False,False,0.9816228705197124,Cannot verify (same Wayback photo),
+SBY-015,Sulthanbathery,76.232682,11.667656,4100,0.09,0.43,0.32,0.38,0.63,0.21,High,0.05,True,True,0.9866382512508048,Cannot verify (same Wayback photo),
+SBY-016,Sulthanbathery,76.256021,11.667542,3200,0.2,0.43,0.22,0.22,0.22,0.19,Medium,0.03,True,True,0.9894481457956192,Cannot verify (same Wayback photo),
+SBY-017,Sulthanbathery,76.234049,11.667779,700,0.24,0.57,0.32,0.32,0.28,0.12,High,0.0,True,False,0.9818153285664692,Cannot verify (same Wayback photo),
+SBY-018,Sulthanbathery,76.254102,11.667519,2000,0.15,0.39,0.22,0.22,0.41,0.23,Medium,0.1,True,False,0.988309395396162,Cannot verify (same Wayback photo),
+SBY-019,Sulthanbathery,76.235074,11.666832,9000,0.16,0.42,0.26,0.36,0.57,0.23,High,0.1,True,True,0.9853683511774176,Cannot verify (same Wayback photo),
+SBY-020,Sulthanbathery,76.236625,11.666764,3400,0.21,0.54,0.33,0.39,0.52,0.19,High,0.0,True,True,0.9869033988046354,Cannot verify (same Wayback photo),
+SBY-021,Sulthanbathery,76.260484,11.666757,1500,0.06,0.26,0.19,0.19,0.66,0.43,Medium,0.27,False,False,0.9841172178594524,Cannot verify (same Wayback photo),
+SBY-022,Sulthanbathery,76.261475,11.666016,2600,0.2,0.4,0.2,0.21,0.52,0.29,Medium,0.08,True,True,0.9897997804759278,Cannot verify (same Wayback photo),
+SBY-023,Sulthanbathery,76.249878,11.665857,6800,0.25,0.56,0.3,0.3,0.35,0.17,High,0.03,True,True,0.9841237869437846,Cannot verify (same Wayback photo),
+SBY-024,Sulthanbathery,76.232107,11.665794,1700,0.06,0.38,0.3,0.35,0.7,0.29,High,0.0,False,False,0.9881492710736562,Cannot verify (same Wayback photo),sample1
+SBY-025,Sulthanbathery,76.251109,11.665069,6300,0.17,0.52,0.37,0.37,0.49,0.17,High,0.0,True,True,0.9873036356894924,Cannot verify (same Wayback photo),
+SBY-026,Sulthanbathery,76.237246,11.665152,1200,0.21,0.44,0.24,0.33,0.48,0.17,Medium,0.0,False,False,0.9893511132642115,Cannot verify (same Wayback photo),
+SBY-027,Sulthanbathery,76.235695,11.665234,400,0.26,0.47,0.21,0.37,0.46,0.25,Medium,0.25,True,False,0.9880189924594542,Cannot verify (same Wayback photo),sample2
+SBY-028,Sulthanbathery,76.237281,11.663651,1500,0.23,0.51,0.28,0.28,0.31,0.18,High,0.0,True,True,0.9895278189490156,Cannot verify (same Wayback photo),
+SBY-029,Sulthanbathery,76.250941,11.663351,500,0.26,0.44,0.17,0.17,0.42,0.25,Low,0.0,True,False,0.988543970045258,Cannot verify (same Wayback photo),
+SBY-030,Sulthanbathery,76.215411,11.661305,7500,0.22,0.48,0.27,0.3,0.49,0.19,High,0.01,True,True,0.9814907311870434,Cannot verify (same Wayback photo),
+SBY-031,Sulthanbathery,76.235024,11.66074,6500,0.24,0.55,0.31,0.36,0.42,0.16,High,0.0,True,True,0.9882331896583348,Cannot verify (same Wayback photo),
+SBY-032,Sulthanbathery,76.23879,11.660906,2700,0.16,0.5,0.3,0.37,0.57,0.2,High,0.0,True,True,0.9809622567519194,Cannot verify (same Wayback photo),
+SBY-033,Sulthanbathery,76.277183,11.660893,400,0.26,0.44,0.18,0.19,0.45,0.23,Medium,0.0,False,False,0.9895326021402686,Cannot verify (same Wayback photo),sample2
+SBY-034,Sulthanbathery,76.278619,11.659988,5600,0.1,0.42,0.29,0.28,0.59,0.2,High,0.02,True,True,0.9871235591153136,Cannot verify (same Wayback photo),sample2
+SBY-035,Sulthanbathery,76.246612,11.659633,1400,0.17,0.39,0.2,0.21,0.47,0.19,Medium,0.0,True,True,0.9906824933489752,Cannot verify (same Wayback photo),
+SBY-036,Sulthanbathery,76.239403,11.659458,500,0.28,0.44,0.16,0.38,0.43,0.28,Low,0.0,True,False,0.9855888345795089,Cannot verify (same Wayback photo),
+SBY-037,Sulthanbathery,76.243326,11.658947,14000,0.1,0.39,0.26,0.38,0.63,0.24,High,0.02,True,True,0.9895849352993668,Cannot verify (same Wayback photo),
+SBY-038,Sulthanbathery,76.27157,11.658684,2300,0.12,0.29,0.17,0.17,0.61,0.22,Low,0.0,False,False,0.9827879359945972,Cannot verify (same Wayback photo),
+SBY-039,Sulthanbathery,76.214057,11.658899,1200,0.1,0.3,0.2,0.22,0.59,0.12,Medium,0.0,False,False,0.982315120308832,Cannot verify (same Wayback photo),
+SBY-040,Sulthanbathery,76.275246,11.658596,500,0.26,0.46,0.2,0.2,0.3,0.19,Medium,0.0,True,False,0.9813014406039604,Cannot verify (same Wayback photo),
+SBY-041,Sulthanbathery,76.274603,11.658328,400,0.27,0.43,0.16,0.17,0.31,0.18,Low,0.0,False,False,0.9837880650161128,Cannot verify (same Wayback photo),sample1
+SBY-042,Sulthanbathery,76.274923,11.65801,400,0.26,0.44,0.18,0.2,0.31,0.19,Low,0.0,True,False,0.9812188949929992,Cannot verify (same Wayback photo),
+SBY-043,Sulthanbathery,76.242451,11.657971,800,0.2,0.42,0.22,0.24,0.53,0.26,Medium,0.0,False,False,0.9853240081997816,Cannot verify (same Wayback photo),
+SBY-044,Sulthanbathery,76.253914,11.657671,4100,0.19,0.4,0.2,0.2,0.4,0.19,Medium,0.15,True,False,0.984982941045011,Cannot verify (same Wayback photo),
+SBY-045,Sulthanbathery,76.246624,11.657041,23200,0.17,0.62,0.43,0.44,0.42,0.08,High,0.0,True,True,0.989417210298748,Cannot verify (same Wayback photo),
+SBY-046,Sulthanbathery,76.240097,11.657601,700,0.26,0.42,0.18,0.21,0.33,0.24,Low,0.0,True,True,0.9857958971123182,Cannot verify (same Wayback photo),
+SBY-047,Sulthanbathery,76.241546,11.657418,600,0.29,0.46,0.18,0.18,0.44,0.27,Low,0.0,False,False,0.987217781361319,Cannot verify (same Wayback photo),
+SBY-048,Sulthanbathery,76.262987,11.657088,700,0.27,0.52,0.25,0.17,0.34,0.19,Medium,0.0,True,False,0.9901052658502414,Cannot verify (same Wayback photo),
+SBY-049,Sulthanbathery,76.239189,11.656623,700,0.28,0.48,0.19,0.34,0.34,0.18,Medium,0.0,True,False,0.9877096431940252,Cannot verify (same Wayback photo),
+SBY-050,Sulthanbathery,76.215024,11.656614,1600,0.21,0.41,0.18,0.24,0.46,0.24,Low,0.0,True,True,0.984082080996975,Cannot verify (same Wayback photo),
+SBY-051,Sulthanbathery,76.216411,11.655498,13000,0.18,0.41,0.21,0.28,0.48,0.24,Medium,0.05,True,True,0.9892422534103332,Cannot verify (same Wayback photo),
+SBY-052,Sulthanbathery,76.282043,11.656203,1400,0.26,0.45,0.18,0.23,0.45,0.26,Low,0.0,True,False,0.9894084155892836,Cannot verify (same Wayback photo),
+SBY-053,Sulthanbathery,76.263469,11.655493,13400,0.15,0.45,0.28,0.28,0.56,0.07,High,0.01,True,False,0.9891598791432926,Cannot verify (same Wayback photo),sample2
+SBY-054,Sulthanbathery,76.247173,11.655732,2300,0.22,0.48,0.29,0.42,0.5,0.2,High,0.0,True,True,0.9805340216507528,Cannot verify (same Wayback photo),
+SBY-055,Sulthanbathery,76.23825,11.655527,2300,0.22,0.43,0.2,0.31,0.34,0.19,Medium,0.13,True,True,0.980401941199792,Cannot verify (same Wayback photo),
+SBY-056,Sulthanbathery,76.272737,11.655049,1700,0.14,0.35,0.17,0.21,0.36,0.26,Low,0.0,True,True,0.9798924596893076,Cannot verify (same Wayback photo),
+SBY-057,Sulthanbathery,76.230035,11.655112,700,0.21,0.42,0.19,0.19,0.41,0.24,Medium,0.0,True,True,0.9824927112019266,Cannot verify (same Wayback photo),
+SBY-058,Sulthanbathery,76.241543,11.655037,800,0.21,0.43,0.22,0.35,0.24,0.13,Medium,0.0,True,True,0.9861157161126668,Cannot verify (same Wayback photo),
+SBY-059,Sulthanbathery,76.245256,11.655011,900,0.28,0.49,0.22,0.34,0.41,0.16,Medium,0.0,True,False,0.9802442965035328,Cannot verify (same Wayback photo),
+SBY-060,Sulthanbathery,76.231744,11.654579,1700,0.19,0.39,0.2,0.16,0.48,0.26,Medium,0.06,True,False,0.9849132137440872,Cannot verify (same Wayback photo),sample2
+SBY-061,Sulthanbathery,76.272606,11.654107,9200,0.07,0.32,0.22,0.23,0.53,0.31,Medium,0.04,True,True,0.9858429517566868,Cannot verify (same Wayback photo),
+SBY-062,Sulthanbathery,76.225168,11.654332,4900,0.18,0.4,0.21,0.22,0.31,0.19,Medium,0.0,True,True,0.9920146674896952,Cannot verify (same Wayback photo),sample1
+SBY-063,Sulthanbathery,76.264984,11.654211,600,0.26,0.45,0.18,0.18,0.46,0.3,Medium,0.0,True,False,0.98903506896719,Cannot verify (same Wayback photo),
+SBY-064,Sulthanbathery,76.267997,11.654226,1600,0.16,0.36,0.17,0.19,0.52,0.3,Low,0.0,True,True,0.985928966061801,Cannot verify (same Wayback photo),
+SBY-065,Sulthanbathery,76.268575,11.653992,1200,0.25,0.45,0.2,0.23,0.46,0.25,Medium,0.0,True,False,0.9860894399343948,Cannot verify (same Wayback photo),
+SBY-066,Sulthanbathery,76.217582,11.654145,700,0.2,0.42,0.21,0.3,0.48,0.23,Medium,0.29,True,False,0.9888247664647396,Cannot verify (same Wayback photo),sample2
+SBY-067,Sulthanbathery,76.243763,11.653852,700,0.26,0.52,0.26,0.36,0.47,0.16,High,0.0,True,True,0.9843053850349296,Cannot verify (same Wayback photo),
+SBY-068,Sulthanbathery,76.216181,11.653549,4900,0.18,0.41,0.22,0.23,0.5,0.27,Medium,0.0,True,True,0.9884282900289888,Cannot verify (same Wayback photo),sample2
+SBY-069,Sulthanbathery,76.219029,11.652965,4500,0.19,0.5,0.3,0.33,0.44,0.12,High,0.0,True,True,0.9887624813452102,Cannot verify (same Wayback photo),
+SBY-070,Sulthanbathery,76.23956,11.652894,6900,0.24,0.46,0.21,0.27,0.22,0.11,Medium,0.01,True,True,0.9825322566709902,Cannot verify (same Wayback photo),
+SBY-071,Sulthanbathery,76.272267,11.653022,500,0.24,0.41,0.18,0.18,0.41,0.22,Medium,0.0,False,False,0.9847987957631316,Cannot verify (same Wayback photo),
+SBY-072,Sulthanbathery,76.228021,11.652358,8500,0.17,0.47,0.3,0.3,0.55,0.24,High,0.16,True,True,0.9859299772337146,Cannot verify (same Wayback photo),
+SBY-073,Sulthanbathery,76.256991,11.652503,700,0.25,0.49,0.24,0.24,0.46,0.21,Medium,0.0,True,True,0.9901029172370908,Cannot verify (same Wayback photo),
+SBY-074,Sulthanbathery,76.238525,11.652017,6500,0.16,0.51,0.33,0.45,0.52,0.14,High,0.09,True,True,0.9823967825339328,Cannot verify (same Wayback photo),
+SBY-075,Sulthanbathery,76.257647,11.652024,1100,0.26,0.44,0.18,0.28,0.44,0.24,Medium,0.0,True,False,0.9901409972174444,Cannot verify (same Wayback photo),
+SBY-076,Sulthanbathery,76.253925,11.651658,3100,0.17,0.42,0.24,0.26,0.46,0.21,Medium,0.0,True,True,0.9852177538459378,Cannot verify (same Wayback photo),
+SBY-077,Sulthanbathery,76.2241,11.651087,6000,0.24,0.44,0.19,0.3,0.4,0.22,Medium,0.02,True,True,0.9842932920257323,Cannot verify (same Wayback photo),
+SBY-078,Sulthanbathery,76.245018,11.650398,1400,0.23,0.48,0.24,0.28,0.45,0.24,Medium,0.0,True,False,0.9818741261351848,Cannot verify (same Wayback photo),
+SBY-079,Sulthanbathery,76.263788,11.650184,1000,0.24,0.46,0.22,0.22,0.44,0.22,Medium,0.2,True,True,0.9855706916964438,Cannot verify (same Wayback photo),
+SBY-080,Sulthanbathery,76.223573,11.649953,2600,0.2,0.43,0.22,0.44,0.51,0.17,Medium,0.08,True,True,0.9831431493664506,Cannot verify (same Wayback photo),
+SBY-081,Sulthanbathery,76.240925,11.649561,5100,0.12,0.36,0.22,0.23,0.32,0.05,Medium,0.0,True,True,0.989611770551776,Cannot verify (same Wayback photo),
+SBY-082,Sulthanbathery,76.262958,11.649202,400,0.28,0.5,0.21,0.22,0.4,0.2,Medium,0.0,True,False,0.9827158443608024,Cannot verify (same Wayback photo),
+SBY-083,Sulthanbathery,76.252916,11.64843,9300,0.1,0.44,0.32,0.32,0.38,0.16,High,0.0,True,True,0.9794149767655028,Cannot verify (same Wayback photo),sample1
+SBY-084,Sulthanbathery,76.263197,11.648632,1500,0.22,0.48,0.26,0.35,0.41,0.16,High,0.0,True,True,0.982542984327334,Cannot verify (same Wayback photo),
+SBY-085,Sulthanbathery,76.244212,11.6488,700,0.22,0.46,0.24,0.24,0.46,0.23,Medium,0.0,False,False,0.9816708558479988,Cannot verify (same Wayback photo),
+SBY-086,Sulthanbathery,76.23902,11.647799,7700,0.16,0.46,0.27,0.36,0.43,0.17,High,0.0,True,True,0.9845002166779928,Cannot verify (same Wayback photo),sample2
+SBY-087,Sulthanbathery,76.236026,11.647912,1700,0.24,0.53,0.28,0.28,0.34,0.16,High,0.06,True,True,0.988866106532975,Cannot verify (same Wayback photo),
+SBY-088,Sulthanbathery,76.264656,11.647733,1200,0.12,0.29,0.17,0.45,0.38,0.28,Low,0.0,False,False,0.9841040454300096,Cannot verify (same Wayback photo),
+SBY-089,Sulthanbathery,76.234478,11.647632,1300,0.08,0.3,0.2,0.23,0.69,0.31,Medium,0.0,False,False,0.9812876941450326,Cannot verify (same Wayback photo),
+SBY-090,Sulthanbathery,76.243602,11.64752,2500,0.28,0.49,0.22,0.26,0.19,0.1,Medium,0.0,True,True,0.980683421149822,Cannot verify (same Wayback photo),
+SBY-091,Sulthanbathery,76.265057,11.647193,5600,0.2,0.47,0.26,0.42,0.45,0.23,High,0.14,True,True,0.98467171601366,Cannot verify (same Wayback photo),sample2
+SBY-092,Sulthanbathery,76.248598,11.647136,2100,0.2,0.43,0.21,0.26,0.44,0.18,Medium,0.05,True,True,0.985182264943344,Cannot verify (same Wayback photo),sample1
+SBY-093,Sulthanbathery,76.236909,11.646958,2100,0.08,0.4,0.32,0.43,0.62,0.18,High,0.05,False,False,0.984001712369608,Cannot verify (same Wayback photo),
+SBY-094,Sulthanbathery,76.247882,11.646782,400,0.23,0.39,0.16,0.16,0.4,0.25,Low,0.0,True,False,0.9839785858698216,Cannot verify (same Wayback photo),
+SBY-095,Sulthanbathery,76.254354,11.646447,1800,0.17,0.43,0.24,0.38,0.42,0.13,Medium,0.06,True,True,0.9847535380246096,Cannot verify (same Wayback photo),
+SBY-096,Sulthanbathery,76.237013,11.645998,5400,0.09,0.33,0.22,0.22,0.64,0.23,Medium,0.0,False,False,0.9841986439714304,Cannot verify (same Wayback photo),
+SBY-097,Sulthanbathery,76.253542,11.645315,3500,0.21,0.47,0.26,0.34,0.36,0.12,High,0.0,True,True,0.982398870388964,Cannot verify (same Wayback photo),
+SBY-098,Sulthanbathery,76.25287,11.645046,2100,0.19,0.46,0.27,0.38,0.38,0.16,High,0.1,True,True,0.9821626254020652,Cannot verify (same Wayback photo),
+SBY-099,Sulthanbathery,76.257995,11.644884,1000,0.1,0.29,0.19,0.35,0.22,0.14,Medium,0.2,False,False,0.9816939104824596,Cannot verify (same Wayback photo),
+SBY-100,Sulthanbathery,76.250388,11.643784,2900,0.18,0.48,0.29,0.31,0.53,0.18,High,0.0,True,True,0.9867622920589306,Cannot verify (same Wayback photo),
+SBY-101,Sulthanbathery,76.257054,11.643669,4700,0.04,0.22,0.18,0.46,0.34,0.13,Medium,0.09,False,False,0.9826411383338464,Cannot verify (same Wayback photo),sample1
+SBY-102,Sulthanbathery,76.253331,11.643316,2900,0.07,0.28,0.18,0.18,0.7,0.44,Medium,0.0,True,True,0.983214097227235,Cannot verify (same Wayback photo),
+SBY-103,Sulthanbathery,76.250461,11.642333,6600,0.16,0.44,0.26,0.31,0.46,0.21,High,0.0,True,True,0.9892431101311604,Cannot verify (same Wayback photo),sample2
+SBY-104,Sulthanbathery,76.25348,11.642462,1600,0.12,0.31,0.18,0.33,0.55,0.32,Medium,0.19,True,True,0.982831357240332,Cannot verify (same Wayback photo),sample1
+SBY-105,Sulthanbathery,76.25689,11.642503,900,0.06,0.25,0.19,0.44,0.14,0.08,Medium,0.11,False,False,0.9865357643700894,Cannot verify (same Wayback photo),
+SBY-106,Sulthanbathery,76.254831,11.641002,4400,0.21,0.46,0.26,0.36,0.45,0.21,High,0.0,True,True,0.9880527346233235,Cannot verify (same Wayback photo),
+SBY-107,Sulthanbathery,76.253172,11.640281,4500,0.09,0.46,0.32,0.34,0.67,0.19,High,0.02,True,True,0.9856355296185298,Cannot verify (same Wayback photo),
+SBY-108,Sulthanbathery,76.25274,11.639003,500,0.27,0.46,0.19,0.22,0.35,0.21,Medium,0.0,True,False,0.9844808693229972,Cannot verify (same Wayback photo),
+KTD-001,Kunnathidavaka,76.027568,11.557574,3800,0.12,0.41,0.28,0.28,0.48,0.31,High,0.13,True,True,0.9824083224848864,Cannot verify (same Wayback photo),
+KTD-002,Kunnathidavaka,76.026063,11.553928,700,0.28,0.54,0.27,0.34,0.33,0.12,High,0.14,True,False,0.5767508986748604,No change,full
+KTD-003,Kunnathidavaka,76.035558,11.551947,12600,0.16,0.42,0.25,0.31,0.55,0.28,High,0.1,True,True,0.9859918544884904,Cannot verify (same Wayback photo),
+KTD-004,Kunnathidavaka,76.028416,11.552298,3200,0.23,0.51,0.27,0.39,0.43,0.18,High,0.19,True,True,0.943659105100312,No change,full
+KTD-005,Kunnathidavaka,76.027119,11.551649,2200,0.24,0.53,0.28,0.4,0.44,0.16,High,0.09,True,True,0.7979233732560105,No change,full
+KTD-006,Kunnathidavaka,76.0264,11.550949,400,0.25,0.5,0.24,0.36,0.43,0.18,Medium,0.0,True,False,0.7653087277134252,No change,full
+KTD-007,Kunnathidavaka,76.025037,11.550066,2800,0.13,0.41,0.25,0.4,0.56,0.27,Medium,0.07,True,True,0.6372212692124656,NEW building,sample1
+KTD-008,Kunnathidavaka,76.032191,11.54929,6400,0.19,0.49,0.29,0.3,0.48,0.18,High,0.09,True,True,0.9876920892368348,Cannot verify (same Wayback photo),
+KTD-009,Kunnathidavaka,76.039988,11.548744,3100,0.16,0.5,0.33,0.51,0.58,0.22,High,0.13,True,True,0.9900854780351568,Cannot verify (same Wayback photo),sample1
+KTD-010,Kunnathidavaka,76.029042,11.549163,1300,0.22,0.44,0.22,0.22,0.46,0.23,Medium,0.08,False,False,0.9829738475466536,Cannot verify (same Wayback photo),sample1
+KTD-011,Kunnathidavaka,76.032586,11.548723,5400,0.18,0.52,0.34,0.35,0.5,0.2,High,0.02,True,True,0.9867936945374018,Cannot verify (same Wayback photo),
+KTD-012,Kunnathidavaka,76.040689,11.548364,2300,0.18,0.41,0.21,0.31,0.52,0.3,Medium,0.0,True,True,0.9901504582780838,Cannot verify (same Wayback photo),
+KTD-013,Kunnathidavaka,76.029818,11.54803,10600,0.17,0.37,0.18,0.3,0.5,0.29,Medium,0.11,True,True,0.9861447167715784,Cannot verify (same Wayback photo),
+KTD-014,Kunnathidavaka,76.036499,11.546788,9500,0.21,0.44,0.23,0.33,0.52,0.26,Medium,0.06,True,True,0.9871468588122344,Cannot verify (same Wayback photo),
+KTD-015,Kunnathidavaka,76.032633,11.546458,21700,0.18,0.48,0.3,0.38,0.47,0.2,High,0.07,True,True,0.990110300446394,Cannot verify (same Wayback photo),sample2
+KTD-016,Kunnathidavaka,76.040187,11.54729,700,0.27,0.46,0.18,0.23,0.4,0.24,Medium,0.14,False,False,0.9902662683053528,Cannot verify (same Wayback photo),
+KTD-017,Kunnathidavaka,76.04515,11.546024,4000,0.17,0.38,0.21,0.4,0.32,0.2,Medium,0.0,True,True,0.9762640368508958,Cannot verify (same Wayback photo),
+KTD-018,Kunnathidavaka,76.034377,11.545196,7300,0.17,0.45,0.23,0.36,0.51,0.25,Medium,0.04,True,True,0.986977479017929,Cannot verify (same Wayback photo),
+KTD-019,Kunnathidavaka,76.037442,11.545903,800,0.18,0.4,0.23,0.24,0.52,0.24,Medium,0.12,False,False,0.985125369222527,Cannot verify (same Wayback photo),
+KTD-020,Kunnathidavaka,76.032814,11.544844,1300,0.26,0.45,0.21,0.38,0.46,0.24,Medium,0.08,True,True,0.9868931206101432,Cannot verify (same Wayback photo),
+KTD-021,Kunnathidavaka,76.044541,11.544365,1500,0.22,0.44,0.21,0.26,0.44,0.26,Medium,0.13,True,False,0.9825614414560798,Cannot verify (same Wayback photo),
+KTD-022,Kunnathidavaka,76.048965,11.544207,5400,0.22,0.46,0.24,0.26,0.41,0.2,Medium,0.13,True,True,0.9846168832037868,Cannot verify (same Wayback photo),
+KTD-023,Kunnathidavaka,76.021342,11.544411,1500,0.19,0.38,0.2,0.3,0.43,0.31,Medium,0.0,True,True,0.5985436442699048,No change,sample2
+KTD-024,Kunnathidavaka,76.053126,11.543891,1600,0.2,0.39,0.18,0.28,0.38,0.24,Medium,0.19,True,True,0.9893928950671302,Cannot verify (same Wayback photo),
+KTD-025,Kunnathidavaka,76.029539,11.543607,7100,0.13,0.43,0.27,0.34,0.59,0.26,High,0.08,True,True,0.9875015332236275,Cannot verify (same Wayback photo),
+KTD-026,Kunnathidavaka,76.03404,11.543794,900,0.24,0.42,0.17,0.22,0.42,0.27,Low,0.0,True,False,0.9819317788972768,Cannot verify (same Wayback photo),
+KTD-027,Kunnathidavaka,76.033242,11.54364,1700,0.24,0.48,0.26,0.29,0.37,0.21,High,0.0,True,True,0.9823610281412004,Cannot verify (same Wayback photo),
+KTD-028,Kunnathidavaka,76.043651,11.542806,4800,0.2,0.47,0.26,0.35,0.48,0.23,High,0.02,True,True,0.9854040920098934,Cannot verify (same Wayback photo),
+KTD-029,Kunnathidavaka,76.052001,11.543184,4200,0.19,0.46,0.28,0.3,0.41,0.21,High,0.14,True,True,0.9895052311258842,Cannot verify (same Wayback photo),
+KTD-030,Kunnathidavaka,76.050672,11.543357,1000,0.26,0.45,0.19,0.26,0.42,0.25,Medium,0.1,True,True,0.9866661132743364,Cannot verify (same Wayback photo),
+KTD-031,Kunnathidavaka,76.033922,11.543312,600,0.27,0.45,0.18,0.19,0.38,0.24,Low,0.0,True,False,0.9815441431313924,Cannot verify (same Wayback photo),
+KTD-032,Kunnathidavaka,76.044755,11.54289,4200,0.21,0.55,0.34,0.34,0.48,0.19,High,0.1,True,False,0.987131701567076,Cannot verify (same Wayback photo),
+KTD-033,Kunnathidavaka,76.051191,11.542406,500,0.22,0.4,0.21,0.3,0.36,0.22,Medium,0.0,True,False,0.986320040453937,Cannot verify (same Wayback photo),
+KTD-034,Kunnathidavaka,76.036561,11.542082,1800,0.25,0.45,0.2,0.26,0.39,0.22,Medium,0.0,True,False,0.9884509668871564,Cannot verify (same Wayback photo),sample2
+KTD-035,Kunnathidavaka,76.051787,11.54173,1100,0.22,0.37,0.16,0.16,0.35,0.29,Low,0.0,True,True,0.9867549878699988,Cannot verify (same Wayback photo),sample2
+KTD-036,Kunnathidavaka,76.047302,11.54148,1800,0.25,0.42,0.18,0.21,0.43,0.25,Low,0.17,True,True,0.9860981673033988,Cannot verify (same Wayback photo),sample1
+KTD-037,Kunnathidavaka,76.030859,11.541372,5100,0.12,0.3,0.18,0.22,0.56,0.39,Low,0.12,True,True,0.9865982573281156,Cannot verify (same Wayback photo),
+KTD-038,Kunnathidavaka,76.033378,11.540986,1700,0.25,0.45,0.2,0.2,0.43,0.3,Medium,0.12,True,True,0.9897718129056616,Cannot verify (same Wayback photo),
+KTD-039,Kunnathidavaka,76.04275,11.541098,500,0.26,0.46,0.2,0.2,0.44,0.25,Medium,0.2,True,False,0.9842574255440464,Cannot verify (same Wayback photo),
+KTD-040,Kunnathidavaka,76.050613,11.540663,6000,0.22,0.49,0.26,0.38,0.44,0.21,High,0.0,True,True,0.9886726620952244,Cannot verify (same Wayback photo),sample2
+KTD-041,Kunnathidavaka,76.045392,11.540214,1900,0.26,0.45,0.19,0.4,0.43,0.27,Medium,0.05,True,False,0.9860717959938552,Cannot verify (same Wayback photo),
+KTD-042,Kunnathidavaka,76.033126,11.540351,1800,0.16,0.36,0.19,0.22,0.51,0.33,Medium,0.17,True,True,0.9896423166240584,Cannot verify (same Wayback photo),
+KTD-043,Kunnathidavaka,76.046079,11.540221,2200,0.22,0.38,0.17,0.3,0.45,0.29,Low,0.14,False,False,0.9859726829935164,Cannot verify (same Wayback photo),
+KTD-044,Kunnathidavaka,76.042067,11.539238,15000,0.17,0.5,0.32,0.33,0.39,0.17,High,0.07,True,True,0.9886931148914528,Cannot verify (same Wayback photo),
+KTD-045,Kunnathidavaka,76.048204,11.539196,2900,0.17,0.4,0.21,0.21,0.48,0.32,Medium,0.07,True,True,0.9862746543522872,Cannot verify (same Wayback photo),
+KTD-046,Kunnathidavaka,76.020755,11.538854,10100,0.13,0.45,0.28,0.32,0.07,0.05,High,0.0,True,True,0.7063605607315504,No change,sample1
+KTD-047,Kunnathidavaka,76.030046,11.538782,4400,0.21,0.4,0.19,0.24,0.38,0.24,Medium,0.09,True,True,0.987700205850112,Cannot verify (same Wayback photo),
+KTD-048,Kunnathidavaka,76.034326,11.537816,3700,0.2,0.42,0.22,0.28,0.47,0.26,Medium,0.08,True,True,0.9892236643233796,Cannot verify (same Wayback photo),
+KTD-049,Kunnathidavaka,76.03924,11.538345,2900,0.18,0.41,0.22,0.24,0.5,0.25,Medium,0.07,True,True,0.985807520475138,Cannot verify (same Wayback photo),
+KTD-050,Kunnathidavaka,76.043506,11.538328,8700,0.15,0.4,0.22,0.34,0.55,0.27,Medium,0.03,True,True,0.9866564899318838,Cannot verify (same Wayback photo),
+KTD-051,Kunnathidavaka,76.040015,11.53788,400,0.24,0.42,0.18,0.21,0.4,0.26,Low,0.5,True,False,0.9879343807583608,Cannot verify (same Wayback photo),
+KTD-052,Kunnathidavaka,76.035722,11.537588,1000,0.23,0.4,0.16,0.18,0.49,0.32,Low,0.3,True,False,0.9862041065122324,Cannot verify (same Wayback photo),
+KTD-053,Kunnathidavaka,76.045955,11.53732,2900,0.28,0.5,0.23,0.25,0.42,0.22,Medium,0.03,True,False,0.9881326294808924,Cannot verify (same Wayback photo),
+KTD-054,Kunnathidavaka,76.043858,11.536567,5100,0.19,0.42,0.25,0.38,0.52,0.26,Medium,0.1,True,True,0.9860103393448548,Cannot verify (same Wayback photo),
+KTD-055,Kunnathidavaka,76.020594,11.536016,25600,0.08,0.38,0.28,0.34,0.5,0.29,High,0.12,True,True,0.7332799536543358,No change,full
+KTD-056,Kunnathidavaka,76.041606,11.536514,1100,0.25,0.43,0.17,0.21,0.33,0.21,Low,0.09,True,True,0.9846845819167152,Cannot verify (same Wayback photo),sample2
+KTD-057,Kunnathidavaka,76.030199,11.536247,4800,0.19,0.41,0.22,0.31,0.46,0.27,Medium,0.1,True,False,0.9871287355052212,Cannot verify (same Wayback photo),
+KTD-058,Kunnathidavaka,76.023511,11.536089,2200,0.2,0.39,0.19,0.32,0.24,0.17,Medium,0.14,True,True,0.6579081943411386,No change,sample1
+KTD-059,Kunnathidavaka,76.027882,11.536103,800,0.25,0.42,0.16,0.22,0.4,0.28,Low,0.25,True,False,0.9845253776391354,Cannot verify (same Wayback photo),sample2
+KTD-060,Kunnathidavaka,76.043231,11.535965,2000,0.04,0.21,0.17,0.17,0.73,0.44,Low,0.0,False,False,0.9850209519152576,Cannot verify (same Wayback photo),sample1
+KTD-061,Kunnathidavaka,76.044754,11.535713,1800,0.22,0.45,0.23,0.29,0.47,0.25,Medium,0.11,True,True,0.988757832744887,Cannot verify (same Wayback photo),
+KTD-062,Kunnathidavaka,76.035837,11.535822,5700,0.21,0.39,0.18,0.26,0.48,0.3,Low,0.05,True,True,0.9876325173092342,Cannot verify (same Wayback photo),sample1
+KTD-063,Kunnathidavaka,76.042119,11.535901,3000,0.07,0.29,0.2,0.23,0.67,0.4,Medium,0.07,True,True,0.985648846276744,Cannot verify (same Wayback photo),
+KTD-064,Kunnathidavaka,76.046381,11.53575,4900,0.13,0.46,0.3,0.3,0.6,0.21,High,0.0,True,True,0.9890953718190312,Cannot verify (same Wayback photo),
+KTD-065,Kunnathidavaka,76.039022,11.53548,3900,0.1,0.3,0.19,0.2,0.61,0.34,Medium,0.08,True,True,0.9844154235347544,Cannot verify (same Wayback photo),
+KTD-066,Kunnathidavaka,76.028348,11.534748,9200,0.19,0.43,0.24,0.27,0.47,0.26,Medium,0.09,True,True,0.9901525213865164,Cannot verify (same Wayback photo),
+KTD-067,Kunnathidavaka,76.041186,11.534665,500,0.08,0.25,0.17,0.17,0.63,0.38,Low,0.2,False,False,0.9816321302978808,Cannot verify (same Wayback photo),
+KTD-068,Kunnathidavaka,76.020619,11.534164,9300,0.2,0.4,0.19,0.24,0.34,0.22,Medium,0.1,True,False,0.7727109727052738,No change,full
+KTD-069,Kunnathidavaka,76.030581,11.5345,800,0.24,0.42,0.18,0.3,0.43,0.25,Medium,0.25,True,True,0.9871690374434734,Cannot verify (same Wayback photo),
+KTD-070,Kunnathidavaka,76.019175,11.533796,4400,0.17,0.43,0.26,0.27,0.19,0.12,High,0.02,True,False,0.7215392727474432,NEW building,full
+KTD-071,Kunnathidavaka,76.046927,11.53359,16700,0.17,0.51,0.34,0.35,0.44,0.17,High,0.08,True,True,0.9857181021152494,Cannot verify (same Wayback photo),
+KTD-072,Kunnathidavaka,76.021685,11.531276,12600,0.11,0.44,0.31,0.39,0.49,0.16,High,0.05,True,True,0.6397049029862268,NEW building,full
+KTD-073,Kunnathidavaka,76.023591,11.531207,1700,0.12,0.33,0.17,0.22,0.38,0.31,Low,0.06,True,True,0.6334786229289711,No change,full
+KTD-074,Kunnathidavaka,76.02377,11.529105,6000,0.21,0.41,0.19,0.2,0.48,0.3,Medium,0.1,True,True,0.641005665047326,No change,sample1
+KTD-075,Kunnathidavaka,76.017792,11.528579,3100,0.14,0.4,0.26,0.16,0.1,0.07,Medium,0.03,True,True,0.7106975974045654,NEW building,sample2
+KTD-076,Kunnathidavaka,76.023481,11.527386,500,0.2,0.36,0.16,0.21,0.51,0.35,Low,0.0,False,False,0.6074047139628094,No change,sample2
+KTD-077,Kunnathidavaka,76.026084,11.527127,4800,0.2,0.41,0.19,0.37,0.44,0.27,Medium,0.12,True,True,0.8599970550415401,No change,sample2
+KTD-078,Kunnathidavaka,76.019639,11.521053,2100,0.07,0.27,0.17,0.17,0.66,0.42,Low,0.1,False,False,0.6801608455217056,No change,sample1
+KTD-079,Kunnathidavaka,76.014657,11.520311,1400,0.06,0.25,0.19,0.2,0.55,0.31,Medium,0.0,False,False,0.4085225377619853,No change,full
+KTD-080,Kunnathidavaka,76.044414,11.519939,1500,0.06,0.24,0.19,0.3,0.56,0.36,Medium,0.13,False,False,0.9809819898952588,Cannot verify (same Wayback photo),
+EDV-001,Edavaka,75.977904,11.797657,1800,0.18,0.38,0.17,0.18,0.24,0.15,Low,0.0,True,False,0.7238421590968371,No change,full
+EDV-002,Edavaka,75.963997,11.797326,2100,0.06,0.32,0.24,0.25,0.67,0.34,Medium,0.1,False,False,0.4806587615545519,NEW building,full
+EDV-003,Edavaka,75.965811,11.797073,4700,0.2,0.44,0.23,0.23,0.48,0.22,Medium,0.04,True,False,0.6423978969461758,Unsure,full
+EDV-004,Edavaka,75.976301,11.796523,1500,0.14,0.31,0.17,0.26,0.42,0.29,Low,0.0,True,False,0.7034460493271115,CLEARED site / construction,full
+EDV-005,Edavaka,75.961329,11.793247,500,0.06,0.28,0.22,0.26,0.51,0.18,Medium,0.0,False,False,0.3243904040771831,NEW building,full
+EDV-006,Edavaka,75.99519,11.79153,3100,0.12,0.35,0.19,0.26,0.62,0.31,Medium,0.0,False,False,0.5535529749618735,Trees cut / crop only,sample1
+EDV-007,Edavaka,75.984987,11.79111,2900,0.1,0.35,0.22,0.22,0.46,0.26,Medium,0.17,True,True,0.5049975393257308,No change,sample1
+EDV-008,Edavaka,75.994005,11.79091,1200,0.22,0.39,0.17,0.16,0.49,0.3,Low,0.0,True,False,0.6694915429793741,No change,full
+EDV-009,Edavaka,75.978456,11.78993,2800,0.06,0.23,0.17,0.26,0.7,0.35,Low,0.11,False,False,0.6458800695225432,No change,full
+EDV-010,Edavaka,75.964353,11.789595,900,0.06,0.23,0.16,0.18,0.7,0.36,Low,0.0,False,False,0.2988193505406615,No change,full
+EDV-011,Edavaka,75.97692,11.788845,10100,0.2,0.41,0.19,0.4,0.55,0.26,Medium,0.05,True,True,0.7327770856244387,No change,full
+EDV-012,Edavaka,75.990734,11.788673,5000,0.07,0.32,0.24,0.25,0.67,0.38,Medium,0.1,True,False,0.6545937660882645,No change,full
+EDV-013,Edavaka,75.986235,11.788359,8400,0.11,0.33,0.19,0.28,0.6,0.25,Medium,0.06,True,True,0.552044939067523,Unsure,full
+EDV-014,Edavaka,75.975921,11.787863,1300,0.19,0.36,0.16,0.42,0.55,0.29,Low,0.0,True,False,0.6791673189812835,No change,full
+EDV-015,Edavaka,75.969963,11.787294,9900,0.06,0.3,0.23,0.26,0.66,0.26,Medium,0.03,True,True,0.7195694736929447,No change,full
+EDV-016,Edavaka,75.994332,11.787215,2700,0.06,0.28,0.2,0.26,0.68,0.23,Medium,0.0,False,False,0.4766247366462862,No change,full
+EDV-017,Edavaka,75.983055,11.787207,800,0.15,0.33,0.17,0.34,0.53,0.3,Low,0.0,False,False,0.5405006293711253,No change,full
+EDV-018,Edavaka,75.957839,11.787176,1800,0.05,0.27,0.22,0.37,0.68,0.38,Medium,0.0,False,False,0.4498071856039694,NEW building,sample2
+EDV-019,Edavaka,75.954655,11.786584,1200,0.15,0.32,0.16,0.32,0.48,0.29,Low,0.0,True,False,0.5916113983499077,No change,sample2
+EDV-020,Edavaka,75.975281,11.78601,1100,0.2,0.45,0.24,0.26,0.41,0.27,Medium,0.0,True,True,0.6034812308863811,No change,full
+EDV-021,Edavaka,75.979177,11.785877,2200,0.07,0.24,0.16,0.22,0.71,0.34,Low,0.0,True,False,0.6293703302332999,No change,full
+EDV-022,Edavaka,75.962992,11.785917,500,0.26,0.44,0.18,0.19,0.42,0.23,Low,0.0,True,False,0.1563287498253036,No change,full
+EDV-023,Edavaka,75.976065,11.784538,12000,0.13,0.39,0.24,0.31,0.57,0.27,Medium,0.03,True,True,0.7012980645728518,No change,full
+EDV-024,Edavaka,75.983677,11.784281,4700,0.25,0.59,0.37,0.44,0.46,0.14,High,0.13,True,True,0.6019421932209809,No change,full
+EDV-025,Edavaka,75.986215,11.784242,5000,0.12,0.43,0.28,0.31,0.56,0.15,High,0.0,True,False,0.5649733029658105,No change,full
+EDV-026,Edavaka,75.988197,11.783464,1400,0.19,0.42,0.2,0.26,0.5,0.28,Medium,0.0,True,True,0.6546960631753683,CLEARED site / construction,sample1
+EDV-027,Edavaka,75.98132,11.783347,1600,0.2,0.38,0.19,0.28,0.5,0.3,Medium,0.06,True,False,0.5761883717473782,No change,full
+EDV-028,Edavaka,75.976338,11.78322,700,0.24,0.46,0.21,0.38,0.44,0.21,Medium,0.0,True,False,0.6229129216119654,No change,full
+EDV-029,Edavaka,75.986345,11.783318,400,0.22,0.43,0.2,0.3,0.46,0.23,Medium,0.0,True,False,0.5425953270102883,No change,full
+EDV-030,Edavaka,75.973124,11.783124,1000,0.23,0.46,0.22,0.29,0.48,0.23,Medium,0.1,True,False,0.6317736100191801,No change,full
+EDV-031,Edavaka,75.976638,11.782939,1100,0.19,0.39,0.18,0.27,0.51,0.26,Medium,0.0,True,False,0.6326290022312537,No change,full
+EDV-032,Edavaka,75.978727,11.781857,1000,0.21,0.43,0.2,0.2,0.49,0.29,Medium,0.0,True,False,0.7186866481772874,No change,full
+EDV-033,Edavaka,75.982359,11.781708,2900,0.16,0.4,0.2,0.33,0.58,0.28,Medium,0.07,True,False,0.5632850615418044,No change,full
+EDV-034,Edavaka,75.976226,11.779166,11400,0.13,0.42,0.26,0.28,0.6,0.27,High,0.1,True,True,0.7309228111248607,No change,sample2
+EDV-035,Edavaka,75.978069,11.779358,1100,0.2,0.43,0.22,0.24,0.52,0.28,Medium,0.0,True,False,0.7438798776923742,No change,full
+EDV-036,Edavaka,75.97859,11.779371,500,0.24,0.45,0.17,0.19,0.46,0.27,Low,0.0,True,False,0.7423903041622613,No change,full
+EDV-037,Edavaka,75.979898,11.779189,600,0.22,0.43,0.21,0.21,0.51,0.27,Medium,0.17,True,False,0.622034591193182,No change,full
+EDV-038,Edavaka,75.978724,11.778746,900,0.17,0.46,0.28,0.28,0.53,0.23,High,0.0,False,False,0.654715669290571,No change,full
+EDV-039,Edavaka,75.952479,11.778338,1500,0.11,0.42,0.32,0.58,0.6,0.22,High,0.0,False,False,0.2482988996113489,NEW building,full
+EDV-040,Edavaka,75.950621,11.777308,1500,0.04,0.26,0.21,0.25,0.6,0.29,Medium,0.0,False,False,0.5192896331000876,NEW building,sample2
+EDV-041,Edavaka,75.979007,11.775458,5000,0.25,0.61,0.34,0.36,0.4,0.1,High,0.0,True,False,0.6705316376243138,NEW building,sample1
+EDV-042,Edavaka,75.979674,11.775563,1100,0.21,0.42,0.18,0.24,0.49,0.27,Medium,0.18,False,False,0.6017661262888037,No change,full
+EDV-043,Edavaka,75.950014,11.775001,1500,0.28,0.46,0.17,0.31,0.2,0.12,Low,0.07,True,False,0.6740374455576271,No change,full
+EDV-044,Edavaka,75.944462,11.774989,3100,0.06,0.36,0.25,0.28,0.69,0.33,Medium,0.03,True,True,0.6414336460839768,Unsure,full
+EDV-045,Edavaka,75.977673,11.774238,4400,0.2,0.47,0.26,0.2,0.48,0.24,Medium,0.07,True,True,0.7020251805455056,No change,full
+EDV-046,Edavaka,75.981226,11.773207,23600,0.12,0.41,0.27,0.27,0.58,0.26,High,0.02,True,True,0.7185997802580215,No change,sample1
+EDV-047,Edavaka,75.968016,11.773121,700,0.12,0.34,0.22,0.23,0.61,0.36,Medium,0.0,True,False,0.5570781484307719,No change,full
+EDV-048,Edavaka,75.977068,11.772767,7100,0.14,0.35,0.2,0.2,0.54,0.25,Medium,0.04,True,True,0.6460372584850073,Trees cut / crop only,sample2
+EDV-049,Edavaka,75.975169,11.772744,1300,0.17,0.37,0.19,0.24,0.48,0.33,Medium,0.08,False,False,0.6811050882182856,No change,full
+EDV-050,Edavaka,75.969148,11.77281,900,0.1,0.34,0.24,0.24,0.64,0.34,Medium,0.11,False,False,0.5907813314610162,No change,full
+EDV-051,Edavaka,75.975597,11.771735,3300,0.18,0.36,0.18,0.21,0.34,0.25,Medium,0.24,True,True,0.6199087077705535,No change,full
+EDV-052,Edavaka,75.964534,11.771754,8100,0.05,0.34,0.29,0.34,0.72,0.36,High,0.04,True,True,0.6452700302665344,No change,full
+EDV-053,Edavaka,75.95479,11.7719,1400,0.26,0.44,0.17,0.37,0.42,0.22,Low,0.0,True,False,0.6852574069844527,No change,sample1
+EDV-054,Edavaka,75.963594,11.771935,700,0.06,0.34,0.29,0.35,0.72,0.28,High,0.0,True,True,0.5440892318723625,No change,full
+EDV-055,Edavaka,75.968238,11.770892,1400,0.2,0.55,0.34,0.39,0.42,0.15,High,0.07,True,True,0.6596790189596153,No change,full
+EDV-056,Edavaka,75.967632,11.769073,1000,0.23,0.42,0.18,0.18,0.46,0.27,Low,0.0,True,False,0.683787567271835,Trees cut / crop only,sample1
+EDV-057,Edavaka,75.947183,11.768746,2400,0.18,0.51,0.32,0.47,0.53,0.18,High,0.17,True,True,0.6792307245654503,No change,full
+EDV-058,Edavaka,75.980112,11.768696,500,0.18,0.38,0.2,0.2,0.49,0.27,Medium,0.2,False,False,0.532760514883544,No change,full
+EDV-059,Edavaka,75.98199,11.768294,2600,0.23,0.42,0.18,0.18,0.37,0.24,Medium,0.12,True,True,0.6097738884759886,No change,sample2
+EDV-060,Edavaka,75.980825,11.768407,1100,0.16,0.37,0.2,0.25,0.54,0.32,Medium,0.0,False,False,0.5734094857585822,No change,full
+EDV-061,Edavaka,75.931214,11.768099,2300,0.1,0.33,0.24,0.39,0.48,0.27,Medium,0.0,True,True,0.6547497526660042,No change,full
+EDV-062,Edavaka,75.947447,11.768065,3500,0.06,0.33,0.27,0.28,0.7,0.38,High,0.09,True,True,0.6246403432208871,No change,full
+EDV-063,Edavaka,75.983826,11.767667,2300,0.24,0.46,0.22,0.2,0.43,0.24,Medium,0.09,True,True,0.6002406980814458,No change,full
+EDV-064,Edavaka,75.965449,11.767007,7500,0.12,0.38,0.23,0.47,0.6,0.28,Medium,0.04,True,True,0.7916262366907663,No change,full
+EDV-065,Edavaka,75.943122,11.767427,1300,0.07,0.35,0.28,0.28,0.69,0.35,High,0.23,False,False,0.6617996470617082,No change,full
+EDV-066,Edavaka,75.979138,11.767142,8100,0.14,0.49,0.3,0.37,0.54,0.22,High,0.1,True,True,0.664719264393155,No change,sample2
+EDV-067,Edavaka,75.973019,11.767246,600,0.25,0.54,0.27,0.27,0.43,0.18,High,0.17,False,False,0.6488432760841151,No change,full
+EDV-068,Edavaka,75.977756,11.767137,1900,0.24,0.47,0.24,0.24,0.39,0.23,Medium,0.16,True,True,0.6543704441223898,No change,full
+EDV-069,Edavaka,75.980644,11.766946,1500,0.2,0.44,0.21,0.26,0.5,0.26,Medium,0.0,True,True,0.6397837311530867,No change,full
+EDV-070,Edavaka,75.976346,11.766481,1800,0.23,0.53,0.28,0.3,0.38,0.16,High,0.06,True,True,0.6699239073176634,No change,full
+EDV-071,Edavaka,75.956322,11.766512,400,0.08,0.29,0.2,0.22,0.68,0.33,Medium,0.0,False,False,0.5709319381352135,No change,full
+EDV-072,Edavaka,75.982578,11.766123,3200,0.23,0.48,0.26,0.31,0.34,0.14,High,0.06,True,False,0.6609305892397529,No change,full
+EDV-073,Edavaka,75.942577,11.766037,400,0.17,0.4,0.22,0.49,0.51,0.27,Medium,0.0,True,True,0.626554427037508,No change,full
+EDV-074,Edavaka,75.960305,11.765191,4700,0.13,0.36,0.21,0.3,0.55,0.3,Medium,0.06,True,True,0.7583274903294962,No change,full
+EDV-075,Edavaka,75.941913,11.765297,1400,0.12,0.44,0.31,0.39,0.49,0.21,High,0.0,True,True,0.6406824061818517,No change,full
+EDV-076,Edavaka,75.970335,11.765131,500,0.19,0.35,0.16,0.34,0.48,0.28,Low,0.0,False,False,0.6560377983638976,No change,full
+EDV-077,Edavaka,75.951406,11.7649,400,0.25,0.43,0.18,0.26,0.42,0.26,Medium,0.0,True,False,0.5793439951589372,No change,full
+EDV-078,Edavaka,75.984267,11.76405,10100,0.19,0.42,0.22,0.3,0.5,0.24,Medium,0.1,True,True,0.6222802113404092,No change,full
+EDV-079,Edavaka,75.969633,11.764338,3400,0.09,0.32,0.21,0.23,0.67,0.39,Medium,0.12,True,True,0.6894604113069952,No change,full
+EDV-080,Edavaka,75.927521,11.764444,2400,0.22,0.5,0.28,0.36,0.44,0.16,High,0.08,True,False,0.6354453860706849,No change,full
+EDV-081,Edavaka,75.949547,11.764568,400,0.15,0.46,0.3,0.33,0.58,0.22,High,0.0,False,False,0.6174150142838349,No change,full
+EDV-082,Edavaka,75.951528,11.76398,2800,0.13,0.35,0.2,0.25,0.62,0.27,Medium,0.0,True,False,0.6785183524113781,No change,full
+EDV-083,Edavaka,75.931917,11.764336,500,0.26,0.47,0.21,0.37,0.41,0.21,Medium,0.0,False,False,0.634878084617693,No change,full
+EDV-084,Edavaka,75.93168,11.763442,6000,0.21,0.48,0.27,0.31,0.28,0.14,High,0.17,True,True,0.6744383907183807,No change,full
+EDV-085,Edavaka,75.938827,11.763465,3400,0.1,0.32,0.22,0.26,0.61,0.28,Medium,0.09,True,True,0.5710045182378192,No change,full
+EDV-086,Edavaka,75.946687,11.763469,800,0.04,0.24,0.2,0.22,0.67,0.29,Medium,0.0,False,False,0.6021867941947106,Trees cut / crop only,full
+EDV-087,Edavaka,75.962049,11.762871,1000,0.27,0.53,0.25,0.31,0.16,0.11,Medium,0.5,True,True,0.6726318383607158,No change,full
+EDV-088,Edavaka,75.969574,11.762674,1500,0.22,0.41,0.18,0.3,0.44,0.23,Low,0.0,True,False,0.6744883378730567,No change,full
+EDV-089,Edavaka,75.931847,11.762188,5400,0.21,0.48,0.25,0.38,0.51,0.21,Medium,0.0,True,True,0.7156881616722608,No change,full
+EDV-090,Edavaka,75.943575,11.762553,400,0.2,0.37,0.17,0.48,0.51,0.22,Low,0.0,False,False,0.6426912629640162,No change,full
+EDV-091,Edavaka,75.944029,11.762134,1700,0.21,0.4,0.17,0.42,0.46,0.18,Low,0.0,True,False,0.6995648641741511,No change,full
+EDV-092,Edavaka,75.952656,11.761476,1400,0.25,0.51,0.25,0.26,0.45,0.21,Medium,0.0,True,False,0.6666705778150291,No change,full
+EDV-093,Edavaka,75.963742,11.761292,1000,0.19,0.44,0.25,0.3,0.52,0.26,High,0.0,True,False,0.670379801607766,No change,sample2
+EDV-094,Edavaka,75.978855,11.761137,1300,0.06,0.23,0.16,0.16,0.68,0.38,Low,0.08,False,False,0.6667924536285896,No change,full
+EDV-095,Edavaka,75.962683,11.760473,500,0.22,0.5,0.26,0.31,0.48,0.16,High,0.2,False,False,0.5875758079650315,No change,sample1
+EDV-096,Edavaka,75.962263,11.760178,1300,0.2,0.38,0.18,0.34,0.48,0.27,Low,0.0,True,False,0.6048156045979068,No change,sample1
+EDV-097,Edavaka,75.963288,11.759501,1900,0.06,0.26,0.2,0.22,0.6,0.38,Medium,0.11,True,True,0.5937411052345041,No change,full
+EDV-098,Edavaka,75.95162,11.759277,700,0.2,0.37,0.18,0.24,0.43,0.24,Medium,0.0,True,True,0.5609212822494104,No change,full
+EDV-099,Edavaka,75.960217,11.758507,1900,0.12,0.34,0.22,0.36,0.56,0.27,Medium,0.11,False,False,0.6639168759739312,No change,full
+EDV-100,Edavaka,75.965043,11.758294,500,0.12,0.28,0.16,0.19,0.65,0.42,Low,0.0,False,False,0.6216517817217322,No change,full
+EDV-101,Edavaka,75.971467,11.757428,5500,0.04,0.3,0.26,0.32,0.66,0.27,High,0.09,True,True,0.6321162999605489,No change,full
+EDV-102,Edavaka,75.975001,11.75719,4700,0.15,0.36,0.19,0.28,0.54,0.29,Medium,0.11,True,False,0.7167896788372822,No change,sample2
+EDV-103,Edavaka,75.976846,11.756622,12900,0.08,0.34,0.24,0.25,0.65,0.36,Medium,0.06,True,True,0.7469974782251957,No change,full
+EDV-104,Edavaka,75.979747,11.756582,3800,0.09,0.32,0.21,0.44,0.61,0.25,Medium,0.05,True,True,0.6821330509611275,No change,sample1
+EDV-105,Edavaka,75.973975,11.756491,2700,0.08,0.32,0.22,0.25,0.62,0.28,Medium,0.04,True,True,0.7030741265937883,No change,full
+EDV-106,Edavaka,75.966815,11.755663,600,0.15,0.37,0.2,0.22,0.39,0.23,Medium,0.17,True,True,0.6579505703142022,No change,full
+EDV-107,Edavaka,75.966398,11.755457,1500,0.2,0.43,0.22,0.4,0.38,0.15,Medium,0.07,True,True,0.6643202902081541,No change,full
+EDV-108,Edavaka,75.951523,11.754687,1000,0.18,0.39,0.21,0.3,0.41,0.26,Medium,0.1,True,False,0.5591532622994151,No change,full
+EDV-109,Edavaka,75.961227,11.75413,8000,0.07,0.28,0.21,0.21,0.64,0.39,Medium,0.04,True,False,0.7393124650362742,No change,full
+EDV-110,Edavaka,75.968891,11.753737,7100,0.16,0.48,0.3,0.34,0.48,0.19,High,0.0,True,False,0.7213265950056393,No change,full
+EDV-111,Edavaka,75.956515,11.753496,3900,0.19,0.41,0.21,0.36,0.49,0.17,Medium,0.0,True,False,0.669854639286448,Unsure,sample2
+EDV-112,Edavaka,75.942586,11.753414,1500,0.12,0.32,0.17,0.31,0.5,0.27,Low,0.0,True,True,0.5205970207147473,No change,full
+EDV-113,Edavaka,75.976425,11.752404,3300,0.13,0.46,0.29,0.39,0.56,0.22,High,0.09,True,True,0.6281516298174952,No change,full
+PKD-001,Purakkadi,76.167856,11.712178,33200,0.12,0.48,0.33,0.37,0.52,0.14,High,0.02,True,True,0.7407138301285302,No change,full
+PKD-002,Purakkadi,76.172677,11.709624,10500,0.18,0.49,0.29,0.38,0.46,0.18,High,0.08,True,True,0.9801121895444156,Cannot verify (same Wayback photo),
+PKD-003,Purakkadi,76.16916,11.708199,2800,0.14,0.41,0.27,0.28,0.58,0.29,High,0.04,True,True,0.7378928901194706,Unsure,full
+PKD-004,Purakkadi,76.171226,11.708292,1100,0.14,0.41,0.25,0.41,0.6,0.26,High,0.0,True,False,0.9438207282628222,No change,sample1
+PKD-005,Purakkadi,76.181609,11.706104,700,0.07,0.26,0.18,0.18,0.67,0.41,Medium,0.0,False,False,0.9774718484111244,Cannot verify (same Wayback photo),
+PKD-006,Purakkadi,76.166754,11.705375,6800,0.19,0.4,0.22,0.28,0.46,0.3,Medium,0.1,True,True,0.596847416256562,No change,full
+PKD-007,Purakkadi,76.162551,11.705235,8900,0.22,0.53,0.32,0.38,0.39,0.15,High,0.04,True,True,0.5917628845269362,NEW building,sample1
+PKD-008,Purakkadi,76.178259,11.704406,6100,0.15,0.38,0.22,0.23,0.4,0.16,Medium,0.0,True,True,0.9777348393143004,Cannot verify (same Wayback photo),
+PKD-009,Purakkadi,76.165348,11.704408,600,0.27,0.44,0.16,0.18,0.4,0.27,Low,0.0,True,False,0.4235395616239317,No change,full
+PKD-010,Purakkadi,76.168882,11.703469,2500,0.24,0.45,0.22,0.38,0.42,0.26,Medium,0.12,True,True,0.4937729084346924,CLEARED site / construction,full
+PKD-011,Purakkadi,76.181261,11.703333,1200,0.25,0.45,0.2,0.36,0.5,0.25,Medium,0.0,False,False,0.9798896890925156,Cannot verify (same Wayback photo),
+PKD-012,Purakkadi,76.152597,11.703057,7400,0.06,0.32,0.26,0.27,0.62,0.3,High,0.07,False,False,0.5259596525785565,No change,sample2
+PKD-013,Purakkadi,76.164244,11.702949,2200,0.26,0.44,0.18,0.32,0.46,0.28,Medium,0.0,True,True,0.5353801610095547,No change,full
+PKD-014,Purakkadi,76.156389,11.702864,3500,0.12,0.37,0.24,0.49,0.56,0.31,Medium,0.2,False,False,0.5369802135698215,No change,full
+PKD-015,Purakkadi,76.161346,11.702756,2100,0.24,0.44,0.21,0.34,0.44,0.26,Medium,0.05,True,True,0.5523748110600797,No change,full
+PKD-016,Purakkadi,76.180623,11.702781,1000,0.15,0.38,0.23,0.24,0.54,0.27,Medium,0.0,True,True,0.976926779158232,Cannot verify (same Wayback photo),sample1
+PKD-017,Purakkadi,76.186579,11.702537,1800,0.19,0.43,0.22,0.3,0.43,0.27,Medium,0.0,True,True,0.984386374587953,Cannot verify (same Wayback photo),
+PKD-018,Purakkadi,76.18007,11.702529,1300,0.22,0.47,0.26,0.31,0.41,0.2,High,0.0,True,True,0.971779934975119,Cannot verify (same Wayback photo),
+PKD-019,Purakkadi,76.176767,11.701444,18400,0.12,0.36,0.22,0.39,0.42,0.25,Medium,0.03,True,True,0.9858036726678316,Cannot verify (same Wayback photo),
+PKD-020,Purakkadi,76.155437,11.702017,8100,0.12,0.44,0.3,0.3,0.48,0.12,High,0.07,True,True,0.6171873421079292,No change,full
+PKD-021,Purakkadi,76.16584,11.70202,4200,0.24,0.46,0.21,0.31,0.34,0.18,Medium,0.19,True,True,0.5331041851886364,No change,full
+PKD-022,Purakkadi,76.162562,11.70178,4800,0.18,0.36,0.18,0.21,0.54,0.38,Low,0.1,True,True,0.5909543122930914,No change,full
+PKD-023,Purakkadi,76.16467,11.701994,900,0.22,0.37,0.16,0.37,0.46,0.31,Low,0.11,True,True,0.4770435794965607,No change,full
+PKD-024,Purakkadi,76.154392,11.701081,1400,0.24,0.42,0.18,0.3,0.37,0.3,Low,0.0,True,True,0.4932942088920559,No change,full
+PKD-025,Purakkadi,76.166467,11.700853,2100,0.23,0.46,0.24,0.33,0.39,0.21,Medium,0.1,True,True,0.5470696039063905,No change,full
+PKD-026,Purakkadi,76.15521,11.700847,600,0.22,0.38,0.17,0.22,0.5,0.31,Low,0.0,True,True,0.4245090989307025,NEW building,sample1
+PKD-027,Purakkadi,76.170722,11.699868,1300,0.14,0.33,0.18,0.28,0.38,0.29,Medium,0.0,False,False,0.7727328272347213,No change,full
+PKD-028,Purakkadi,76.184609,11.699627,1600,0.11,0.46,0.32,0.43,0.61,0.18,High,0.12,True,False,0.9764790301626662,Cannot verify (same Wayback photo),
+PKD-029,Purakkadi,76.152633,11.699483,1500,0.26,0.48,0.23,0.32,0.36,0.22,Medium,0.2,True,True,0.5603056809547592,No change,full
+PKD-030,Purakkadi,76.18507,11.698876,5500,0.08,0.41,0.33,0.44,0.59,0.23,High,0.04,True,True,0.9778389151581344,Cannot verify (same Wayback photo),
+PKD-031,Purakkadi,76.164599,11.698837,1400,0.16,0.35,0.19,0.19,0.52,0.36,Medium,0.21,True,True,0.5671010672037806,No change,full
+PKD-032,Purakkadi,76.153213,11.698569,2900,0.22,0.48,0.25,0.3,0.34,0.19,High,0.07,True,True,0.6097069181773015,No change,full
+PKD-033,Purakkadi,76.169798,11.697171,900,0.21,0.45,0.25,0.26,0.5,0.24,High,0.11,True,True,0.4983256466224714,No change,full
+PKD-034,Purakkadi,76.14778,11.696934,1600,0.18,0.38,0.21,0.21,0.45,0.24,Medium,0.0,False,False,0.5102708495066252,No change,sample2
+PKD-035,Purakkadi,76.155969,11.693976,18000,0.16,0.43,0.24,0.4,0.52,0.19,Medium,0.04,True,True,0.5562219520887156,No change,full
+PKD-036,Purakkadi,76.168528,11.69335,2600,0.2,0.48,0.29,0.43,0.46,0.23,High,0.12,True,True,0.4266306129493088,No change,full
+PKD-037,Purakkadi,76.16654,11.693191,3200,0.21,0.45,0.24,0.46,0.38,0.23,Medium,0.06,True,True,0.4936803783093297,No change,full
+PKD-038,Purakkadi,76.147446,11.692202,7300,0.1,0.42,0.28,0.4,0.6,0.27,High,0.04,True,True,0.5580404514571934,CLEARED site / construction,full
+PKD-039,Purakkadi,76.162761,11.690453,28600,0.16,0.44,0.28,0.36,0.54,0.27,High,0.07,True,True,0.641787734095261,No change,full
+PKD-040,Purakkadi,76.14665,11.690272,900,0.25,0.48,0.22,0.23,0.4,0.19,Medium,0.33,True,False,0.5431483152242765,No change,full
+PKD-041,Purakkadi,76.159382,11.68999,5400,0.13,0.43,0.23,0.3,0.52,0.28,Medium,0.04,True,True,0.4888337158292114,CLEARED site / construction,full
+PKD-042,Purakkadi,76.165499,11.689887,3400,0.15,0.34,0.18,0.38,0.44,0.3,Medium,0.0,True,True,0.3825145107715222,NEW building,sample1
+PKD-043,Purakkadi,76.179432,11.689797,5700,0.21,0.49,0.28,0.36,0.4,0.18,High,0.12,True,True,0.9810576061719296,Cannot verify (same Wayback photo),
+PKD-044,Purakkadi,76.178491,11.689223,1900,0.22,0.47,0.25,0.37,0.45,0.21,High,0.16,True,True,0.9787280159685696,Cannot verify (same Wayback photo),
+PKD-045,Purakkadi,76.151848,11.689011,1300,0.07,0.28,0.21,0.4,0.4,0.29,Medium,0.08,True,True,0.5850206225119112,No change,full
+PKD-046,Purakkadi,76.177695,11.688576,2700,0.05,0.31,0.25,0.37,0.59,0.33,Medium,0.19,False,False,0.9791077562565348,Cannot verify (same Wayback photo),
+PKD-047,Purakkadi,76.176409,11.688562,800,0.04,0.2,0.15,0.27,0.69,0.16,Low,0.0,False,False,0.9848853188706392,Cannot verify (same Wayback photo),
+PKD-048,Purakkadi,76.156765,11.688574,700,0.16,0.34,0.18,0.31,0.49,0.32,Low,0.14,True,True,0.5176101758080415,No change,full
+PKD-049,Purakkadi,76.156595,11.687851,1700,0.23,0.47,0.22,0.34,0.45,0.22,Medium,0.12,True,True,0.6285738829120999,No change,full
+PKD-050,Purakkadi,76.160837,11.687199,10300,0.21,0.49,0.28,0.33,0.38,0.18,High,0.13,True,True,0.5842086358826513,No change,full
+PKD-051,Purakkadi,76.166253,11.686772,400,0.15,0.41,0.25,0.27,0.54,0.29,High,0.0,False,False,0.4878253401025614,No change,full
+PKD-052,Purakkadi,76.16802,11.685575,6800,0.2,0.42,0.21,0.23,0.47,0.24,Medium,0.06,True,True,0.6468374471245758,No change,sample1
+PKD-053,Purakkadi,76.165275,11.685262,1200,0.19,0.46,0.26,0.34,0.46,0.13,High,0.0,False,False,0.5725476750262822,No change,sample2
+PKD-054,Purakkadi,76.164577,11.684904,3400,0.26,0.53,0.27,0.38,0.45,0.19,High,0.09,True,True,0.5502931711714156,No change,full
+PKD-055,Purakkadi,76.169051,11.685058,2400,0.16,0.35,0.17,0.38,0.31,0.27,Low,0.25,True,False,0.5558234382415597,No change,full
+PKD-056,Purakkadi,76.166642,11.684902,600,0.22,0.42,0.2,0.2,0.46,0.28,Medium,0.17,True,True,0.4048128202621573,No change,full
+PKD-057,Purakkadi,76.174856,11.683708,1200,0.26,0.44,0.17,0.27,0.13,0.07,Low,0.0,True,True,0.9841809183508216,Cannot verify (same Wayback photo),
+PKD-058,Purakkadi,76.164614,11.683244,500,0.27,0.5,0.23,0.32,0.38,0.2,Medium,0.2,True,True,0.465802488486978,No change,sample2
+PKD-059,Purakkadi,76.169283,11.68317,1000,0.07,0.33,0.25,0.26,0.6,0.35,High,0.0,False,False,0.5154462742088927,No change,full
+PKD-060,Purakkadi,76.148743,11.682509,4800,0.18,0.37,0.19,0.27,0.51,0.3,Medium,0.12,True,True,0.5157761051605427,No change,full
+PKD-061,Purakkadi,76.164205,11.682738,1900,0.24,0.44,0.21,0.26,0.44,0.24,Medium,0.21,True,True,0.5200842714198327,No change,full
+PKD-062,Purakkadi,76.150255,11.682469,6700,0.06,0.35,0.28,0.33,0.51,0.17,High,0.03,True,True,0.4376159625272914,NEW building,full
+PKD-063,Purakkadi,76.17225,11.682065,3400,0.17,0.47,0.29,0.41,0.45,0.24,High,0.12,True,True,0.9787267614736443,Cannot verify (same Wayback photo),
+PKD-064,Purakkadi,76.139784,11.681459,6400,0.13,0.43,0.27,0.36,0.54,0.2,High,0.02,True,True,0.6009767819572969,No change,full
+PKD-065,Purakkadi,76.174245,11.680781,1000,0.08,0.27,0.18,0.29,0.54,0.28,Low,0.0,True,True,0.9762412898794206,Cannot verify (same Wayback photo),
+PKD-066,Purakkadi,76.180492,11.680534,1300,0.08,0.31,0.22,0.24,0.64,0.33,Medium,0.08,False,False,0.9843756419207068,Cannot verify (same Wayback photo),
+PKD-067,Purakkadi,76.167979,11.680436,2800,0.17,0.4,0.21,0.44,0.58,0.25,Medium,0.0,True,False,0.5323967182125083,No change,full
+PKD-068,Purakkadi,76.145269,11.680275,1700,0.2,0.42,0.18,0.22,0.52,0.3,Medium,0.0,False,False,0.5385056081760714,No change,full
+PKD-069,Purakkadi,76.153968,11.679514,10000,0.12,0.38,0.22,0.23,0.37,0.23,Medium,0.11,True,True,0.6483774740051607,No change,full
+PKD-070,Purakkadi,76.157011,11.679788,1300,0.14,0.42,0.28,0.28,0.18,0.14,High,0.31,True,False,0.5146106085916603,No change,sample2
+PKD-071,Purakkadi,76.16093,11.679823,500,0.07,0.24,0.16,0.18,0.26,0.22,Low,0.4,False,False,0.5813865823004138,No change,full
+PKD-072,Purakkadi,76.139164,11.679411,7400,0.18,0.46,0.26,0.31,0.4,0.11,High,0.04,True,True,0.5847333215464977,No change,full
+PKD-073,Purakkadi,76.150855,11.679285,900,0.22,0.46,0.23,0.25,0.45,0.23,Medium,0.0,True,True,0.4735907755507616,No change,full
+PKD-074,Purakkadi,76.176083,11.679205,400,0.25,0.43,0.16,0.24,0.27,0.18,Low,0.0,True,False,0.981280138227202,Cannot verify (same Wayback photo),
+PKD-075,Purakkadi,76.136869,11.679176,1100,0.08,0.28,0.18,0.18,0.67,0.42,Low,0.0,False,False,0.4846928712985009,No change,full
+PKD-076,Purakkadi,76.138147,11.678657,600,0.16,0.33,0.16,0.16,0.55,0.36,Low,0.0,True,True,0.5567078880221298,No change,full
+PKD-077,Purakkadi,76.154031,11.677526,2300,0.2,0.41,0.2,0.23,0.42,0.26,Medium,0.0,True,True,0.5692670445100207,No change,full
+PKD-078,Purakkadi,76.167627,11.676924,5600,0.22,0.4,0.17,0.22,0.44,0.28,Low,0.05,True,True,0.5505609058563807,No change,full
+PKD-079,Purakkadi,76.14037,11.676919,1600,0.09,0.28,0.18,0.18,0.49,0.38,Low,0.06,True,True,0.5359059628426578,No change,full
+PKD-080,Purakkadi,76.173388,11.67656,3900,0.08,0.33,0.24,0.3,0.58,0.33,Medium,0.0,True,True,0.986839548476618,Cannot verify (same Wayback photo),
+PKD-081,Purakkadi,76.158523,11.676504,4800,0.15,0.4,0.24,0.27,0.51,0.32,Medium,0.08,True,True,0.5579576170285913,No change,full
+PKD-082,Purakkadi,76.177411,11.676663,500,0.24,0.44,0.19,0.24,0.49,0.25,Medium,0.0,False,False,0.9804796512003804,Cannot verify (same Wayback photo),
+PKD-083,Purakkadi,76.153828,11.675857,900,0.23,0.4,0.17,0.18,0.45,0.25,Low,0.22,True,False,0.4578611030852352,No change,full
+PKD-084,Purakkadi,76.157209,11.67544,3000,0.17,0.36,0.18,0.2,0.52,0.26,Medium,0.07,True,True,0.573106944179544,No change,full
+PKD-085,Purakkadi,76.168206,11.674767,5900,0.18,0.4,0.21,0.23,0.51,0.14,Medium,0.0,False,False,0.5147787223569272,No change,full
+PKD-086,Purakkadi,76.171702,11.674951,900,0.26,0.44,0.18,0.26,0.43,0.24,Medium,0.0,True,False,0.988272270009432,Cannot verify (same Wayback photo),
+PKD-087,Purakkadi,76.165286,11.674932,1000,0.25,0.53,0.27,0.27,0.43,0.2,High,0.0,True,False,0.518430368961529,No change,full
+PKD-088,Purakkadi,76.14236,11.67444,2300,0.17,0.36,0.19,0.17,0.43,0.29,Medium,0.0,True,True,0.4955961516064593,No change,full
+PKD-089,Purakkadi,76.155004,11.67342,3100,0.12,0.36,0.22,0.24,0.63,0.34,Medium,0.13,True,True,0.6046070598380333,No change,full
+PKD-090,Purakkadi,76.164097,11.673199,6000,0.22,0.45,0.21,0.21,0.31,0.19,Medium,0.15,True,True,0.3849123938474479,No change,sample1
+PKD-091,Purakkadi,76.143199,11.673213,3700,0.12,0.4,0.25,0.18,0.28,0.18,Medium,0.0,True,True,0.5563887160141723,NEW building,full
+PKD-092,Purakkadi,76.141981,11.672972,2400,0.09,0.28,0.19,0.19,0.45,0.4,Medium,0.25,True,True,0.4601845186991061,No change,full
+PKD-093,Purakkadi,76.139359,11.672278,900,0.26,0.48,0.23,0.23,0.44,0.24,Medium,0.11,True,True,0.4720588815238983,No change,full
+PKD-094,Purakkadi,76.145221,11.671964,4600,0.25,0.46,0.2,0.2,0.43,0.25,Medium,0.09,True,False,0.5548798288440374,No change,full
+PKD-095,Purakkadi,76.146118,11.671223,1100,0.2,0.42,0.21,0.17,0.5,0.28,Medium,0.0,False,False,0.4892149213697164,No change,full
+PKD-096,Purakkadi,76.15238,11.670915,400,0.28,0.46,0.17,0.17,0.43,0.26,Low,0.25,True,True,0.5639103942483614,No change,full
+PKD-097,Purakkadi,76.144498,11.670482,3300,0.1,0.3,0.18,0.19,0.51,0.41,Medium,0.06,True,True,0.5002760148864271,No change,full
+PKD-098,Purakkadi,76.155538,11.670468,2700,0.16,0.37,0.19,0.23,0.47,0.28,Medium,0.0,True,True,0.6008361818068068,NEW building,full
+PKD-099,Purakkadi,76.145681,11.670267,5300,0.11,0.4,0.27,0.19,0.57,0.29,Medium,0.11,True,True,0.4575821305618793,No change,full
+PKD-100,Purakkadi,76.142325,11.669754,900,0.19,0.41,0.19,0.18,0.34,0.23,Medium,0.0,True,True,0.6539067280287703,No change,full
+PKD-101,Purakkadi,76.141915,11.669129,700,0.2,0.45,0.24,0.24,0.24,0.17,Medium,0.0,True,True,0.6517882890069487,No change,full
+PKD-102,Purakkadi,76.154752,11.667685,4300,0.18,0.4,0.21,0.25,0.42,0.17,Medium,0.14,False,False,0.5693695058648189,No change,full
+PKD-103,Purakkadi,76.161219,11.667714,400,0.19,0.37,0.17,0.31,0.3,0.18,Low,0.0,True,True,0.5052388546329813,No change,full
+PKD-104,Purakkadi,76.162152,11.667056,5000,0.19,0.46,0.24,0.27,0.33,0.18,Medium,0.08,True,True,0.6124039800734999,No change,full
+PKD-105,Purakkadi,76.165917,11.667195,7600,0.14,0.35,0.21,0.28,0.59,0.23,Medium,0.01,True,True,0.7000310995786887,No change,full
+PKD-106,Purakkadi,76.161633,11.666789,1800,0.26,0.53,0.27,0.25,0.11,0.07,High,0.0,True,True,0.5178300289268492,No change,full
+PKD-107,Purakkadi,76.164359,11.666635,4100,0.26,0.47,0.24,0.28,0.42,0.1,Medium,0.0,False,False,0.6026340809010562,No change,full
+PKD-108,Purakkadi,76.167866,11.666747,1000,0.24,0.41,0.17,0.34,0.45,0.27,Low,0.0,False,False,0.640631350131962,No change,full
+PKD-109,Purakkadi,76.162399,11.666127,700,0.27,0.5,0.24,0.27,0.19,0.18,Medium,0.0,True,True,0.5310721487624702,No change,full
+PKD-110,Purakkadi,76.166597,11.665034,2000,0.25,0.44,0.2,0.21,0.46,0.27,Medium,0.0,True,False,0.6956033961317732,No change,sample2
+PKD-111,Purakkadi,76.143219,11.664866,500,0.1,0.28,0.16,0.15,0.65,0.46,Low,0.2,True,True,0.5729471721209888,No change,full
+PKD-112,Purakkadi,76.165958,11.664666,1000,0.26,0.44,0.17,0.28,0.43,0.27,Low,0.0,True,True,0.5556540235284189,No change,full
+PKD-113,Purakkadi,76.16228,11.664627,500,0.27,0.46,0.18,0.2,0.28,0.2,Low,0.0,True,True,0.476169667511776,No change,full
+PKD-114,Purakkadi,76.160477,11.662903,1600,0.16,0.44,0.27,0.28,0.54,0.23,High,0.0,True,True,0.650417592702739,No change,full
+PKD-115,Purakkadi,76.162896,11.662916,1200,0.22,0.39,0.17,0.32,0.44,0.31,Low,0.0,True,True,0.558876271401149,NEW building,full
+PKD-116,Purakkadi,76.139002,11.662335,4800,0.17,0.4,0.21,0.17,0.58,0.27,Medium,0.1,True,True,0.4671585074076785,No change,full
+PKD-117,Purakkadi,76.170849,11.662164,1100,0.2,0.44,0.22,0.34,0.51,0.25,Medium,0.09,True,True,0.938055986033788,No change,full
+PKD-118,Purakkadi,76.163268,11.662071,1100,0.26,0.48,0.2,0.21,0.17,0.13,Medium,0.0,True,True,0.6710077971387806,No change,full
+PKD-119,Purakkadi,76.163968,11.661464,400,0.25,0.47,0.21,0.17,0.04,0.03,Medium,0.0,True,True,0.7104529265207393,No change,full
+PKD-120,Purakkadi,76.168698,11.660181,2700,0.16,0.45,0.26,0.3,0.26,0.13,High,0.0,True,True,0.6200959132646416,Trees cut / crop only,sample2
+PKD-121,Purakkadi,76.155881,11.659178,5500,0.16,0.4,0.19,0.18,0.43,0.32,Medium,0.16,True,True,0.6487052869728149,No change,full
+PKD-122,Purakkadi,76.162688,11.658734,12000,0.09,0.39,0.25,0.25,0.61,0.12,Medium,0.0,True,True,0.6837922075318354,No change,full
+PKD-123,Purakkadi,76.160509,11.65843,5200,0.17,0.49,0.29,0.32,0.46,0.19,High,0.0,True,True,0.6260974710753939,CLEARED site / construction,sample1
+PKD-124,Purakkadi,76.137516,11.658767,400,0.09,0.31,0.21,0.21,0.49,0.33,Medium,0.0,False,False,0.5578797983859658,No change,full
+PKD-125,Purakkadi,76.158427,11.65793,600,0.26,0.42,0.17,0.17,0.3,0.22,Low,0.0,True,False,0.5167136615085919,No change,full
+PKD-126,Purakkadi,76.164055,11.657957,700,0.22,0.47,0.22,0.25,0.48,0.22,Medium,0.0,False,False,0.5176796644936538,No change,full
+PKD-127,Purakkadi,76.15672,11.657319,4000,0.17,0.43,0.24,0.32,0.51,0.2,Medium,0.03,True,True,0.6156353211807132,No change,full
+PKD-128,Purakkadi,76.168847,11.657262,4900,0.2,0.44,0.25,0.3,0.54,0.26,Medium,0.1,True,True,0.5957729429695826,No change,full
+PKD-129,Purakkadi,76.144828,11.657019,4100,0.19,0.37,0.18,0.18,0.53,0.26,Low,0.0,True,True,0.5231273096040838,CLEARED site / construction,full
+PKD-130,Purakkadi,76.163787,11.656238,6700,0.21,0.5,0.29,0.38,0.48,0.21,High,0.1,True,True,0.5986735289852925,No change,full
+PKD-131,Purakkadi,76.14833,11.656389,600,0.16,0.32,0.17,0.17,0.43,0.25,Low,0.0,True,True,0.4126569479018278,No change,sample2
+PKD-132,Purakkadi,76.15706,11.656062,1600,0.25,0.42,0.17,0.27,0.45,0.29,Low,0.0,True,False,0.658242088024817,No change,full
+PKD-133,Purakkadi,76.135139,11.656109,700,0.16,0.36,0.2,0.2,0.52,0.33,Medium,0.29,True,True,0.4704709777061856,No change,full
+PKD-134,Purakkadi,76.156897,11.654704,5700,0.19,0.44,0.23,0.26,0.46,0.26,Medium,0.04,True,True,0.6959643195880245,No change,full
+PKD-135,Purakkadi,76.16931,11.653042,11600,0.23,0.52,0.28,0.37,0.47,0.19,High,0.09,True,True,0.769100470649573,No change,full
+PKD-136,Purakkadi,76.14458,11.652808,6800,0.08,0.34,0.24,0.3,0.61,0.31,Medium,0.01,True,True,0.5448723556907153,No change,full
+PKD-137,Purakkadi,76.166128,11.651404,1200,0.26,0.44,0.17,0.17,0.36,0.23,Low,0.33,True,True,0.5226466483880897,No change,full
+PKD-138,Purakkadi,76.167098,11.651314,2400,0.27,0.46,0.19,0.27,0.44,0.2,Medium,0.29,True,True,0.5565923832831516,No change,sample1
+PKD-139,Purakkadi,76.169895,11.651057,600,0.27,0.53,0.26,0.35,0.42,0.16,High,0.0,False,False,0.688291441522052,No change,full
+PKD-140,Purakkadi,76.145562,11.650084,4300,0.22,0.47,0.25,0.27,0.44,0.22,Medium,0.12,True,True,0.5686089282534741,No change,full
+PKD-141,Purakkadi,76.167748,11.650023,3800,0.26,0.49,0.23,0.24,0.37,0.16,Medium,0.11,True,True,0.6422967640793018,No change,full
+PKD-142,Purakkadi,76.156697,11.649974,1000,0.29,0.58,0.29,0.29,0.37,0.12,High,0.1,False,False,0.4704566522160906,No change,sample1
+PKD-143,Purakkadi,76.159415,11.649525,2000,0.22,0.42,0.2,0.21,0.28,0.16,Medium,0.1,True,True,0.5355215040167407,No change,full
+PKD-144,Purakkadi,76.163468,11.646805,61700,0.16,0.49,0.33,0.35,0.37,0.16,High,0.13,True,True,0.6955404297908955,No change,full
+PKD-145,Purakkadi,76.166097,11.647798,3100,0.16,0.52,0.35,0.37,0.55,0.18,High,0.03,True,True,0.5479162543569235,No change,full
+PKD-146,Purakkadi,76.166297,11.646376,1100,0.28,0.46,0.18,0.18,0.4,0.25,Low,0.09,True,False,0.5864742201822076,No change,full
+PKD-147,Purakkadi,76.166832,11.645145,700,0.25,0.44,0.19,0.19,0.47,0.25,Medium,0.14,False,False,0.5282861925892606,No change,sample2
+PKD-148,Purakkadi,76.164833,11.644706,4600,0.2,0.4,0.22,0.28,0.48,0.27,Medium,0.02,True,True,0.6303740440909231,No change,full
+PKD-149,Purakkadi,76.176587,11.64371,2400,0.24,0.45,0.21,0.27,0.32,0.23,Medium,0.21,True,False,0.9798031551087042,Cannot verify (same Wayback photo),
+PKD-150,Purakkadi,76.167787,11.643356,1000,0.28,0.51,0.24,0.29,0.35,0.2,Medium,0.0,True,False,0.4333894335072428,No change,full
+PKD-151,Purakkadi,76.16948,11.640504,20800,0.18,0.52,0.32,0.35,0.31,0.16,High,0.1,True,True,0.5577035531742153,No change,full
+PKD-152,Purakkadi,76.165944,11.63962,700,0.13,0.3,0.16,0.16,0.53,0.4,Low,0.0,True,False,0.4883230924339731,No change,full
+PKD-153,Purakkadi,76.17424,11.638572,4500,0.18,0.48,0.29,0.36,0.45,0.2,High,0.13,True,True,0.9872631245134048,Cannot verify (same Wayback photo),
+PKD-154,Purakkadi,76.172126,11.638084,8100,0.21,0.52,0.3,0.38,0.44,0.16,High,0.11,True,True,0.9743891519896034,Cannot verify (same Wayback photo),
+PKD-155,Purakkadi,76.16935,11.637708,600,0.21,0.4,0.2,0.25,0.43,0.19,Medium,0.0,False,False,0.4547178951612576,No change,sample2
+MTS-001,Muttil South,76.145727,11.648637,8100,0.17,0.45,0.28,0.35,0.49,0.2,High,0.01,True,True,0.6173663630220393,No change,full
+MTS-002,Muttil South,76.156235,11.649312,400,0.13,0.39,0.26,0.29,0.6,0.3,High,0.0,False,False,0.52266489441559,No change,full
+MTS-003,Muttil South,76.149809,11.64863,3800,0.18,0.37,0.19,0.19,0.53,0.33,Medium,0.11,True,True,0.5956475745589167,No change,full
+MTS-004,Muttil South,76.139924,11.648437,1400,0.22,0.43,0.19,0.27,0.46,0.23,Medium,0.14,True,True,0.5557027669038048,Trees cut / crop only,sample1
+MTS-005,Muttil South,76.128208,11.648315,400,0.25,0.48,0.24,0.33,0.38,0.17,Medium,0.0,True,False,0.7073706454762979,No change,full
+MTS-006,Muttil South,76.139288,11.647673,11200,0.14,0.4,0.25,0.32,0.47,0.23,High,0.0,True,True,0.5994419101899577,No change,full
+MTS-007,Muttil South,76.118345,11.64754,600,0.26,0.43,0.18,0.27,0.39,0.22,Low,0.0,True,False,0.5436044295124098,No change,sample1
+MTS-008,Muttil South,76.15214,11.647221,1800,0.16,0.36,0.17,0.17,0.5,0.28,Low,0.0,True,False,0.5193924704715329,No change,full
+MTS-009,Muttil South,76.137404,11.647131,1000,0.25,0.46,0.21,0.22,0.47,0.24,Medium,0.1,False,False,0.5085727558061828,No change,full
+MTS-010,Muttil South,76.150056,11.646669,1200,0.2,0.42,0.23,0.24,0.48,0.24,Medium,0.0,True,True,0.5260811952541288,NEW building,full
+MTS-011,Muttil South,76.115708,11.646168,1900,0.23,0.42,0.18,0.17,0.41,0.25,Low,0.05,True,True,0.6581984932329839,No change,full
+MTS-012,Muttil South,76.13493,11.646042,1700,0.22,0.44,0.22,0.24,0.44,0.24,Medium,0.12,True,True,0.5439072279472082,No change,sample2
+MTS-013,Muttil South,76.143332,11.645971,2100,0.26,0.44,0.18,0.18,0.4,0.23,Medium,0.0,True,False,0.5905759578775844,No change,full
+MTS-014,Muttil South,76.148266,11.645832,1100,0.24,0.51,0.25,0.31,0.4,0.19,High,0.27,True,True,0.5907375604622161,No change,full
+MTS-015,Muttil South,76.141491,11.645466,1400,0.23,0.52,0.3,0.3,0.46,0.2,High,0.07,True,False,0.5966893245362622,No change,full
+MTS-016,Muttil South,76.148846,11.645765,500,0.27,0.47,0.19,0.19,0.4,0.22,Medium,0.0,True,False,0.5365777923093235,No change,full
+MTS-017,Muttil South,76.137554,11.645724,400,0.26,0.45,0.19,0.41,0.32,0.2,Medium,0.5,True,False,0.4570140662424841,No change,full
+MTS-018,Muttil South,76.118098,11.645651,500,0.24,0.5,0.26,0.28,0.32,0.16,High,0.2,True,True,0.5632425954797676,No change,sample2
+MTS-019,Muttil South,76.123675,11.645108,1800,0.08,0.25,0.16,0.27,0.51,0.35,Low,0.17,False,False,0.5190496752573703,No change,full
+MTS-020,Muttil South,76.140232,11.644759,4200,0.12,0.44,0.29,0.32,0.35,0.18,High,0.0,True,True,0.5847960101183978,CLEARED site / construction,full
+MTS-021,Muttil South,76.126441,11.644883,1300,0.14,0.42,0.27,0.34,0.27,0.19,High,0.08,True,True,0.4949520149923188,No change,full
+MTS-022,Muttil South,76.152338,11.644855,700,0.23,0.44,0.2,0.2,0.36,0.23,Medium,0.0,True,True,0.4658083983508004,No change,full
+MTS-023,Muttil South,76.151747,11.644405,700,0.24,0.57,0.34,0.41,0.14,0.1,High,0.0,True,True,0.3750748901346437,No change,full
+MTS-024,Muttil South,76.141111,11.644321,900,0.24,0.46,0.2,0.2,0.44,0.24,Medium,0.11,True,True,0.5436854918459656,No change,full
+MTS-025,Muttil South,76.156954,11.644135,1500,0.25,0.48,0.22,0.26,0.43,0.23,Medium,0.07,True,True,0.4916830228461127,No change,full
+MTS-026,Muttil South,76.152294,11.643892,1100,0.26,0.46,0.19,0.24,0.27,0.17,Medium,0.0,True,True,0.3724212194379338,No change,sample1
+MTS-027,Muttil South,76.122797,11.643451,3200,0.04,0.27,0.22,0.31,0.66,0.33,Medium,0.0,False,False,0.5184183726855784,No change,full
+MTS-028,Muttil South,76.140334,11.643257,1200,0.28,0.5,0.22,0.27,0.39,0.18,Medium,0.25,False,False,0.5642649603123462,No change,full
+MTS-029,Muttil South,76.139426,11.64274,4500,0.2,0.46,0.26,0.26,0.48,0.24,High,0.13,True,True,0.5470737584263996,No change,full
+MTS-030,Muttil South,76.114818,11.642987,2000,0.26,0.48,0.23,0.3,0.41,0.24,Medium,0.15,True,True,0.6697006245163952,No change,full
+MTS-031,Muttil South,76.147041,11.642457,2800,0.16,0.44,0.26,0.24,0.55,0.27,Medium,0.0,True,True,0.586479064509067,No change,full
+MTS-032,Muttil South,76.116004,11.642578,2300,0.26,0.46,0.19,0.19,0.4,0.25,Medium,0.0,True,False,0.5200218711451373,No change,sample1
+MTS-033,Muttil South,76.119976,11.642515,500,0.26,0.44,0.16,0.27,0.36,0.2,Low,0.4,True,True,0.4883243710892808,No change,full
+MTS-034,Muttil South,76.155527,11.641701,24400,0.19,0.56,0.36,0.41,0.42,0.14,High,0.05,True,True,0.6592522366824769,No change,full
+MTS-035,Muttil South,76.158887,11.641706,400,0.28,0.46,0.18,0.27,0.41,0.2,Medium,0.0,True,False,0.4305671800862168,No change,sample2
+MTS-036,Muttil South,76.14114,11.640765,2700,0.18,0.44,0.24,0.24,0.48,0.22,Medium,0.22,True,True,0.6102126485537555,No change,full
+MTS-037,Muttil South,76.141883,11.640933,1100,0.25,0.44,0.18,0.18,0.42,0.22,Low,0.27,True,False,0.5910218626435235,No change,full
+MTS-038,Muttil South,76.145138,11.640279,12400,0.21,0.46,0.23,0.28,0.47,0.24,Medium,0.05,True,True,0.6787709776095353,No change,full
+MTS-039,Muttil South,76.143039,11.640332,5400,0.24,0.44,0.21,0.22,0.42,0.25,Medium,0.17,True,False,0.6391406885326225,No change,full
+MTS-040,Muttil South,76.109083,11.640052,1400,0.17,0.43,0.26,0.33,0.46,0.25,High,0.0,True,True,0.9904588843790544,Cannot verify (same Wayback photo),
+MTS-041,Muttil South,76.158736,11.638932,1500,0.08,0.28,0.19,0.19,0.64,0.4,Medium,0.07,False,False,0.4756877725984322,No change,sample1
+MTS-042,Muttil South,76.121747,11.638264,1800,0.21,0.42,0.2,0.37,0.39,0.25,Medium,0.11,True,True,0.5590745118929271,No change,full
+MTS-043,Muttil South,76.109751,11.638063,2500,0.2,0.56,0.34,0.36,0.53,0.18,High,0.2,True,True,0.987427211492421,Cannot verify (same Wayback photo),sample1
+MTS-044,Muttil South,76.105136,11.638021,1200,0.11,0.34,0.22,0.22,0.57,0.34,Medium,0.08,False,False,0.9862606740695432,Cannot verify (same Wayback photo),
+MTS-045,Muttil South,76.151495,11.63781,600,0.04,0.22,0.17,0.17,0.72,0.51,Low,0.0,False,False,0.4587825494467373,No change,full
+MTS-046,Muttil South,76.144243,11.637066,4200,0.18,0.43,0.24,0.26,0.5,0.23,Medium,0.1,True,True,0.5909221578724573,No change,full
+MTS-047,Muttil South,76.152828,11.637427,3100,0.18,0.45,0.24,0.28,0.52,0.25,Medium,0.03,True,True,0.5126101223785666,No change,full
+MTS-048,Muttil South,76.126238,11.63668,18300,0.22,0.46,0.25,0.36,0.35,0.18,Medium,0.13,True,True,0.6229253476672784,No change,sample2
+MTS-049,Muttil South,76.108809,11.637043,1000,0.24,0.56,0.33,0.34,0.45,0.17,High,0.0,True,False,0.9872895088667624,Cannot verify (same Wayback photo),
+MTS-050,Muttil South,76.124887,11.63637,12200,0.16,0.41,0.25,0.26,0.33,0.08,High,0.09,True,True,0.5902600311497626,NEW building,full
+MTS-051,Muttil South,76.15476,11.636229,1200,0.26,0.49,0.23,0.23,0.33,0.2,Medium,0.08,True,True,0.4942638127242147,No change,full
+MTS-052,Muttil South,76.157603,11.636173,400,0.28,0.52,0.24,0.24,0.44,0.24,Medium,0.0,True,True,0.4624234203327925,No change,sample1
+MTS-053,Muttil South,76.153404,11.635635,9800,0.2,0.49,0.28,0.34,0.51,0.22,High,0.07,True,True,0.6018790177507845,No change,full
+MTS-054,Muttil South,76.11064,11.636267,400,0.27,0.49,0.22,0.22,0.16,0.07,Medium,0.0,True,False,0.9859321894206554,Cannot verify (same Wayback photo),sample1
+MTS-055,Muttil South,76.147403,11.636019,2300,0.27,0.52,0.26,0.28,0.4,0.18,High,0.04,True,True,0.5466770916525561,No change,full
+MTS-056,Muttil South,76.133661,11.6353,7900,0.24,0.44,0.19,0.35,0.36,0.22,Medium,0.11,True,True,0.5467551291880064,No change,full
+MTS-057,Muttil South,76.156853,11.635328,3300,0.12,0.38,0.26,0.27,0.65,0.34,High,0.12,True,True,0.4667668289268376,NEW building,full
+MTS-058,Muttil South,76.118743,11.635713,700,0.21,0.41,0.2,0.28,0.4,0.22,Medium,0.0,True,True,0.6710699028647427,No change,full
+MTS-059,Muttil South,76.119306,11.63561,500,0.27,0.5,0.22,0.28,0.38,0.2,Medium,0.0,True,True,0.6697587404513011,No change,full
+MTS-060,Muttil South,76.166097,11.635064,1300,0.25,0.46,0.22,0.27,0.47,0.25,Medium,0.08,False,False,0.4623792869644513,No change,full
+MTS-061,Muttil South,76.135494,11.635244,400,0.28,0.48,0.2,0.28,0.39,0.17,Medium,0.0,True,True,0.4595380818086536,No change,full
+MTS-062,Muttil South,76.146013,11.634312,5600,0.19,0.45,0.26,0.35,0.52,0.27,High,0.09,True,True,0.622248018534332,No change,full
+MTS-063,Muttil South,76.150759,11.634107,4300,0.22,0.45,0.23,0.23,0.45,0.23,Medium,0.23,True,True,0.667794814536542,No change,full
+MTS-064,Muttil South,76.144715,11.634392,1300,0.21,0.39,0.18,0.27,0.5,0.26,Low,0.0,True,True,0.5920407178077985,No change,full
+MTS-065,Muttil South,76.166653,11.634328,400,0.26,0.42,0.16,0.25,0.44,0.31,Low,0.0,True,True,0.4417621237741295,No change,full
+MTS-066,Muttil South,76.117335,11.632363,36000,0.22,0.46,0.24,0.38,0.48,0.22,Medium,0.08,True,True,0.7204575817878028,No change,full
+MTS-067,Muttil South,76.124601,11.633736,4900,0.18,0.4,0.22,0.27,0.19,0.11,Medium,0.0,True,True,0.5745827271200703,NEW building,full
+MTS-068,Muttil South,76.131845,11.633119,17000,0.22,0.49,0.26,0.31,0.45,0.2,High,0.07,True,True,0.5269064085962097,CLEARED site / construction,full
+MTS-069,Muttil South,76.143885,11.633512,1500,0.19,0.39,0.21,0.22,0.46,0.27,Medium,0.0,True,False,0.6023730212653774,No change,sample1
+MTS-070,Muttil South,76.148968,11.632998,400,0.29,0.46,0.16,0.26,0.36,0.19,Low,0.0,True,False,0.5421478782617182,No change,full
+MTS-071,Muttil South,76.149706,11.632878,3100,0.21,0.41,0.18,0.25,0.47,0.27,Low,0.0,True,False,0.6215982380209621,Trees cut / crop only,sample1
+MTS-072,Muttil South,76.097099,11.632611,7200,0.14,0.45,0.3,0.37,0.39,0.26,High,0.01,True,True,0.985983050141115,Cannot verify (same Wayback photo),
+MTS-073,Muttil South,76.148159,11.632573,3400,0.23,0.44,0.2,0.26,0.45,0.23,Medium,0.06,True,True,0.5775901582133587,NEW building,full
+MTS-074,Muttil South,76.108049,11.632284,1200,0.2,0.44,0.22,0.24,0.2,0.16,Medium,0.17,True,True,0.988121765507937,Cannot verify (same Wayback photo),
+MTS-075,Muttil South,76.143478,11.631966,2300,0.23,0.43,0.2,0.29,0.49,0.25,Medium,0.22,True,True,0.5018497164201987,No change,full
+MTS-076,Muttil South,76.152115,11.631676,5300,0.2,0.4,0.2,0.3,0.46,0.26,Medium,0.06,True,True,0.6387053708196903,No change,sample2
+MTS-077,Muttil South,76.10138,11.631798,3700,0.19,0.49,0.31,0.34,0.44,0.17,High,0.0,True,True,0.9866861785515688,Cannot verify (same Wayback photo),
+MTS-078,Muttil South,76.120213,11.631192,15100,0.2,0.4,0.2,0.34,0.46,0.24,Medium,0.06,True,True,0.5694230518348887,No change,full
+MTS-079,Muttil South,76.14441,11.631148,2900,0.19,0.39,0.2,0.32,0.45,0.25,Medium,0.07,True,True,0.522388206475016,No change,full
+MTS-080,Muttil South,76.129277,11.630806,12900,0.18,0.45,0.27,0.32,0.44,0.21,High,0.09,True,True,0.7020150527170829,No change,full
+MTS-081,Muttil South,76.137168,11.631071,1700,0.2,0.41,0.2,0.23,0.46,0.28,Medium,0.06,True,False,0.5454220102120978,No change,full
+MTS-082,Muttil South,76.123656,11.63087,1100,0.27,0.53,0.27,0.28,0.4,0.18,High,0.45,True,True,0.5642247373131732,No change,full
+MTS-083,Muttil South,76.131088,11.630814,1500,0.25,0.54,0.29,0.31,0.45,0.15,High,0.33,True,True,0.5763294345856469,No change,full
+MTS-084,Muttil South,76.135303,11.630847,1300,0.21,0.41,0.21,0.24,0.36,0.21,Medium,0.15,True,True,0.5285573866527808,No change,sample2
+MTS-085,Muttil South,76.145988,11.630142,5500,0.14,0.36,0.22,0.23,0.47,0.32,Medium,0.09,True,True,0.500600066814792,No change,full
+MTS-086,Muttil South,76.155218,11.630622,400,0.17,0.34,0.16,0.32,0.54,0.36,Low,0.25,True,True,0.4126815945418659,No change,full
+MTS-087,Muttil South,76.138669,11.630192,2300,0.12,0.36,0.21,0.22,0.47,0.31,Medium,0.0,True,True,0.5143302071887935,No change,full
+MTS-088,Muttil South,76.133729,11.629727,7200,0.19,0.41,0.21,0.29,0.43,0.24,Medium,0.08,True,True,0.5696688064472936,No change,full
+MTS-089,Muttil South,76.136847,11.629655,400,0.19,0.35,0.15,0.17,0.47,0.37,Low,0.25,True,True,0.5391887845132861,No change,full
+MTS-090,Muttil South,76.158458,11.629444,800,0.27,0.43,0.16,0.26,0.43,0.24,Low,0.12,True,True,0.3764762006836061,No change,full
+MTS-091,Muttil South,76.165543,11.629386,2900,0.19,0.46,0.27,0.32,0.45,0.19,High,0.14,True,True,0.4653793723345813,No change,full
+MTS-092,Muttil South,76.136901,11.62883,1600,0.25,0.44,0.2,0.2,0.41,0.26,Medium,0.12,True,True,0.569419274476137,No change,full
+MTS-093,Muttil South,76.125956,11.628911,500,0.25,0.42,0.16,0.34,0.42,0.26,Low,0.0,False,False,0.6389226864146588,No change,full
+MTS-094,Muttil South,76.134413,11.628805,900,0.25,0.52,0.26,0.28,0.29,0.1,High,0.0,False,False,0.5322218231645924,No change,full
+MTS-095,Muttil South,76.146584,11.628512,700,0.14,0.3,0.16,0.29,0.59,0.36,Low,0.0,False,False,0.4255226257327358,No change,full
+MTS-096,Muttil South,76.125399,11.6284,1600,0.19,0.36,0.17,0.36,0.38,0.19,Low,0.0,True,True,0.621823884097737,No change,full
+MTS-097,Muttil South,76.133539,11.628327,600,0.23,0.41,0.18,0.28,0.38,0.29,Medium,0.0,False,False,0.4570603027825042,No change,full
+MTS-098,Muttil South,76.137946,11.628128,900,0.27,0.45,0.17,0.26,0.32,0.24,Low,0.0,True,True,0.4957630476392188,No change,full
+MTS-099,Muttil South,76.130242,11.627245,14200,0.17,0.39,0.22,0.29,0.44,0.29,Medium,0.05,True,True,0.587879724257921,No change,full
+MTS-100,Muttil South,76.156431,11.627283,7000,0.11,0.34,0.21,0.43,0.53,0.24,Medium,0.04,True,True,0.3710079405964586,CLEARED site / construction,full
+MTS-101,Muttil South,76.128773,11.627135,2900,0.2,0.4,0.2,0.2,0.38,0.28,Medium,0.07,True,True,0.6461375624431158,No change,full
+MTS-102,Muttil South,76.140276,11.62705,7100,0.23,0.49,0.26,0.35,0.42,0.15,High,0.04,True,True,0.5716805249233387,No change,full
+MTS-103,Muttil South,76.120245,11.627306,500,0.17,0.4,0.22,0.25,0.5,0.26,Medium,0.4,True,True,0.4961835110026521,No change,full
+MTS-104,Muttil South,76.15836,11.627037,600,0.22,0.39,0.17,0.36,0.46,0.31,Low,0.17,True,True,0.441062787182695,No change,full
+MTS-105,Muttil South,76.124949,11.626774,3300,0.23,0.48,0.24,0.32,0.45,0.19,Medium,0.18,True,True,0.5447802681607836,No change,full
+MTS-106,Muttil South,76.151697,11.626575,2200,0.24,0.46,0.21,0.3,0.4,0.2,Medium,0.05,True,True,0.4847856979994948,No change,full
+MTS-107,Muttil South,76.14196,11.626575,1800,0.27,0.47,0.21,0.21,0.36,0.2,Medium,0.17,True,True,0.5291624039367688,No change,full
+MTS-108,Muttil South,76.147009,11.626573,1400,0.08,0.29,0.2,0.21,0.61,0.43,Medium,0.0,False,False,0.4814973992208928,NEW building,full
+MTS-109,Muttil South,76.119981,11.626222,3100,0.14,0.45,0.3,0.32,0.53,0.24,High,0.06,True,True,0.550067759238309,No change,full
+MTS-110,Muttil South,76.143496,11.625354,10400,0.2,0.4,0.18,0.31,0.44,0.26,Medium,0.06,True,True,0.5719702282762931,No change,full
+MTS-111,Muttil South,76.126831,11.626213,1100,0.25,0.44,0.17,0.26,0.4,0.25,Low,0.0,True,True,0.6080706238615319,No change,full
+MTS-112,Muttil South,76.142476,11.625676,4300,0.24,0.42,0.19,0.24,0.41,0.27,Medium,0.02,True,True,0.5777497626226872,Unsure,full
+MTS-113,Muttil South,76.157517,11.625158,18700,0.13,0.42,0.27,0.43,0.58,0.2,High,0.05,True,True,0.5562065157968289,No change,sample2
+MTS-114,Muttil South,76.163511,11.62538,1500,0.26,0.54,0.29,0.36,0.46,0.18,High,0.07,True,False,0.51776129096903,Unsure,full
+MTS-115,Muttil South,76.14935,11.625078,6200,0.26,0.47,0.2,0.34,0.35,0.17,Medium,0.08,True,True,0.6168485938159345,No change,full
+MTS-116,Muttil South,76.144518,11.624658,4500,0.22,0.44,0.22,0.29,0.49,0.23,Medium,0.02,True,True,0.548887847796355,No change,full
+MTS-117,Muttil South,76.129483,11.624989,1200,0.25,0.46,0.2,0.21,0.4,0.19,Medium,0.08,False,False,0.4746110729770592,No change,full
+MTS-118,Muttil South,76.155541,11.624463,2000,0.28,0.53,0.25,0.35,0.36,0.18,Medium,0.15,True,False,0.5802717139685206,No change,full
+MTS-119,Muttil South,76.138481,11.624419,4200,0.1,0.31,0.2,0.27,0.48,0.32,Medium,0.1,True,True,0.4622403756979835,No change,full
+MTS-120,Muttil South,76.153573,11.624228,4100,0.21,0.46,0.24,0.34,0.41,0.22,Medium,0.05,True,True,0.6173993869750098,No change,full
+MTS-121,Muttil South,76.161646,11.624027,2300,0.23,0.44,0.2,0.25,0.34,0.18,Medium,0.04,True,True,0.5263809426924831,Unsure,sample2
+MTS-122,Muttil South,76.13643,11.624168,500,0.27,0.45,0.16,0.32,0.35,0.19,Low,0.0,True,True,0.4609299407386137,No change,full
+MTS-123,Muttil South,76.140125,11.623417,4100,0.16,0.36,0.19,0.38,0.46,0.31,Medium,0.15,True,True,0.5153753551735362,No change,full
+MTS-124,Muttil South,76.14503,11.623203,400,0.27,0.46,0.19,0.19,0.37,0.23,Medium,0.25,True,False,0.4342860145739226,No change,full
+MTS-125,Muttil South,76.165281,11.622768,1700,0.16,0.33,0.18,0.44,0.38,0.22,Low,0.06,True,True,0.4743411002227368,No change,full
+MTS-126,Muttil South,76.147065,11.622151,8200,0.21,0.45,0.26,0.27,0.37,0.17,High,0.22,True,True,0.5785361234253553,No change,full
+MTS-127,Muttil South,76.125424,11.622651,1100,0.18,0.39,0.2,0.3,0.41,0.2,Medium,0.0,True,True,0.5759811886998529,NEW building,full
+MTS-128,Muttil South,76.158548,11.622187,5100,0.24,0.51,0.26,0.37,0.43,0.14,High,0.14,True,True,0.5776660898166944,No change,full
+MTS-129,Muttil South,76.150355,11.621563,26600,0.18,0.54,0.33,0.39,0.5,0.16,High,0.11,True,True,0.5555946538529993,No change,full
+MTS-130,Muttil South,76.15598,11.621035,28500,0.21,0.52,0.3,0.37,0.38,0.14,High,0.09,True,True,0.6843799579590806,No change,full
+MTS-131,Muttil South,76.160504,11.621099,16200,0.19,0.51,0.32,0.36,0.48,0.17,High,0.04,True,True,0.5962248241563162,No change,full
+MTS-132,Muttil South,76.167701,11.621276,1500,0.1,0.3,0.19,0.37,0.55,0.41,Medium,0.07,False,False,0.975491607713853,Cannot verify (same Wayback photo),
+MTS-133,Muttil South,76.144773,11.620836,1600,0.27,0.45,0.17,0.26,0.41,0.22,Low,0.0,True,False,0.5060705265494484,No change,full
+MTS-134,Muttil South,76.149147,11.619289,8600,0.12,0.4,0.26,0.32,0.4,0.21,High,0.02,True,True,0.5840652128945252,Unsure,full
+MTS-135,Muttil South,76.167568,11.619277,1200,0.22,0.45,0.25,0.26,0.36,0.23,High,0.17,True,True,0.990075923306434,Cannot verify (same Wayback photo),
+MTS-136,Muttil South,76.144469,11.619241,1500,0.25,0.46,0.21,0.34,0.3,0.16,Medium,0.0,True,True,0.5183844985327373,No change,full
+MTS-137,Muttil South,76.154425,11.61839,7300,0.22,0.49,0.26,0.33,0.24,0.14,High,0.03,True,True,0.5350155529743736,No change,full
+MTS-138,Muttil South,76.162603,11.618601,3100,0.06,0.26,0.21,0.21,0.69,0.41,Medium,0.0,False,False,0.6337218613271607,Trees cut / crop only,full
+MTS-139,Muttil South,76.166346,11.618528,800,0.19,0.37,0.16,0.2,0.53,0.22,Low,0.25,False,False,0.8427759155435504,No change,full
+MTS-140,Muttil South,76.153213,11.61778,2600,0.2,0.42,0.22,0.34,0.35,0.22,Medium,0.0,True,True,0.5931846355168715,No change,full
+MTS-141,Muttil South,76.137375,11.617685,4200,0.13,0.37,0.22,0.22,0.41,0.16,Medium,0.05,True,True,0.2343924243939087,NEW building,full
+MTS-142,Muttil South,76.147072,11.617905,400,0.29,0.48,0.19,0.23,0.29,0.18,Medium,0.0,True,False,0.3958943535116169,No change,sample2
+MTS-143,Muttil South,76.148457,11.616741,45600,0.13,0.46,0.3,0.34,0.47,0.2,High,0.02,True,True,0.5195781558894339,Unsure,full
+MTS-144,Muttil South,76.155816,11.616065,16600,0.16,0.58,0.38,0.41,0.48,0.13,High,0.07,True,True,0.6012537044152112,CLEARED site / construction,full
+MTS-145,Muttil South,76.136829,11.616685,1700,0.18,0.36,0.18,0.18,0.42,0.3,Low,0.0,True,True,0.2345092853221265,NEW building,full
+MTS-146,Muttil South,76.160558,11.616374,1800,0.23,0.49,0.24,0.33,0.36,0.1,Medium,0.0,True,False,0.6608699174272149,No change,full
+MTS-147,Muttil South,76.150979,11.615756,500,0.19,0.36,0.17,0.2,0.43,0.32,Low,0.2,True,False,0.4138924611986793,No change,full
+MTS-148,Muttil South,76.149016,11.614854,8500,0.18,0.55,0.36,0.39,0.46,0.15,High,0.06,True,True,0.5904448126106171,No change,sample2
+MTS-149,Muttil South,76.141953,11.615538,500,0.25,0.42,0.16,0.16,0.44,0.24,Low,0.0,True,False,0.5041145436215427,No change,full
+MTS-150,Muttil South,76.146777,11.615265,3900,0.13,0.32,0.18,0.37,0.49,0.26,Medium,0.05,True,True,0.4823027583548342,No change,full
+MTS-151,Muttil South,76.154321,11.61464,8100,0.07,0.37,0.29,0.42,0.54,0.26,High,0.1,True,True,0.5866143632683484,NEW building,full
+MTS-152,Muttil South,76.147837,11.614466,700,0.27,0.45,0.17,0.2,0.43,0.24,Low,0.14,True,False,0.4575152534128868,No change,full
+MTS-153,Muttil South,76.158317,11.612369,15700,0.15,0.47,0.29,0.3,0.48,0.24,High,0.06,True,True,0.6528609550730419,No change,full
+MTS-154,Muttil South,76.154314,11.612049,11300,0.22,0.5,0.27,0.37,0.43,0.2,High,0.09,True,True,0.6810405888249605,No change,full
+MTS-155,Muttil South,76.156426,11.612141,1200,0.23,0.46,0.21,0.22,0.43,0.24,Medium,0.25,True,True,0.5314056213091992,No change,full
+MTS-156,Muttil South,76.155475,11.611795,500,0.26,0.51,0.23,0.26,0.38,0.17,Medium,0.6,True,True,0.522340090184915,No change,full
+MTS-157,Muttil South,76.147059,11.610129,700,0.11,0.29,0.18,0.16,0.52,0.32,Low,0.0,False,False,0.5036043320839424,CLEARED site / construction,full
+MTS-158,Muttil South,76.153561,11.608912,11700,0.13,0.47,0.33,0.36,0.5,0.22,High,0.03,True,True,0.6043306776815983,No change,full

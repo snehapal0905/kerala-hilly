@@ -1,0 +1,55 @@
+{
+ "months": [
+  1,
+  2,
+  3,
+  11
+ ],
+ "cs_min": 0.6,
+ "years": {
+  "2025": [
+   "2025-01-01",
+   "2026-01-01"
+  ],
+  "2026": [
+   "2026-01-01",
+   "2026-12-01"
+  ]
+ },
+ "bands": {
+  "y2025": [
+   "water_2025",
+   "trees_2025",
+   "grass_2025",
+   "flooded_vegetation_2025",
+   "crops_2025",
+   "shrub_and_scrub_2025",
+   "built_2025",
+   "bare_2025",
+   "ndvi_2025",
+   "bsi_2025",
+   "built_freq_2025",
+   "n_clear_2025"
+  ],
+  "y2026": [
+   "water_2026",
+   "trees_2026",
+   "grass_2026",
+   "flooded_vegetation_2026",
+   "crops_2026",
+   "shrub_and_scrub_2026",
+   "built_2026",
+   "bare_2026",
+   "ndvi_2026",
+   "bsi_2026",
+   "built_freq_2026",
+   "n_clear_2026"
+  ],
+  "static": [
+   "slope_deg",
+   "water_occ",
+   "ob_v3",
+   "ob_2023"
+  ]
+ }
+}
