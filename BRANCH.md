@@ -5,3 +5,7 @@ Folders: scripts/ (accuracy, before/after, outputs builder, slope) and outputs/ 
 # 02 Dynamic World pilot and DW model v2, Dec 2026
 Wayanad 5-village Dynamic World pilot (Deepti's DW rules, strict rule tests), Ernakulam cards, Google Earth comparison, and the first DW-based model (v2_*.py).
 See dw_model/upload/README_RESULTS.txt for the pilot numbers. Label photo chips (.jpg) and rasters (.tif) are not included.
+
+# 03 Test 1 (v3 folder): first labelled 5-village sample
+Villages: Kiralur, Kizhakkoth, Kuttiadi, Manjapra, Mookkannoor (training group T1, 234 patches, 51 real).
+extract.py -> candidates.py -> chips.py -> models.py / final.py (rule and model experiments) -> report.py.
