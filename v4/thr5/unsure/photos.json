@@ -1,0 +1,850 @@
+{
+ "VAR-00012": {
+  "id": "VAR-00012",
+  "village": "Varavoor",
+  "lon": 76.2175,
+  "lat": 10.7233,
+  "px": 46,
+  "s5": 0.4906,
+  "rf21": 0.4542,
+  "rf5": 0.2995,
+  "wayback": [
+   {
+    "file": "VAR-00012_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2020-02-16",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00012_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "VAR-00012_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00012_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00012_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00012_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00012_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00012_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00012_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "VAR-00021": {
+  "id": "VAR-00021",
+  "village": "Varavoor",
+  "lon": 76.2242,
+  "lat": 10.7202,
+  "px": 6,
+  "s5": 0.1202,
+  "rf21": 0.0814,
+  "rf5": 0.0483,
+  "wayback": [
+   {
+    "file": "VAR-00021_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2021-02-04",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00021_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "VAR-00021_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00021_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00021_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00021_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00021_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00021_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00021_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "VAR-00022": {
+  "id": "VAR-00022",
+  "village": "Varavoor",
+  "lon": 76.2172,
+  "lat": 10.7201,
+  "px": 13,
+  "s5": 0.6197,
+  "rf21": 0.5163,
+  "rf5": 0.4089,
+  "wayback": [
+   {
+    "file": "VAR-00022_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2021-02-04",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00022_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "VAR-00022_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00022_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00022_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00022_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00022_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00022_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00022_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "VAR-00025": {
+  "id": "VAR-00025",
+  "village": "Varavoor",
+  "lon": 76.2236,
+  "lat": 10.7197,
+  "px": 4,
+  "s5": 0.2817,
+  "rf21": 0.2004,
+  "rf5": 0.0689,
+  "wayback": [
+   {
+    "file": "VAR-00025_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2021-02-04",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00025_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "VAR-00025_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00025_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "VAR-00025_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00025_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00025_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00025_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "VAR-00025_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "PIL-00086": {
+  "id": "PIL-00086",
+  "village": "Pilakkad",
+  "lon": 76.2091,
+  "lat": 10.7267,
+  "px": 31,
+  "s5": 0.4336,
+  "rf21": 0.3729,
+  "rf5": 0.0939,
+  "wayback": [
+   {
+    "file": "PIL-00086_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2020-02-16",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PIL-00086_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "PIL-00086_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PIL-00086_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PIL-00086_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00086_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00086_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00086_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00086_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "PIL-00111": {
+  "id": "PIL-00111",
+  "village": "Pilakkad",
+  "lon": 76.2055,
+  "lat": 10.7192,
+  "px": 10,
+  "s5": 0.1835,
+  "rf21": 0.0353,
+  "rf5": 0.1129,
+  "wayback": [
+   {
+    "file": "PIL-00111_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2021-02-04",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PIL-00111_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "PIL-00111_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PIL-00111_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2024-01-02",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "PIL-00111_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00111_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00111_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00111_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PIL-00111_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "PAL-00117": {
+  "id": "PAL-00117",
+  "village": "Pallur",
+  "lon": 76.2235,
+  "lat": 10.7756,
+  "px": 3,
+  "s5": 0.3558,
+  "rf21": 0.2456,
+  "rf5": 0.2072,
+  "wayback": [
+   {
+    "file": "PAL-00117_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2020-02-16",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00117_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "PAL-00117_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00117_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00117_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00117_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00117_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00117_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00117_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "PAL-00122": {
+  "id": "PAL-00122",
+  "village": "Pallur",
+  "lon": 76.2014,
+  "lat": 10.7737,
+  "px": 70,
+  "s5": 0.4663,
+  "rf21": 0.2802,
+  "rf5": 0.3967,
+  "wayback": [
+   {
+    "file": "PAL-00122_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2020-02-16",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00122_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "PAL-00122_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00122_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00122_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00122_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00122_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00122_07.jpg",
+    "release": "2026-04-30",
+    "rid": "49059",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00122_08.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00122_09.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "PAL-00126": {
+  "id": "PAL-00126",
+  "village": "Pallur",
+  "lon": 76.2095,
+  "lat": 10.7721,
+  "px": 28,
+  "s5": 0.1844,
+  "rf21": 0.1595,
+  "rf5": 0.1664,
+  "wayback": [
+   {
+    "file": "PAL-00126_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2020-02-16",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00126_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "PAL-00126_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00126_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "PAL-00126_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00126_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00126_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00126_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "PAL-00126_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ },
+ "THA-00169": {
+  "id": "THA-00169",
+  "village": "Thalassery",
+  "lon": 76.2189,
+  "lat": 10.7496,
+  "px": 29,
+  "s5": 0.4881,
+  "rf21": 0.4225,
+  "rf5": 0.3856,
+  "wayback": [
+   {
+    "file": "THA-00169_00.jpg",
+    "release": "2022-01-12",
+    "rid": "42663",
+    "captured": "2020-02-16",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "THA-00169_01.jpg",
+    "release": "2022-09-21",
+    "rid": "47471",
+    "captured": "2022-03-14",
+    "source": "Maxar",
+    "res": 0.5
+   },
+   {
+    "file": "THA-00169_02.jpg",
+    "release": "2023-08-31",
+    "rid": "64776",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "THA-00169_03.jpg",
+    "release": "2024-09-19",
+    "rid": "20337",
+    "captured": "2022-11-30",
+    "source": "Maxar",
+    "res": 0.31
+   },
+   {
+    "file": "THA-00169_04.jpg",
+    "release": "2025-09-04",
+    "rid": "52304",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "THA-00169_05.jpg",
+    "release": "2025-09-25",
+    "rid": "58924",
+    "captured": "2025-02-03",
+    "source": "Maxar",
+    "res": 0.34
+   },
+   {
+    "file": "THA-00169_06.jpg",
+    "release": "2026-03-26",
+    "rid": "22869",
+    "captured": "2025-02-03",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "THA-00169_07.jpg",
+    "release": "2026-09-24",
+    "rid": "63116",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   },
+   {
+    "file": "THA-00169_08.jpg",
+    "release": "2026-11-18",
+    "rid": "3692",
+    "captured": "2026-05-05",
+    "source": "Vantor",
+    "res": 0.34
+   }
+  ]
+ }
+}
