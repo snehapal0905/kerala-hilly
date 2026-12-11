@@ -25,3 +25,9 @@ Hilly-5 (corrected labels): TP 117, FP 29, FN 75, TN 618 (P 80%, R 61%); thresho
 
 # 08 Ensemble v2 (10 Dec 2026)
 score = ( sqrt(RF5 x TS) + ET33 ) / 2, threshold 0.41, 1,905 labels (465 real). Adds ET33 (33 features) to the geo model.
+
+# 09 Ensemble v3 (11 Dec 2026) + hilly and rolling tests
+score = ( sqrt(RF5 x TS) + ET32 ) / 2, threshold 0.41; feb replaced by dm_mean (Dec-Mar mean DW built rise).
+kerala_hilly/: 232 hilly villages, photo-date check, 19 tested villages (P 57%, R 67%).
+kerala_rolling2/: 10 new inland rolling villages (P 65%, R 67%).
+econ/: night lights and Open Buildings trend for hilly villages. docs/: methodology and full explanation PDFs.

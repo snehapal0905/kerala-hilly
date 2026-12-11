@@ -1,0 +1,11 @@
+district,taluk,village_code,village_name,unit_type,area_km2,median_slope_deg,terrain
+Kannur,Taliparamba,627194,Panniyoor,village,24.38,7.87,rolling
+Kannur,Taliparamba,627195,Kuttiyeri,village,22.551,6.63,rolling
+Kannur,Taliparamba,627197,Chuzhali,village,45.467,6.63,rolling
+Kannur,Taliparamba,627208,Kayaralam,village,20.678,5.62,rolling
+Kannur,Thalassery,627267,Kannavam,village,16.717,9.63,rolling
+Thiruvananthapuram,Nedumangad,628479,Nellanad,village,16.391,8.13,rolling
+Thiruvananthapuram,Nedumangad,628480,Vamanapuram,village,25.647,9.62,rolling
+Thiruvananthapuram,Nedumangad,628490,Manikkal,village,18.055,7.87,rolling
+Thiruvananthapuram,Nedumangad,628491,Theakada,village,13.076,9.13,rolling
+Thiruvananthapuram,Nedumangad,628499,Aruvikkara,village,12.399,9.13,rolling

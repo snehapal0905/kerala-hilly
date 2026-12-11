@@ -1,0 +1,41 @@
+sample 1101 no pair 0
+chips 500 / 2202
+chips 1000 / 2202
+chips 1500 / 2202
+Traceback (most recent call last):
+  File "C:\Users\Sneha\Downloads\wayanad_final\kerala_hilly\lab\make9.py", line 45, in tile
+    try: return Image.open(p).convert('RGB')
+                ~~~~~~~~~~^^^
+  File "C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\site-packages\PIL\Image.py", line 3730, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file '../v4/hill/outputs/tiles\\3692_187046_124661.jpg'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Sneha\Downloads\wayanad_final\kerala_hilly\lab\make9.py", line 72, in <module>
+    for _ in ex.map(lambda j: chip(*j),jobs):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\Sneha\Downloads\wayanad_final\kerala_hilly\lab\make9.py", line 72, in <lambda>
+    for _ in ex.map(lambda j: chip(*j),jobs):
+                              ~~~~^^^^
+  File "C:\Users\Sneha\Downloads\wayanad_final\kerala_hilly\lab\make9.py", line 64, in chip
+    for ty in range(ty0,ty1+1): m.paste(tile(rid,tx,ty),((tx-tx0)*256,(ty-ty0)*256))
+                                        ~~~~^^^^^^^^^^^
+  File "C:\Users\Sneha\Downloads\wayanad_final\kerala_hilly\lab\make9.py", line 46, in tile
+    except Exception: os.remove(p)
+                      ~~~~~~~~~^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '../v4/hill/outputs/tiles\\3692_187046_124661.jpg'
