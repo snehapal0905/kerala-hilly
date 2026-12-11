@@ -1,0 +1,7 @@
+data/
+tiles/
+outputs/ts_parts/
+lab/chips/
+lab/sheets*/
+__pycache__/
+*.tif

@@ -1,0 +1,11 @@
+earthengine-api
+numpy
+pandas
+scikit-learn
+joblib
+rasterio
+shapely
+pyproj
+scipy
+requests
+Pillow
