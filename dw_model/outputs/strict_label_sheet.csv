@@ -1,0 +1,41 @@
+n,h3_r11,village,rule,n_px,lat,lon,image,label
+1,8b6015b0b99bfff,Edavaka,C,3,11.757602,75.971821,S01_8b6015b0b99bfff.jpg,no change
+2,8b6015b0b099fff,Edavaka,C,5,11.766719,75.965372,S02_8b6015b0b099fff.jpg,no change
+3,8b60064a365efff,Muttil South,C,3,11.613216,76.158669,S03_8b60064a365efff.jpg,no change
+4,8b6015b0a2d5fff,Edavaka,C,2,11.772726,75.976362,S04_8b6015b0a2d5fff.jpg,no change
+5,8b6015b0878afff,Edavaka,C,2,11.756655,75.979876,S05_8b6015b0878afff.jpg,existing building
+6,8b6006491086fff,Purakkadi,C,2,11.690674,76.16372,S06_8b6006491086fff.jpg,existing building
+7,8b60064b286afff,Sulthanbathery,C,2,11.655626,76.216606,S07_8b60064b286afff.jpg,no change
+8,8b6015b0a376fff,Edavaka,C,2,11.766958,75.979153,S08_8b6015b0a376fff.jpg,existing building
+9,8b6015b0b783fff,Edavaka,C,2,11.771418,75.964333,S09_8b6015b0b783fff.jpg,existing building
+10,8b6015b0b999fff,Edavaka,C,2,11.757148,75.971732,S10_8b6015b0b999fff.jpg,no change
+11,8b60064e142efff,Kunnathidavaka,C,3,11.53874,76.020653,S11_8b60064e142efff.jpg,construction / land cleared
+12,8b60064b048efff,Sulthanbathery,C,2,11.653205,76.215734,S12_8b60064b048efff.jpg,no change
+13,8b60064e1cd9fff,Kunnathidavaka,C,3,11.535249,76.021536,S13_8b60064e1cd9fff.jpg,no change
+14,8b6015b0874afff,Edavaka,C,3,11.752431,75.976299,S14_8b6015b0874afff.jpg,no change
+15,8b601596b2f5fff,Sulthanbathery,C,9,11.658796,76.243605,S15_8b601596b2f5fff.jpg,no change
+16,8b600649ece1fff,Purakkadi,C,5,11.703172,76.15242,S16_8b600649ece1fff.jpg,no change
+17,8b601594da81fff,Sulthanbathery,C,4,11.667663,76.23276,S17_8b601594da81fff.jpg,no change
+18,8b60064e1563fff,Kunnathidavaka,C,4,11.535711,76.02045,S18_8b60064e1563fff.jpg,no change
+19,8b6015b0b726fff,Edavaka,C,4,11.767023,75.965039,S19_8b6015b0b726fff.jpg,no change
+20,8b6006485520fff,Muttil South,C,3,11.624753,76.156618,S20_8b6006485520fff.jpg,possible new building
+21,8b6006490094fff,Purakkadi,B_only,3,11.698588,76.184951,S21_8b6006490094fff.jpg,existing building
+22,8b600649cda4fff,Purakkadi,B_only,3,11.67966,76.154075,S22_8b600649cda4fff.jpg,no change
+23,8b6015949b29fff,Sulthanbathery,B_only,3,11.676251,76.21753,S23_8b6015949b29fff.jpg,no change
+24,8b6015b566b3fff,Edavaka,B_only,2,11.766218,75.942519,S24_8b6015b566b3fff.jpg,existing building
+25,8b60064866d5fff,Purakkadi,B_only,5,11.660316,76.168745,S25_8b60064866d5fff.jpg,
+26,8b6015b0b2b4fff,Edavaka,B_only,3,11.765534,75.959646,S26_8b6015b0b2b4fff.jpg,
+27,8b6006484af3fff,Muttil South,B_only,3,11.622885,76.164508,S27_8b6006484af3fff.jpg,
+28,8b6015b560eafff,Edavaka,B_only,4,11.756831,75.942246,S28_8b6015b560eafff.jpg,
+29,8b6015a26948fff,Edavaka,B_only,2,11.796503,75.976716,S29_8b6015a26948fff.jpg,
+30,8b6015949b50fff,Sulthanbathery,B_only,2,11.677472,76.216197,S30_8b6015949b50fff.jpg,
+31,8b600648238cfff,Purakkadi,B_only,2,11.665873,76.152143,S31_8b600648238cfff.jpg,
+32,8b60064e1c5cfff,Kunnathidavaka,B_only,6,11.531915,76.021666,S32_8b60064e1c5cfff.jpg,
+33,8b6015968751fff,Sulthanbathery,B_only,2,11.647282,76.264955,S33_8b6015968751fff.jpg,
+34,8b600648159efff,Muttil South,B_only,2,11.645171,76.140198,S34_8b600648159efff.jpg,
+35,8b60064956c0fff,Purakkadi,B_only,4,11.681978,76.172625,S35_8b60064956c0fff.jpg,
+36,8b6006480b85fff,Muttil South,B_only,3,11.635999,76.152544,S36_8b6006480b85fff.jpg,
+37,8b60064a32d9fff,Muttil South,B_only,3,11.608694,76.154238,S37_8b60064a32d9fff.jpg,
+38,8b6006482100fff,Purakkadi,B_only,2,11.662942,76.16061,S38_8b6006482100fff.jpg,
+39,8b600648449dfff,Purakkadi,B_only,3,11.63905,76.174383,S39_8b600648449dfff.jpg,
+40,8b6006482cadfff,Purakkadi,B_only,2,11.666698,76.166464,S40_8b6006482cadfff.jpg,

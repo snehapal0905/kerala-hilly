@@ -1,0 +1,6 @@
+features,n_feats,AP,@0.7 flagged,@0.7 precision,@0.7 recall,@0.6 flagged,@0.6 precision,@0.6 recall
+DW only,21,0.531,22,0.727,0.127,45,0.689,0.246
+DW + Sentinel-2,33,0.635,25,0.88,0.175,63,0.73,0.365
+DW + S2 + radar,36,0.639,24,0.875,0.167,55,0.764,0.333
+"Full (+ slope, old buildings)",40,0.628,20,0.85,0.135,54,0.722,0.31
+Full minus radar,37,0.645,25,0.92,0.183,61,0.721,0.349

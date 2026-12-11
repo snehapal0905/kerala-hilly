@@ -1,0 +1,10 @@
+check,value
+existing pixels that Google Open Buildings v3 also marks,0.128
+Open Buildings v3 pixels that DW calls existing,0.6895
+new pixels already a building in Open Buildings (2023),0.08
+pixels with < 2 clear obs (no_data share),0.0087
+new pixels if threshold = 0.20,27292.0
+new pixels if threshold = 0.25,30163.0
+new pixels if threshold = 0.30,32606.0
+new pixels if threshold = 0.35,34286.0
+new pixels if threshold = 0.40,35185.0

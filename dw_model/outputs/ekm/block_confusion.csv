@@ -1,0 +1,5 @@
+rule,TP,FP,FN,TN,accuracy,precision,recall
+Ernakulam rule (NEW),0,7,1,92,92%,0%,0%
+Ernakulam NEW + Pending (Nov),1,30,0,69,70%,3%,100%
+Our 0.3 rule,0,19,1,80,80%,0%,0%
+Our 0.2-0.3 + Jan check,0,8,1,91,91%,0%,0%

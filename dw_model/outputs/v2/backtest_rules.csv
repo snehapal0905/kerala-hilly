@@ -1,0 +1,13 @@
+rule,truth,flagged,TP,FP,precision,recall
+All candidates (lenient),NEW only,400,100,300,0.25,1.0
+All candidates (lenient),NEW + cleared site,400,126,274,0.315,1.0
+Rule 3 + old-building filter,NEW only,53,28,25,0.528,0.28
+Rule 3 + old-building filter,NEW + cleared site,53,33,20,0.623,0.262
+Rule 3 + now_built >= 0.4,NEW only,13,3,10,0.231,0.03
+Rule 3 + now_built >= 0.4,NEW + cleared site,13,6,7,0.462,0.048
+Rule 3 + now_built >= 0.5,NEW only,2,0,2,0.0,0.0
+Rule 3 + now_built >= 0.5,NEW + cleared site,2,2,0,1.0,0.016
+now_built >= 0.4 (any candidate),NEW only,60,12,48,0.2,0.12
+now_built >= 0.4 (any candidate),NEW + cleared site,60,17,43,0.283,0.135
+now_built >= 0.5 (any candidate),NEW only,2,0,2,0.0,0.0
+now_built >= 0.5 (any candidate),NEW + cleared site,2,2,0,1.0,0.016
