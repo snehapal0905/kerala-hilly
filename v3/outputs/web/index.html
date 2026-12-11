@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change Check 2025-2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: engineering datasheet, exact and calm
+   IDEA: a field-verification ledger, one row per site, before | after photo
+   PICTURE: the before/after photo strip of every site, large
+   COLOUR and TYPE: cobalt title strip, white, black, orange for disagreements; Space Grotesk + Inter
+   LAYOUT: title strip with live confusion table, filter row, list of site cards */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#10131c,#e8ebf5);--mut:light-dark(#5a6275,#9aa3b8);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d6dcef,#273050);--co:#1240e0;--ok:light-dark(#0b7a3b,#4ad07f);--bad:light-dark(#c0392b,#ff7a6b);--acc:#ff7a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;margin:0}
+.top{background:var(--co);color:#fff;padding:clamp(20px,3vw,40px) max(5vw,16px)}
+.top h1{font-size:clamp(26px,4vw,40px);line-height:1.08;text-wrap:balance;max-width:24ch}
+.top p{margin:.6em 0 0;max-width:70ch;opacity:.92}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:20px}
+.kp div{background:rgba(255,255,255,.12);padding:10px 12px;border-radius:6px}
+.kp b{display:block;font:600 clamp(22px,3vw,30px)/1.1 "Space Grotesk",sans-serif}
+.kp span{font-size:13px;opacity:.9}
+.band{padding:clamp(16px,2.5vw,32px) max(5vw,16px)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;background:var(--zone);border-bottom:1px solid var(--line)}
+label.f{display:flex;flex-direction:column;font-size:13px;color:var(--mut)}
+select,button{font:inherit;font-size:16px;min-height:44px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px}
+button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.card{border:1px solid var(--line);border-radius:8px;margin:0 0 16px;overflow:hidden}
+.hd{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 14px;align-items:baseline;background:var(--zone)}
+.hd h2{font-size:18px}.hd small{color:var(--mut);font-size:13px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px}
+.strip figure{margin:0;position:relative;aspect-ratio:1;overflow:hidden;background:#222}
+.strip figure div{position:absolute;inset:0;background-image:var(--u);background-size:406.25% 100%;background-repeat:no-repeat}
+.strip figcaption{position:absolute;left:0;bottom:0;background:rgba(0,0,0,.62);color:#fff;font-size:13px;padding:2px 7px}
+.ft{display:flex;flex-wrap:wrap;gap:8px 18px;padding:10px 14px;align-items:center;font-size:14px}
+.tag{padding:2px 8px;border-radius:4px;font-weight:600;font-size:13px;white-space:nowrap}
+.pos{background:#d9f5e4;color:#0b5a2c}.neg{background:#e7e9f0;color:#333}.uns{background:#fff1d6;color:#7a4b00}
+.fl{background:var(--co);color:#fff}.nf{background:transparent;border:1px solid var(--line);color:var(--mut)}
+.vb{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}.vb button{min-height:40px;font-size:14px}
+.vb button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.feat{color:var(--mut);font-size:13px;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+td,th{border:1px solid rgba(255,255,255,.35);padding:4px 10px;text-align:right}th{font-weight:600}
+.cmw{margin-top:18px;display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.note{font-size:13px;color:var(--mut)}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;padding-bottom:30px}
+textarea{width:100%;min-height:120px;font:13px monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:600px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.vb{margin-left:0}}
+</style></head><body>
+<header class="top">
+<h1>New-building change 2025 to 2026: check every tested site yourself</h1>
+<p>255 sites from 5 Kerala villages. Period 1 = Nov 2024 to Mar 2025. Period 2 = Nov 2025 to Mar 2026. Each site shows the Esri high-res photo before (Feb 2025) and after (Apr 2026), plus the Sentinel-2 view of both periods. Mark your own label. The table updates live.</p>
+<div class="kp" id="kp"></div>
+<div class="cmw"><div id="cm"></div><div class="note" style="color:#fff;opacity:.9;max-width:46ch">Positive = new building or land cleared for construction. Unsure sites are left out of the counts. Your own labels replace my labels wherever you set them. Labels stay in this browser only; use Copy CSV to keep them.</div></div>
+</header>
+<div class="band bar">
+<label class="f">Model<select id="m"><option value="rf5">v3-RF5 (forest, 5 features)</option><option value="lr3">v3-LR3 (logistic, 3 features)</option><option value="r3">Old Rule 3</option></select></label>
+<label class="f">Threshold<select id="t"><option>0.4</option><option selected>0.5</option><option>0.6</option><option>0.7</option></select></label>
+<label class="f">Village<select id="v"><option value="">All</option></select></label>
+<label class="f">Show<select id="s"><option value="">All sites</option><option value="fl">Flagged by model</option><option value="tp">True positive</option><option value="fp">False positive</option><option value="fn">Missed (FN)</option><option value="pos">Real change</option><option value="mine">Labelled by me (user)</option></select></label>
+<label class="f">Sort<select id="o"><option value="sc">Score high to low</option><option value="id">Site id</option></select></label>
+<button id="cp">Copy CSV</button><button id="rs">Clear my labels</button>
+</div>
+<main class="band" id="list"><p>Loading sites…</p></main>
+<div class="pager"><button id="pv">Previous</button><span id="pg"></span><button id="nx">Next</button></div>
+<div class="band"><textarea id="csv" hidden readonly></textarea></div>
+<script>
+{
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=[],U={},page=0;const PER=20;
+try{U=JSON.parse(localStorage.getItem('cc2526')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('cc2526',JSON.stringify(U))}catch(e){}};
+const NM={NEW:'New building',CLEARED:'Cleared for construction',NO:'No change','NO-TREECUT':'No (tree cut)','NO-CROP':'No (crop)','NO-QUARRY':'No (quarry)',UNSURE:'Unsure'};
+const lab=r=>U[r.id]||r.lab, truth=r=>{const l=lab(r);return l==='UNSURE'?null:(l==='NEW'||l==='CLEARED')?1:0};
+const score=r=>{const m=$('m').value;return m==='r3'?r.r3:r[m]}, flag=r=>score(r)>=($('m').value==='r3'?1:+$('t').value);
+function stats(rows){let tp=0,fp=0,fn=0,tn=0;for(const r of rows){const y=truth(r);if(y===null)continue;const f=flag(r);if(f&&y)tp++;else if(f)fp++;else if(y)fn++;else tn++}
+ return {tp,fp,fn,tn,p:tp+fp?tp/(tp+fp):0,r:tp+fn?tp/(tp+fn):0}}
+function head(){const rows=D.filter(r=>!$('v').value||r.v===$('v').value),s=stats(rows),pc=x=>Math.round(x*100)+'%';
+ $('kp').innerHTML=[[rows.length,'sites tested'],[s.tp+s.fp,'flagged'],[s.tp,'true positive'],[s.fp,'false positive'],[pc(s.p),'precision'],[pc(s.r),'recall'],[Object.keys(U).length,'labelled by you']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+ $('cm').innerHTML=`<table><tr><th></th><th>Real change</th><th>No change</th></tr><tr><th>Flagged</th><td>TP ${s.tp}</td><td>FP ${s.fp}</td></tr><tr><th>Not flagged</th><td>FN ${s.fn}</td><td>TN ${s.tn}</td></tr></table>`}
+function filt(){const v=$('v').value,s=$('s').value;let rows=D.filter(r=>{if(v&&r.v!==v)return false;const y=truth(r),f=flag(r);
+ return !s||(s==='fl'&&f)||(s==='tp'&&f&&y===1)||(s==='fp'&&f&&y===0)||(s==='fn'&&!f&&y===1)||(s==='pos'&&y===1)||(s==='mine'&&U[r.id])});
+ rows.sort($('o').value==='id'?(a,b)=>a.id<b.id?-1:1:(a,b)=>score(b)-score(a)||(b.rf5-a.rf5));return rows}
+function card(r){const l=lab(r),y=truth(r),f=flag(r),c=y===null?'uns':y?'pos':'neg',u=`url('img/${encodeURIComponent(r.id)}.jpg')`,
+ ft=r.f,fs=`base DW ${ft.base} · rise ${ft.rise} · Feb rise ${ft.feb} · trees change ${ft.dtrees} · S2 brightness change ${ft.d_bright} · radar VV change ${ft.d_vv} dB · old building share ${ft.old_in}`;
+ const cap=[`Esri before ${esc(r.bd)}`,`Esri after ${esc(r.ad)}`,'Sentinel-2 Nov 24 to Mar 25','Sentinel-2 Nov 25 to Mar 26'];
+ return `<article class="card"><div class="hd"><h2>${esc(r.id)}</h2><small>${esc(r.v)} · ${r.px} px (${r.px} × 100 m²) · <a href="https://www.google.com/maps/@${r.lat},${r.lon},120m/data=!3m1!1e3" rel="noopener">${(+r.lat).toFixed(5)}, ${(+r.lon).toFixed(5)}</a>${r.rnd?'':' · added (Rule 3 pass)'}</small></div>
+ <div class="strip">${cap.map((t,i)=>`<figure><div style="--u:${u};background-position:${i*33.333}% 0"></div><figcaption>${t}</figcaption></figure>`).join('')}</div>
+ <div class="ft"><span class="tag ${f?'fl':'nf'}">${f?'Flagged':'Not flagged'} · RF5 ${r.rf5.toFixed(2)} · LR3 ${r.lr3.toFixed(2)} · R3 ${r.r3?'pass':'fail'}</span>
+ <span class="tag ${c}">${U[r.id]?'Your label':'My label'}: ${esc(NM[l]||l)}</span>${U[r.id]&&U[r.id]!==r.lab?`<span class="tag uns">was ${esc(NM[r.lab])}</span>`:''}
+ <span class="vb">${['NEW','CLEARED','NO','UNSURE'].map(k=>`<button data-id="${esc(r.id)}" data-k="${k}" class="${U[r.id]===k?'on':''}">${NM[k]}</button>`).join('')}</span></div>
+ <div class="ft feat">${fs}</div></article>`}
+function draw(){head();const rows=filt(),n=Math.max(1,Math.ceil(rows.length/PER));page=Math.min(page,n-1);
+ $('list').innerHTML=rows.length?rows.slice(page*PER,page*PER+PER).map(card).join(''):'<p>No sites match this filter.</p>';
+ $('pg').textContent=`Page ${page+1} of ${n} · ${rows.length} sites`;$('pv').disabled=page===0;$('nx').disabled=page>=n-1}
+$('list').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;const id=b.dataset.id,k=b.dataset.k;
+ if(U[id]===k)delete U[id];else U[id]=k;save();draw()});
+['m','t','v','s','o'].forEach(i=>$(i).addEventListener('change',()=>{page=0;draw()}));
+$('pv').onclick=()=>{page--;draw();scrollTo(0,$('list').offsetTop-10)};$('nx').onclick=()=>{page++;draw();scrollTo(0,$('list').offsetTop-10)};
+$('rs').onclick=()=>{U={};save();draw()};
+$('cp').onclick=async()=>{const t='id,village,lat,lon,my_label,your_label,rf5,lr3,rule3\n'+D.map(r=>[r.id,r.v,r.lat,r.lon,r.lab,U[r.id]||'',r.rf5,r.lr3,r.r3].join(',')).join('\n');
+ const a=$('csv');a.hidden=false;a.value=t;try{await navigator.clipboard.writeText(t);$('cp').textContent='Copied'}catch(e){a.select();$('cp').textContent='Select and copy below'}};
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;[...new Set(d.map(r=>r.v))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;$('v').appendChild(o)});draw()})
+ .catch(()=>{$('list').innerHTML='<p>Could not load the site data.</p>'});
+}
+</script></body></html>
