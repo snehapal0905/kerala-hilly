@@ -1,0 +1,8 @@
+{
+  "name": "Ensemble v2",
+  "date": "2026-12-10",
+  "formula": "score = ( sqrt(RF5 * TS) + ET33 ) / 2",
+  "threshold": 0.41,
+  "labels": 1905,
+  "real": 465
+}
