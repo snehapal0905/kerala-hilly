@@ -1,0 +1,7 @@
+model,features,lovo_AP,hilly_AP,flagged,TP,precision
+Logistic L1,"forward top 3: d_bright, lpx, epc1",0.675,0.583,60,28,0.467
+Logistic L1,"forward top 5: d_bright, lpx, epc1, dd_water, tex1",0.687,0.578,72,31,0.431
+Logistic L1,"forward top 8: d_bright, lpx, epc1, dd_water, tex1, d_ndvi, dd_trees, d_vv",0.687,0.575,76,32,0.421
+Random Forest,"forward top 3: d_bright, lpx, ndvi1",0.667,0.613,40,24,0.6
+Random Forest,"forward top 5: d_bright, lpx, ndvi1, dd_shrub, epc1",0.687,0.517,41,23,0.561
+Random Forest,"forward top 8: d_bright, lpx, ndvi1, dd_shrub, epc1, d_tex, d_vv, base",0.702,0.542,37,21,0.568

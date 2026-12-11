@@ -1,0 +1,13 @@
+test,model,threshold,counted,real,flagged,TP,FP,FN,TN,precision,recall
+"Test 2 (Pattannur, Perumpadappa, Thalayazham, Vellanad, Parudur)",RF5 (5 features),0.5,180,47,17,10,7,37,126,0.588,0.213
+"Test 2 (Pattannur, Perumpadappa, Thalayazham, Vellanad, Parudur)",RF5 (5 features),0.7,180,47,4,3,1,44,132,0.75,0.064
+"Test 2 (Pattannur, Perumpadappa, Thalayazham, Vellanad, Parudur)",RF-21 (21 features),0.5,180,47,19,11,8,36,125,0.579,0.234
+"Test 2 (Pattannur, Perumpadappa, Thalayazham, Vellanad, Parudur)",RF-21 (21 features),0.7,180,47,3,2,1,45,132,0.667,0.043
+"Test 3 (Malapattam, Veliyankode, Karumathra, Ezhikkara, Chempu)",RF5 (5 features),0.5,189,36,19,10,9,26,144,0.526,0.278
+"Test 3 (Malapattam, Veliyankode, Karumathra, Ezhikkara, Chempu)",RF5 (5 features),0.7,189,36,5,5,0,31,153,1.0,0.139
+"Test 3 (Malapattam, Veliyankode, Karumathra, Ezhikkara, Chempu)",RF-21 (21 features),0.5,189,36,13,9,4,27,149,0.692,0.25
+"Test 3 (Malapattam, Veliyankode, Karumathra, Ezhikkara, Chempu)",RF-21 (21 features),0.7,189,36,1,1,0,35,153,1.0,0.028
+"Hilly (Maranalloor, Puthoor, Pilakkad, Velloor, Thirumittacode)",RF5 (5 features),0.5,232,49,10,7,3,42,180,0.7,0.143
+"Hilly (Maranalloor, Puthoor, Pilakkad, Velloor, Thirumittacode)",RF5 (5 features),0.7,232,49,4,4,0,45,183,1.0,0.082
+"Hilly (Maranalloor, Puthoor, Pilakkad, Velloor, Thirumittacode)",RF-21 (21 features),0.5,232,49,20,12,8,37,175,0.6,0.245
+"Hilly (Maranalloor, Puthoor, Pilakkad, Velloor, Thirumittacode)",RF-21 (21 features),0.7,232,49,2,2,0,47,183,1.0,0.041

@@ -1,0 +1,271 @@
+model,on,feature,imp,sd
+Random Forest,15 villages (in-sample),base,0.0019,0.0003
+Random Forest,15 villages (in-sample),now,0.0006,0.0001
+Random Forest,15 villages (in-sample),drise,0.0022,0.0003
+Random Forest,15 villages (in-sample),nrise,0.0009,0.0001
+Random Forest,15 villages (in-sample),jfm_n,0.0008,0.0001
+Random Forest,15 villages (in-sample),feb,0.0016,0.0003
+Random Forest,15 villages (in-sample),dtrees,0.0009,0.0002
+Random Forest,15 villages (in-sample),lpx,0.0015,0.0002
+Random Forest,15 villages (in-sample),d_ndvi,-0.0001,0.0003
+Random Forest,15 villages (in-sample),d_ndbi,0.0011,0.0001
+Random Forest,15 villages (in-sample),d_bsi,0.0004,0.0001
+Random Forest,15 villages (in-sample),d_bright,0.0056,0.0032
+Random Forest,15 villages (in-sample),ndvi1,0.0066,0.0012
+Random Forest,15 villages (in-sample),bsi1,0.002,0.0003
+Random Forest,15 villages (in-sample),d_vv,0.0007,0.0002
+Random Forest,15 villages (in-sample),d_vh,0.0009,0.0002
+Random Forest,15 villages (in-sample),vv1,0.0009,0.0002
+Random Forest,15 villages (in-sample),d_ratio,0.0008,0.0001
+Random Forest,15 villages (in-sample),old_in,0.0009,0.0002
+Random Forest,15 villages (in-sample),old_near,0.0007,0.0001
+Random Forest,15 villages (in-sample),slope,0.001,0.0002
+Random Forest,15 villages (in-sample),dd_bare,0.0001,0.0002
+Random Forest,15 villages (in-sample),dd_built,0.0012,0.0003
+Random Forest,15 villages (in-sample),dd_crops,0.0009,0.0001
+Random Forest,15 villages (in-sample),dd_grass,0.001,0.0001
+Random Forest,15 villages (in-sample),dd_shrub,0.0021,0.0002
+Random Forest,15 villages (in-sample),dd_trees,0.0012,0.0003
+Random Forest,15 villages (in-sample),dd_water,0.0007,0.0002
+Random Forest,15 villages (in-sample),p1_bare,0.0011,0.0003
+Random Forest,15 villages (in-sample),elev,0.0023,0.0003
+Random Forest,15 villages (in-sample),slope30,0.0015,0.0003
+Random Forest,15 villages (in-sample),d_tex,0.003,0.0004
+Random Forest,15 villages (in-sample),tex1,0.0014,0.0002
+Random Forest,15 villages (in-sample),esim,0.0004,0.0001
+Random Forest,15 villages (in-sample),esim_min,0.0003,0.0001
+Random Forest,15 villages (in-sample),esim_p10,0.0005,0.0002
+Random Forest,15 villages (in-sample),esim_d,0.0005,0.0001
+Random Forest,15 villages (in-sample),epc0,0.0017,0.0007
+Random Forest,15 villages (in-sample),epc1,0.0016,0.0002
+Random Forest,15 villages (in-sample),epc2,0.0006,0.0002
+Random Forest,15 villages (in-sample),epc3,0.0011,0.0002
+Random Forest,15 villages (in-sample),epc4,0.0026,0.0004
+Random Forest,15 villages (in-sample),epc5,0.0008,0.0001
+Random Forest,15 villages (in-sample),epc6,0.0008,0.0001
+Random Forest,15 villages (in-sample),epc7,0.0013,0.0002
+Random Forest,hilly test,base,-0.0085,0.0089
+Random Forest,hilly test,now,-0.0031,0.0016
+Random Forest,hilly test,drise,0.0027,0.0049
+Random Forest,hilly test,nrise,-0.0032,0.0026
+Random Forest,hilly test,jfm_n,-0.002,0.0021
+Random Forest,hilly test,feb,-0.0038,0.0071
+Random Forest,hilly test,dtrees,-0.0018,0.0034
+Random Forest,hilly test,lpx,-0.0026,0.004
+Random Forest,hilly test,d_ndvi,0.0106,0.0127
+Random Forest,hilly test,d_ndbi,0.0037,0.0025
+Random Forest,hilly test,d_bsi,0.0032,0.0032
+Random Forest,hilly test,d_bright,0.0909,0.0377
+Random Forest,hilly test,ndvi1,0.0324,0.0191
+Random Forest,hilly test,bsi1,0.0169,0.0085
+Random Forest,hilly test,d_vv,0.0012,0.0035
+Random Forest,hilly test,d_vh,0.0011,0.0044
+Random Forest,hilly test,vv1,-0.0032,0.0019
+Random Forest,hilly test,d_ratio,0.0026,0.0028
+Random Forest,hilly test,old_in,-0.0009,0.0028
+Random Forest,hilly test,old_near,0.0014,0.0036
+Random Forest,hilly test,slope,-0.0026,0.0036
+Random Forest,hilly test,dd_bare,-0.0028,0.0057
+Random Forest,hilly test,dd_built,-0.0008,0.0076
+Random Forest,hilly test,dd_crops,-0.0007,0.0027
+Random Forest,hilly test,dd_grass,0.0022,0.0018
+Random Forest,hilly test,dd_shrub,-0.0004,0.002
+Random Forest,hilly test,dd_trees,0.0038,0.0089
+Random Forest,hilly test,dd_water,-0.007,0.0028
+Random Forest,hilly test,p1_bare,0.0097,0.007
+Random Forest,hilly test,elev,-0.0027,0.0042
+Random Forest,hilly test,slope30,-0.0027,0.0042
+Random Forest,hilly test,d_tex,-0.0023,0.0031
+Random Forest,hilly test,tex1,-0.0002,0.0038
+Random Forest,hilly test,esim,-0.0045,0.0079
+Random Forest,hilly test,esim_min,-0.0009,0.008
+Random Forest,hilly test,esim_p10,-0.0018,0.0137
+Random Forest,hilly test,esim_d,0.0011,0.0039
+Random Forest,hilly test,epc0,0.0027,0.0054
+Random Forest,hilly test,epc1,-0.0006,0.0032
+Random Forest,hilly test,epc2,0.0066,0.0084
+Random Forest,hilly test,epc3,0.0005,0.0034
+Random Forest,hilly test,epc4,0.0061,0.0051
+Random Forest,hilly test,epc5,-0.0011,0.003
+Random Forest,hilly test,epc6,-0.0009,0.0019
+Random Forest,hilly test,epc7,-0.0,0.003
+Logistic L1,15 villages (in-sample),base,0.0026,0.0019
+Logistic L1,15 villages (in-sample),now,0.0054,0.0031
+Logistic L1,15 villages (in-sample),drise,0.0152,0.0046
+Logistic L1,15 villages (in-sample),nrise,0.007,0.0041
+Logistic L1,15 villages (in-sample),jfm_n,0.0,0.0
+Logistic L1,15 villages (in-sample),feb,0.0079,0.0053
+Logistic L1,15 villages (in-sample),dtrees,0.0018,0.001
+Logistic L1,15 villages (in-sample),lpx,0.0156,0.0048
+Logistic L1,15 villages (in-sample),d_ndvi,0.0112,0.005
+Logistic L1,15 villages (in-sample),d_ndbi,0.0,0.0
+Logistic L1,15 villages (in-sample),d_bsi,0.0,0.0
+Logistic L1,15 villages (in-sample),d_bright,0.3945,0.0134
+Logistic L1,15 villages (in-sample),ndvi1,0.0,0.0
+Logistic L1,15 villages (in-sample),bsi1,0.0126,0.0093
+Logistic L1,15 villages (in-sample),d_vv,0.008,0.0034
+Logistic L1,15 villages (in-sample),d_vh,0.0,0.0
+Logistic L1,15 villages (in-sample),vv1,0.0024,0.0025
+Logistic L1,15 villages (in-sample),d_ratio,0.0005,0.0004
+Logistic L1,15 villages (in-sample),old_in,0.0004,0.0005
+Logistic L1,15 villages (in-sample),old_near,0.0024,0.0022
+Logistic L1,15 villages (in-sample),slope,0.0026,0.0025
+Logistic L1,15 villages (in-sample),dd_bare,0.0063,0.0033
+Logistic L1,15 villages (in-sample),dd_built,0.0014,0.0009
+Logistic L1,15 villages (in-sample),dd_crops,0.0114,0.0044
+Logistic L1,15 villages (in-sample),dd_grass,0.0,0.0
+Logistic L1,15 villages (in-sample),dd_shrub,0.0029,0.0019
+Logistic L1,15 villages (in-sample),dd_trees,0.0,0.0
+Logistic L1,15 villages (in-sample),dd_water,0.0173,0.0053
+Logistic L1,15 villages (in-sample),p1_bare,0.0017,0.0034
+Logistic L1,15 villages (in-sample),elev,0.0078,0.0023
+Logistic L1,15 villages (in-sample),slope30,0.0,0.0
+Logistic L1,15 villages (in-sample),d_tex,0.0,0.0
+Logistic L1,15 villages (in-sample),tex1,0.0027,0.0018
+Logistic L1,15 villages (in-sample),esim,-0.0,0.0001
+Logistic L1,15 villages (in-sample),esim_min,0.0009,0.0003
+Logistic L1,15 villages (in-sample),esim_p10,0.0,0.0
+Logistic L1,15 villages (in-sample),esim_d,0.0,0.0
+Logistic L1,15 villages (in-sample),epc0,0.0317,0.0088
+Logistic L1,15 villages (in-sample),epc1,0.004,0.0031
+Logistic L1,15 villages (in-sample),epc2,0.001,0.0006
+Logistic L1,15 villages (in-sample),epc3,0.0042,0.002
+Logistic L1,15 villages (in-sample),epc4,0.027,0.0077
+Logistic L1,15 villages (in-sample),epc5,0.0,0.0
+Logistic L1,15 villages (in-sample),epc6,0.0007,0.0004
+Logistic L1,15 villages (in-sample),epc7,-0.0001,0.0011
+Logistic L1,hilly test,base,-0.0047,0.0058
+Logistic L1,hilly test,now,-0.0001,0.0061
+Logistic L1,hilly test,drise,0.022,0.0132
+Logistic L1,hilly test,nrise,-0.0062,0.0067
+Logistic L1,hilly test,jfm_n,0.0,0.0
+Logistic L1,hilly test,feb,-0.0019,0.0078
+Logistic L1,hilly test,dtrees,0.0029,0.0025
+Logistic L1,hilly test,lpx,-0.0018,0.0101
+Logistic L1,hilly test,d_ndvi,-0.003,0.0064
+Logistic L1,hilly test,d_ndbi,0.0,0.0
+Logistic L1,hilly test,d_bsi,0.0,0.0
+Logistic L1,hilly test,d_bright,0.3603,0.0184
+Logistic L1,hilly test,ndvi1,0.0,0.0
+Logistic L1,hilly test,bsi1,0.0456,0.011
+Logistic L1,hilly test,d_vv,0.0082,0.0054
+Logistic L1,hilly test,d_vh,0.0,0.0
+Logistic L1,hilly test,vv1,0.0143,0.0083
+Logistic L1,hilly test,d_ratio,0.0009,0.001
+Logistic L1,hilly test,old_in,-0.0,0.0016
+Logistic L1,hilly test,old_near,0.0025,0.0044
+Logistic L1,hilly test,slope,0.0026,0.0046
+Logistic L1,hilly test,dd_bare,0.0051,0.0052
+Logistic L1,hilly test,dd_built,0.0013,0.0033
+Logistic L1,hilly test,dd_crops,0.0084,0.0083
+Logistic L1,hilly test,dd_grass,0.0,0.0
+Logistic L1,hilly test,dd_shrub,0.0036,0.0028
+Logistic L1,hilly test,dd_trees,0.0,0.0
+Logistic L1,hilly test,dd_water,-0.0002,0.0065
+Logistic L1,hilly test,p1_bare,0.0092,0.0062
+Logistic L1,hilly test,elev,0.0045,0.006
+Logistic L1,hilly test,slope30,0.0,0.0
+Logistic L1,hilly test,d_tex,0.0,0.0
+Logistic L1,hilly test,tex1,-0.0006,0.0033
+Logistic L1,hilly test,esim,0.0002,0.0005
+Logistic L1,hilly test,esim_min,0.0012,0.0017
+Logistic L1,hilly test,esim_p10,0.0,0.0
+Logistic L1,hilly test,esim_d,0.0,0.0
+Logistic L1,hilly test,epc0,-0.0037,0.0163
+Logistic L1,hilly test,epc1,0.0004,0.0039
+Logistic L1,hilly test,epc2,-0.0011,0.0016
+Logistic L1,hilly test,epc3,-0.0147,0.0036
+Logistic L1,hilly test,epc4,0.0212,0.0104
+Logistic L1,hilly test,epc5,0.0,0.0
+Logistic L1,hilly test,epc6,0.0003,0.0013
+Logistic L1,hilly test,epc7,-0.0006,0.0025
+XGBoost,15 villages (in-sample),base,0.0,0.0001
+XGBoost,15 villages (in-sample),now,0.0,0.0
+XGBoost,15 villages (in-sample),drise,0.0001,0.0001
+XGBoost,15 villages (in-sample),nrise,0.0,0.0
+XGBoost,15 villages (in-sample),jfm_n,0.0,0.0
+XGBoost,15 villages (in-sample),feb,0.0003,0.0003
+XGBoost,15 villages (in-sample),dtrees,0.0,0.0
+XGBoost,15 villages (in-sample),lpx,0.0024,0.0009
+XGBoost,15 villages (in-sample),d_ndvi,0.0,0.0
+XGBoost,15 villages (in-sample),d_ndbi,0.0,0.0
+XGBoost,15 villages (in-sample),d_bsi,0.0,0.0
+XGBoost,15 villages (in-sample),d_bright,0.0894,0.012
+XGBoost,15 villages (in-sample),ndvi1,0.0062,0.0019
+XGBoost,15 villages (in-sample),bsi1,0.0,0.0
+XGBoost,15 villages (in-sample),d_vv,0.0,0.0
+XGBoost,15 villages (in-sample),d_vh,0.0,0.0
+XGBoost,15 villages (in-sample),vv1,0.0,0.0
+XGBoost,15 villages (in-sample),d_ratio,0.0,0.0
+XGBoost,15 villages (in-sample),old_in,0.0,0.0
+XGBoost,15 villages (in-sample),old_near,0.0,0.0
+XGBoost,15 villages (in-sample),slope,0.0,0.0
+XGBoost,15 villages (in-sample),dd_bare,0.0,0.0
+XGBoost,15 villages (in-sample),dd_built,0.0002,0.0001
+XGBoost,15 villages (in-sample),dd_crops,0.0,0.0
+XGBoost,15 villages (in-sample),dd_grass,0.0,0.0
+XGBoost,15 villages (in-sample),dd_shrub,0.0,0.0
+XGBoost,15 villages (in-sample),dd_trees,0.0,0.0
+XGBoost,15 villages (in-sample),dd_water,0.0003,0.0003
+XGBoost,15 villages (in-sample),p1_bare,0.0,0.0
+XGBoost,15 villages (in-sample),elev,0.0,0.0
+XGBoost,15 villages (in-sample),slope30,0.0,0.0
+XGBoost,15 villages (in-sample),d_tex,0.0015,0.0004
+XGBoost,15 villages (in-sample),tex1,0.0,0.0
+XGBoost,15 villages (in-sample),esim,0.0,0.0
+XGBoost,15 villages (in-sample),esim_min,0.0,0.0
+XGBoost,15 villages (in-sample),esim_p10,0.0,0.0
+XGBoost,15 villages (in-sample),esim_d,0.0,0.0
+XGBoost,15 villages (in-sample),epc0,0.0002,0.0002
+XGBoost,15 villages (in-sample),epc1,0.0,0.0
+XGBoost,15 villages (in-sample),epc2,0.0,0.0
+XGBoost,15 villages (in-sample),epc3,0.0,0.0
+XGBoost,15 villages (in-sample),epc4,0.0008,0.0007
+XGBoost,15 villages (in-sample),epc5,0.0,0.0
+XGBoost,15 villages (in-sample),epc6,0.0,0.0
+XGBoost,15 villages (in-sample),epc7,0.0,0.0
+XGBoost,hilly test,base,-0.0093,0.0122
+XGBoost,hilly test,now,-0.0007,0.0051
+XGBoost,hilly test,drise,-0.0006,0.0119
+XGBoost,hilly test,nrise,-0.0013,0.0036
+XGBoost,hilly test,jfm_n,0.0028,0.004
+XGBoost,hilly test,feb,-0.0092,0.015
+XGBoost,hilly test,dtrees,0.0044,0.0076
+XGBoost,hilly test,lpx,0.0172,0.0196
+XGBoost,hilly test,d_ndvi,0.0084,0.0022
+XGBoost,hilly test,d_ndbi,0.0009,0.0064
+XGBoost,hilly test,d_bsi,0.0015,0.0034
+XGBoost,hilly test,d_bright,0.2372,0.0258
+XGBoost,hilly test,ndvi1,0.0498,0.0183
+XGBoost,hilly test,bsi1,0.0082,0.0085
+XGBoost,hilly test,d_vv,0.0267,0.0057
+XGBoost,hilly test,d_vh,0.0201,0.0087
+XGBoost,hilly test,vv1,-0.0034,0.0037
+XGBoost,hilly test,d_ratio,-0.0044,0.0026
+XGBoost,hilly test,old_in,0.0018,0.0039
+XGBoost,hilly test,old_near,0.0026,0.0075
+XGBoost,hilly test,slope,-0.0015,0.0047
+XGBoost,hilly test,dd_bare,0.0015,0.0029
+XGBoost,hilly test,dd_built,-0.0001,0.0209
+XGBoost,hilly test,dd_crops,-0.0018,0.0054
+XGBoost,hilly test,dd_grass,-0.0064,0.0027
+XGBoost,hilly test,dd_shrub,0.0067,0.0041
+XGBoost,hilly test,dd_trees,-0.0026,0.0061
+XGBoost,hilly test,dd_water,-0.0203,0.0093
+XGBoost,hilly test,p1_bare,0.0053,0.0054
+XGBoost,hilly test,elev,0.0095,0.0076
+XGBoost,hilly test,slope30,0.0012,0.0022
+XGBoost,hilly test,d_tex,0.0207,0.0118
+XGBoost,hilly test,tex1,0.0,0.0051
+XGBoost,hilly test,esim,-0.0144,0.0066
+XGBoost,hilly test,esim_min,0.0028,0.0053
+XGBoost,hilly test,esim_p10,-0.0009,0.0098
+XGBoost,hilly test,esim_d,-0.0001,0.0064
+XGBoost,hilly test,epc0,0.0023,0.0117
+XGBoost,hilly test,epc1,-0.0075,0.0078
+XGBoost,hilly test,epc2,0.0054,0.0045
+XGBoost,hilly test,epc3,-0.0018,0.0022
+XGBoost,hilly test,epc4,0.0139,0.0119
+XGBoost,hilly test,epc5,-0.0021,0.0037
+XGBoost,hilly test,epc6,-0.0033,0.0035
+XGBoost,hilly test,epc7,0.0089,0.0054

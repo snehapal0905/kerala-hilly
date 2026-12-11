@@ -1,0 +1,23 @@
+Model,Thr,TP,FP,FN,TN,Precision,Recall,AP,Note
+A. RF5 deployed (Test 1 labels),0.5,17,17,27,107,0.5,0.39,0.498,threshold only
+A. RF5 deployed (Test 1 labels),0.4,24,31,20,93,0.44,0.55,0.498,threshold only
+A. RF5 deployed (Test 1 labels),0.35,29,41,15,83,0.41,0.66,0.498,threshold only
+A. RF5 deployed (Test 1 labels),0.3,32,48,12,76,0.4,0.73,0.498,threshold only
+A. RF5 deployed (Test 1 labels),0.25,33,58,11,66,0.36,0.75,0.498,threshold only
+"B1. RF5 features, 15 villages",0.5,19,13,25,111,0.59,0.43,0.554,more labels
+"B2. RF5 features, 20 villages",0.5,30,17,14,107,0.64,0.68,0.674,more labels + hilly
+"B1. RF5 features, 15 villages",0.4,27,27,17,97,0.5,0.61,0.554,more labels
+"B2. RF5 features, 20 villages",0.4,33,34,11,90,0.49,0.75,0.674,more labels + hilly
+"B1. RF5 features, 15 villages",0.3,33,46,11,78,0.42,0.75,0.554,more labels
+"B2. RF5 features, 20 villages",0.3,38,62,6,62,0.38,0.86,0.674,more labels + hilly
+"C. RF5 features, 20 villages, miss costs 3x",0.5,31,23,13,101,0.57,0.7,0.692,cost-sensitive
+"C. RF5 features, 20 villages, miss costs 3x",0.4,36,48,8,76,0.43,0.82,0.692,cost-sensitive
+"D. RF, best 5 features (d_bright, lpx, bsi1, old_near, d_ndbi), 20 villages",0.5,24,15,20,109,0.62,0.55,0.599,feature swap
+"D. RF, best 5 features (d_bright, lpx, bsi1, old_near, d_ndbi), 20 villages",0.4,31,29,13,95,0.52,0.7,0.599,feature swap
+"D. RF, best 5 features (d_bright, lpx, bsi1, old_near, d_ndbi), 20 villages",0.45,27,20,17,104,0.57,0.61,0.599,feature swap – thr for 60% recall in training
+E. D + lower threshold under tree cover,0.5 / 0.35 if NDVI>0.6,28,27,16,97,0.51,0.64,0.599,canopy-aware
+E. D + lower threshold under tree cover,0.5 / 0.3 if NDVI>0.6,29,33,15,91,0.47,0.66,0.599,canopy-aware
+E. D + lower threshold under tree cover,0.45 / 0.3 if NDVI>0.6,31,36,13,88,0.46,0.7,0.599,canopy-aware
+ref. Simple-5 logistic,0.7,17,14,27,110,0.55,0.39,0.539,
+ref. Simple-5 logistic,0.5,30,34,14,90,0.47,0.68,0.539,
+ref. RF-21,0.5,20,16,24,108,0.56,0.45,0.541,
