@@ -1,0 +1,19 @@
+{
+  "district_area_km2_deepti": 2025.9,
+  "villages": 49,
+  "pincodes": 41,
+  "sites_from_earth_engine": 42258,
+  "status_counts": {
+    "rejected_not_persistent": 39790,
+    "kept": 22,
+    "outside_district": 2155,
+    "dropped_road": 291
+  },
+  "kept_by_tier": {
+    "A": 1,
+    "B": 6,
+    "C": 15
+  },
+  "tierAB_sites": 7,
+  "villages_with_sites": 7
+}
