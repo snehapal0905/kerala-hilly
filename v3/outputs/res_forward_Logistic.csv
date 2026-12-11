@@ -1,0 +1,9 @@
+model,step,added,PR_AUC
+Logistic L1,1,d_bright,0.491
+Logistic L1,2,feb,0.519
+Logistic L1,3,dtrees,0.521
+Logistic L1,4,nrise,0.519
+Logistic L1,5,base,0.512
+Logistic L1,6,lpx,0.508
+Logistic L1,7,drise,0.505
+Logistic L1,8,d_vv,0.493

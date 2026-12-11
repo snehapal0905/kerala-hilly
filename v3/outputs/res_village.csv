@@ -1,0 +1,6 @@
+village,tested,flagged,TP,FP,FN,TN,precision,recall,F1
+Kiralur,11,1,0,1,2,8,0.0,0.0,0.0
+Kizhakkoth,42,2,1,1,11,29,0.5,0.08,0.14
+Kuttiadi,22,4,3,1,4,14,0.75,0.43,0.55
+Manjapra,69,12,6,6,4,53,0.5,0.6,0.55
+Mookkannoor,90,21,10,11,10,59,0.48,0.5,0.49

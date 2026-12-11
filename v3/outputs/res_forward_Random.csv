@@ -1,0 +1,9 @@
+model,step,added,PR_AUC
+Random forest,1,d_bright,0.393
+Random forest,2,feb,0.55
+Random forest,3,base,0.523
+Random forest,4,old_in,0.568
+Random forest,5,d_vv,0.545
+Random forest,6,dtrees,0.546
+Random forest,7,d_vh,0.56
+Random forest,8,lpx,0.538
