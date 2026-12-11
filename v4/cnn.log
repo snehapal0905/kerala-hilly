@@ -1,0 +1,33 @@
+CNN (S2+S1+DW windows) Chempu
+CNN (S2+S1+DW windows) Ezhikkara
+CNN (S2+S1+DW windows) Karumathra
+CNN (S2+S1+DW windows) Kiralur
+CNN (S2+S1+DW windows) Kizhakkoth
+CNN (S2+S1+DW windows) Kuttiadi
+CNN (S2+S1+DW windows) Malapattam
+CNN (S2+S1+DW windows) Manjapra
+CNN (S2+S1+DW windows) Mookkannoor
+CNN (S2+S1+DW windows) Parudur
+CNN (S2+S1+DW windows) Pattannur
+CNN (S2+S1+DW windows) Perumpadappa
+CNN (S2+S1+DW windows) Thalayazham
+CNN (S2+S1+DW windows) Veliyankode
+CNN (S2+S1+DW windows) Vellanad
+Hybrid CNN + RF5 features Chempu
+Hybrid CNN + RF5 features Ezhikkara
+Hybrid CNN + RF5 features Karumathra
+Hybrid CNN + RF5 features Kiralur
+Hybrid CNN + RF5 features Kizhakkoth
+Hybrid CNN + RF5 features Kuttiadi
+Hybrid CNN + RF5 features Malapattam
+Hybrid CNN + RF5 features Manjapra
+Hybrid CNN + RF5 features Mookkannoor
+Hybrid CNN + RF5 features Parudur
+Hybrid CNN + RF5 features Pattannur
+Hybrid CNN + RF5 features Perumpadappa
+Hybrid CNN + RF5 features Thalayazham
+Hybrid CNN + RF5 features Veliyankode
+Hybrid CNN + RF5 features Vellanad
+                 features                     model  nfeat    AP   AUC  bestF1  P_top10pct  P_at_R30   P05   R05  N05   P07   R07  N07  AP_random  H_AP  H_AUC  H_bestF1  H_P_top10pct  H_P_at_R30  H_P05  H_R05  H_N05  H_P07  H_R07  H_N07
+      37-ch image windows    CNN (S2+S1+DW windows)   9472 0.501 0.729   0.533       0.559     0.592 0.481 0.582  214 0.534 0.446  148      0.428 0.402  0.680     0.459         0.391       0.385  0.345  0.592     84  0.362  0.510     69
+37-ch image windows + RF5 Hybrid CNN + RF5 features   9477 0.490 0.743   0.547       0.529     0.602 0.488 0.588  213 0.521 0.429  146      0.413 0.445  0.709     0.463         0.522       0.484  0.387  0.490     62  0.435  0.408     46

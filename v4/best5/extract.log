@@ -1,0 +1,24 @@
+C:\Users\Sneha\AppData\Local\Programs\Python\Python313\Lib\site-packages\ee\deprecation.py:215: DeprecationWarning: 
+
+Attention required for COPERNICUS/DEM/GLO30! You are using a deprecated asset.
+To make sure your code keeps working, please update it.
+This dataset has been superseded by COPERNICUS/DEM/GLO30_2024_1
+
+Learn more: https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_DEM_GLO30
+
+  warnings.warn(warning, category=DeprecationWarning)
+saved Kozhikode-627426 P0 5403 kB
+saved Kozhikode-627426 P1 5640 kB
+saved Kozhikode-627426 static 358 kB
+saved Thalassery-627273 P0 6158 kB
+saved Thalassery-627273 P1 6132 kB
+saved Thalassery-627273 static 263 kB
+saved Ernad-627466 P0 5200 kB
+saved Ernad-627466 P1 5246 kB
+saved Ernad-627466 static 285 kB
+saved Taliparamba-627213 P0 4676 kB
+saved Taliparamba-627213 P1 4703 kB
+saved Taliparamba-627213 static 201 kB
+saved Neyyattinkara-628539 P0 4546 kB
+saved Neyyattinkara-628539 P1 4245 kB
+saved Neyyattinkara-628539 static 277 kB
