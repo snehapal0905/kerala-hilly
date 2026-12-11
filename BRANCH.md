@@ -12,3 +12,6 @@ extract.py -> candidates.py -> chips.py -> models.py / final.py (rule and model 
 
 # 04 Test 2 (v3b folder)
 Villages: Parudur, Pattannur, Perumpadappa, Thalayazham, Vellanad (training group T2, 237 patches, 76 real).
+
+# 05 Test 3 (v3c folder)
+Villages: Chempu, Ezhikkara, Karumathra, Malapattam, Veliyankode (training group T3, 209 patches, 50 real).
