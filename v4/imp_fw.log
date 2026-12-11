@@ -1,0 +1,17 @@
+Logistic L1 1 d_bright 0.653
+Logistic L1 2 lpx 0.664
+Logistic L1 3 epc1 0.675
+Logistic L1 4 dd_water 0.682
+Logistic L1 5 tex1 0.687
+Logistic L1 6 d_ndvi 0.687
+Logistic L1 7 dd_trees 0.686
+Logistic L1 8 d_vv 0.687
+Random Forest 1 d_bright 0.583
+Random Forest 2 lpx 0.623
+Random Forest 3 ndvi1 0.667
+Random Forest 4 dd_shrub 0.681
+Random Forest 5 epc1 0.687
+Random Forest 6 d_tex 0.698
+Random Forest 7 d_vv 0.703
+Random Forest 8 base 0.702
+done

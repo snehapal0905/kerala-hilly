@@ -1,0 +1,4 @@
+Simple-5 score = 1 / (1 + exp(-z))
+z = -0.2653 +83.6718*d_bright +2.1717*bsi1 -2.2824*ndvi1 +13.1860*drise -5.2162*base
+Flag when score >= 0.7 (strict) or >= 0.5 (catch more).
+Missing value -> training median: d_bright=0.0071, bsi1=-0.1096, ndvi1=0.6212, drise=0.1250, base=0.1987

@@ -1,0 +1,9 @@
+RF5 now: trained on 234 labels (51 change). Class weights: no-change 0.64, change 2.29
+RF5 new (all 20 villages): 1453 labels (389 change). Class weights: no-change 0.68, change 1.87
+Per hilly village, training set used: Maranalloor: 1099 labels (327 change); Puthoor: 1267 labels (302 change); Pilakkad: 1412 labels (380 change); Velloor: 1332 labels (348 change); Thirumittacode: 1382 labels (376 change)
+Feature importance (share of splits, sums to 1):
+  d_bright: now 0.299  new 0.387
+  feb: now 0.251  new 0.164
+  base: now 0.171  new 0.174
+  old_in: now 0.108  new 0.116
+  d_vv: now 0.170  new 0.160

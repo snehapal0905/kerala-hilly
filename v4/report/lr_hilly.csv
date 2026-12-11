@@ -1,0 +1,61 @@
+Model,Village,Thr,TP,FP,FN,TN,Precision,Recall,AP
+"Logistic SIMPLE (few features, L1)",All 5 villages,0.5,129,146,83,415,0.47,0.61,0.586
+"Logistic SIMPLE (few features, L1)",All 5 villages,0.7,71,37,141,524,0.66,0.33,0.586
+"Logistic SIMPLE (few features, L1)",Maranalloor,0.5,50,89,12,203,0.36,0.81,0.593
+"Logistic SIMPLE (few features, L1)",Maranalloor,0.7,28,17,34,275,0.62,0.45,0.593
+"Logistic SIMPLE (few features, L1)",Pilakkad,0.5,8,11,1,21,0.42,0.89,0.679
+"Logistic SIMPLE (few features, L1)",Pilakkad,0.7,3,2,6,30,0.6,0.33,0.679
+"Logistic SIMPLE (few features, L1)",Puthoor,0.5,30,9,57,90,0.77,0.34,0.717
+"Logistic SIMPLE (few features, L1)",Puthoor,0.7,13,1,74,98,0.93,0.15,0.717
+"Logistic SIMPLE (few features, L1)",Thirumittacode,0.5,11,24,2,34,0.31,0.85,0.389
+"Logistic SIMPLE (few features, L1)",Thirumittacode,0.7,5,13,8,45,0.28,0.38,0.389
+"Logistic SIMPLE (few features, L1)",Velloor,0.5,30,13,11,67,0.7,0.73,0.818
+"Logistic SIMPLE (few features, L1)",Velloor,0.7,22,4,19,76,0.85,0.54,0.818
+"Logistic (all useful features, L1)",All 5 villages,0.5,126,138,86,423,0.48,0.59,0.592
+"Logistic (all useful features, L1)",All 5 villages,0.7,70,42,142,519,0.62,0.33,0.592
+"Logistic (all useful features, L1)",Maranalloor,0.5,47,84,15,208,0.36,0.76,0.557
+"Logistic (all useful features, L1)",Maranalloor,0.7,23,21,39,271,0.52,0.37,0.557
+"Logistic (all useful features, L1)",Pilakkad,0.5,8,11,1,21,0.42,0.89,0.772
+"Logistic (all useful features, L1)",Pilakkad,0.7,7,5,2,27,0.58,0.78,0.772
+"Logistic (all useful features, L1)",Puthoor,0.5,29,9,58,90,0.76,0.33,0.717
+"Logistic (all useful features, L1)",Puthoor,0.7,13,1,74,98,0.93,0.15,0.717
+"Logistic (all useful features, L1)",Thirumittacode,0.5,12,24,1,34,0.33,0.92,0.376
+"Logistic (all useful features, L1)",Thirumittacode,0.7,5,12,8,46,0.29,0.38,0.376
+"Logistic (all useful features, L1)",Velloor,0.5,30,10,11,70,0.75,0.73,0.828
+"Logistic (all useful features, L1)",Velloor,0.7,22,3,19,77,0.88,0.54,0.828
+Logistic (RF5's 5 features),All 5 villages,0.5,114,124,98,437,0.48,0.54,0.562
+Logistic (RF5's 5 features),All 5 villages,0.7,63,24,149,537,0.72,0.3,0.562
+Logistic (RF5's 5 features),Maranalloor,0.5,52,84,10,208,0.38,0.84,0.594
+Logistic (RF5's 5 features),Maranalloor,0.7,25,15,37,277,0.62,0.4,0.594
+Logistic (RF5's 5 features),Pilakkad,0.5,6,11,3,21,0.35,0.67,0.691
+Logistic (RF5's 5 features),Pilakkad,0.7,4,1,5,31,0.8,0.44,0.691
+Logistic (RF5's 5 features),Puthoor,0.5,18,5,69,94,0.78,0.21,0.712
+Logistic (RF5's 5 features),Puthoor,0.7,11,1,76,98,0.92,0.13,0.712
+Logistic (RF5's 5 features),Thirumittacode,0.5,10,14,3,44,0.42,0.77,0.551
+Logistic (RF5's 5 features),Thirumittacode,0.7,4,3,9,55,0.57,0.31,0.551
+Logistic (RF5's 5 features),Velloor,0.5,28,10,13,70,0.74,0.68,0.78
+Logistic (RF5's 5 features),Velloor,0.7,19,4,22,76,0.83,0.46,0.78
+RF5 new (retrained),All 5 villages,0.5,81,51,131,510,0.61,0.38,0.542
+RF5 new (retrained),All 5 villages,0.7,44,15,168,546,0.75,0.21,0.542
+RF5 new (retrained),Maranalloor,0.5,34,27,28,265,0.56,0.55,0.559
+RF5 new (retrained),Maranalloor,0.7,17,11,45,281,0.61,0.27,0.559
+RF5 new (retrained),Pilakkad,0.5,5,7,4,25,0.42,0.56,0.532
+RF5 new (retrained),Pilakkad,0.7,1,1,8,31,0.5,0.11,0.532
+RF5 new (retrained),Puthoor,0.5,10,1,77,98,0.91,0.11,0.657
+RF5 new (retrained),Puthoor,0.7,4,0,83,99,1.0,0.05,0.657
+RF5 new (retrained),Thirumittacode,0.5,7,9,6,49,0.44,0.54,0.56
+RF5 new (retrained),Thirumittacode,0.7,3,1,10,57,0.75,0.23,0.56
+RF5 new (retrained),Velloor,0.5,25,7,16,73,0.78,0.61,0.803
+RF5 new (retrained),Velloor,0.7,19,2,22,78,0.9,0.46,0.803
+RF5 now,All 5 villages,0.5,39,13,173,548,0.75,0.18,0.616
+RF5 now,All 5 villages,0.7,13,1,199,560,0.93,0.06,0.616
+RF5 now,Maranalloor,0.5,5,3,57,289,0.62,0.08,0.546
+RF5 now,Maranalloor,0.7,0,0,62,292,0.0,0.0,0.546
+RF5 now,Pilakkad,0.5,4,3,5,29,0.57,0.44,0.632
+RF5 now,Pilakkad,0.7,1,0,8,32,1.0,0.11,0.632
+RF5 now,Puthoor,0.5,11,0,76,99,1.0,0.13,0.698
+RF5 now,Puthoor,0.7,3,0,84,99,1.0,0.03,0.698
+RF5 now,Thirumittacode,0.5,3,7,10,51,0.3,0.23,0.495
+RF5 now,Thirumittacode,0.7,2,1,11,57,0.67,0.15,0.495
+RF5 now,Velloor,0.5,16,0,25,80,1.0,0.39,0.853
+RF5 now,Velloor,0.7,7,0,34,80,1.0,0.17,0.853
